@@ -90,12 +90,27 @@ ${urls}
 `;
 }
 
-export function renderRobots(): string {
+export function isNonProductionEnv(): boolean {
+  return (
+    process.env.VERCEL_ENV === 'preview' ||
+    process.env.VERCEL_ENV === 'development' ||
+    process.env.IS_PULL_REQUEST === 'true' ||
+    process.env.SEO_NOINDEX === '1'
+  );
+}
+
+export function renderNoindexRobots(): string {
+  return ['User-agent: *', 'Disallow: /', ''].join('\n');
+}
+
+export function renderRobots(noindex = isNonProductionEnv()): string {
+  if (noindex) {
+    return renderNoindexRobots();
+  }
   return [
     'User-agent: *',
     'Allow: /',
     'Disallow: /api/',
-    'Disallow: /_next/',
     'Disallow: /admin/',
     'Disallow: /thank-you',
     'Disallow: /*?utm_',
@@ -112,4 +127,5 @@ export function writeSeoFiles(publicDir: string, today = new Date().toISOString(
   fs.mkdirSync(publicDir, { recursive: true });
   fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), renderSitemap(collectSitemapEntries(today)), 'utf8');
   fs.writeFileSync(path.join(publicDir, 'robots.txt'), renderRobots(), 'utf8');
+  fs.writeFileSync(path.join(publicDir, 'robots-noindex.txt'), renderNoindexRobots(), 'utf8');
 }

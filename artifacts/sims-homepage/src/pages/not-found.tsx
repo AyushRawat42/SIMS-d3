@@ -1,7 +1,21 @@
+import { useEffect } from 'react';
+import { Link } from 'wouter';
 import { Card, CardContent } from '@/components/ui/card';
 import { AlertCircle } from 'lucide-react';
 
 export default function NotFound() {
+  useEffect(() => {
+    document.title = '404 Page Not Found | SIMS Dehradun';
+    let robots = document.querySelector('meta[name="robots"]');
+    if (!robots) {
+      robots = document.createElement('meta');
+      robots.setAttribute('name', 'robots');
+      document.head.appendChild(robots);
+    }
+    robots.setAttribute('content', 'noindex, nofollow');
+    document.querySelectorAll('link[rel="canonical"]').forEach((node) => node.remove());
+  }, []);
+
   return (
     <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
       <Card className="w-full max-w-md mx-4">
@@ -14,7 +28,10 @@ export default function NotFound() {
           </div>
 
           <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
+            The page you requested could not be found.{' '}
+            <Link href="/" className="text-sims-primary underline font-medium">
+              Return to SIMS home
+            </Link>
           </p>
         </CardContent>
       </Card>

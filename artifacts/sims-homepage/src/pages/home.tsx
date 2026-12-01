@@ -13,7 +13,6 @@ import { OptimizedImage } from '@/components/OptimizedImage';
 import { IMAGE_SIZES } from '@/lib/responsive-image';
 import { usePreloadHeroImage } from '@/hooks/usePreloadHeroImage';
 import { usePageSeo } from '@/lib/seo';
-import { OrganizationSchema } from '@/components/seo/OrganizationSchema';
 import {
   DSC00066_scaled,
   DSC00118_scaled,
@@ -68,7 +67,7 @@ export function Home() {
 
   return (
     <div className="min-h-[100dvh] bg-sims-bg font-sans selection:bg-sims-primary/20">
-      <OrganizationSchema />
+
       <Header onApplyClick={handleApplyClick} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
@@ -88,15 +87,15 @@ export function Home() {
 
         <div className={`${containerPad} relative z-10`}>
           <div className="max-w-3xl">
-            <motion.div initial="hidden" animate="visible" variants={staggerContainer} className="flex flex-col gap-5 md:gap-6">
-              <motion.h1 variants={fadeUpVariant} className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-bold text-white leading-[1.1] tracking-tight">
+            <div className="flex flex-col gap-5 md:gap-6">
+              <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-bold text-white leading-[1.1] tracking-tight">
                 {SITE_CONTENT.hero.h1}
-              </motion.h1>
-              <motion.p variants={fadeUpVariant} className="text-base md:text-lg lg:text-xl text-white/90 max-w-2xl leading-relaxed">
+              </h1>
+              <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-2xl leading-relaxed">
                 {SITE_CONTENT.hero.subheading}
-              </motion.p>
+              </p>
               
-              <motion.div variants={fadeUpVariant} className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-1">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-1">
                 <Button
                   size="lg"
                   className="bg-amber-500 hover:bg-amber-600 text-white border-0 h-12 px-7 text-base font-bold shadow-lg rounded-lg"
@@ -112,17 +111,17 @@ export function Home() {
                 >
                   <a href="#programs">Explore Programs</a>
                 </Button>
-              </motion.div>
+              </div>
 
-              <motion.div variants={fadeUpVariant} className="flex flex-wrap gap-x-5 gap-y-2.5 mt-6 md:mt-8 pt-6 md:pt-7 border-t border-white/20">
+              <div className="flex flex-wrap gap-x-5 gap-y-2.5 mt-6 md:mt-8 pt-6 md:pt-7 border-t border-white/20">
                 {SITE_CONTENT.hero.badges.map((badge, i) => (
                   <div key={i} className="flex items-start gap-2 text-white/90 text-xs sm:text-sm font-medium max-w-full sm:max-w-[22rem] leading-snug">
                     <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
                     <span>{badge}</span>
                   </div>
                 ))}
-              </motion.div>
-            </motion.div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

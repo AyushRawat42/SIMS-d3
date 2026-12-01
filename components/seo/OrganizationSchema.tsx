@@ -16,11 +16,12 @@ export interface OrganizationSchemaProps {
 export function OrganizationSchema({
   name = 'Sushila Institute of Medical Sciences',
   alternateName = 'SIMS Dehradun',
-  url = 'https://sims.college',
-  logo = 'https://sims.college/logo.png',
+  url = 'https://www.sims.college',
+  logo = 'https://www.sims.college/logo.png',
   description = 'A premier nursing and paramedical college located in Dehradun, Uttarakhand.',
   addressLocality = 'Dehradun',
   addressRegion = 'Uttarakhand',
+  postalCode = '248197',
   addressCountry = 'IN',
   areaServed = 'Dehradun',
   sameAs = [
@@ -29,7 +30,7 @@ export function OrganizationSchema({
     'https://www.youtube.com/@SIMSDEHRADUN',
     'https://collegedunia.com/college/63800-sushila-institute-of-medical-sciences-dehradun',
   ],
-}: OrganizationSchemaProps = {}) {
+}: OrganizationSchemaProps & { postalCode?: string } = {}) {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'CollegeOrUniversity',
@@ -42,6 +43,7 @@ export function OrganizationSchema({
       '@type': 'PostalAddress',
       addressLocality,
       addressRegion,
+      postalCode,
       addressCountry,
     },
     areaServed,

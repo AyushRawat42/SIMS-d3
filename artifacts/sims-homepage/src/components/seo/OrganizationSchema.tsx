@@ -1,5 +1,6 @@
 import React from 'react';
 import { SAME_AS_URLS } from '@/lib/seo/profiles';
+import { SITE_ORIGIN } from '@/lib/seo/urls';
 
 export interface OrganizationSchemaProps {
   name?: string;
@@ -9,6 +10,7 @@ export interface OrganizationSchemaProps {
   description?: string;
   addressLocality?: string;
   addressRegion?: string;
+  postalCode?: string;
   addressCountry?: string;
   areaServed?: string;
   sameAs?: string[];
@@ -17,11 +19,12 @@ export interface OrganizationSchemaProps {
 export function OrganizationSchema({
   name = 'Sushila Institute of Medical Sciences',
   alternateName = 'SIMS Dehradun',
-  url = 'https://sims.college',
-  logo = 'https://sims.college/logo.png',
+  url = SITE_ORIGIN,
+  logo = `${SITE_ORIGIN}/logo.png`,
   description = 'A premier nursing and paramedical college located in Dehradun, Uttarakhand.',
   addressLocality = 'Dehradun',
   addressRegion = 'Uttarakhand',
+  postalCode = '248197',
   addressCountry = 'IN',
   areaServed = 'Dehradun',
   sameAs = SAME_AS_URLS,
@@ -38,6 +41,7 @@ export function OrganizationSchema({
       '@type': 'PostalAddress',
       addressLocality,
       addressRegion,
+      postalCode,
       addressCountry,
     },
     areaServed,

@@ -5,9 +5,209 @@
   "buildCommand": "pnpm run build",
   "outputDirectory": "dist/public",
   "ignoreCommand": "exit 1",
-  "rewrites": [
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/inside-sims-dehradind-photo-facility-tour-nursing-labs-campus",
+      "destination": "https://www.sims.college/blog/inside-sims-dehradun-photo-facility-tour-nursing-labs-campus",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/inside-sims-dehradind-photo-facility-tour-nursing-labs-campus/",
+      "destination": "https://www.sims.college/blog/inside-sims-dehradun-photo-facility-tour-nursing-labs-campus",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/post-basic-bsc-vs-msc-nursing-career-upgrade",
+      "destination": "https://www.sims.college/blog/post-basic-bsc-nursing-vs-msc-nursing-career-upgrade",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/post-basic-bsc-vs-msc-nursing-career-upgrade/",
+      "destination": "https://www.sims.college/blog/post-basic-bsc-nursing-vs-msc-nursing-career-upgrade",
+      "statusCode": 301
+    },
+    {
+      "source": "/b-o-t-t",
+      "destination": "https://www.sims.college/programs/bott",
+      "statusCode": 301
+    },
+    {
+      "source": "/b-o-t-t/",
+      "destination": "https://www.sims.college/programs/bott",
+      "statusCode": 301
+    },
+    {
+      "source": "/general-nursing-and-midwifery-gnm",
+      "destination": "https://www.sims.college/programs/gnm",
+      "statusCode": 301
+    },
+    {
+      "source": "/general-nursing-and-midwifery-gnm/",
+      "destination": "https://www.sims.college/programs/gnm",
+      "statusCode": 301
+    },
+    {
+      "source": "/admission",
+      "destination": "https://www.sims.college/admissions",
+      "statusCode": 301
+    },
+    {
+      "source": "/admission/",
+      "destination": "https://www.sims.college/admissions",
+      "statusCode": 301
+    },
+    {
+      "source": "/faculty",
+      "destination": "https://www.sims.college/leadership",
+      "statusCode": 301
+    },
+    {
+      "source": "/faculty/",
+      "destination": "https://www.sims.college/leadership",
+      "statusCode": 301
+    },
+    {
+      "source": "/extra-curricular-activities",
+      "destination": "https://www.sims.college/life-at-sims",
+      "statusCode": 301
+    },
+    {
+      "source": "/extra-curricular-activities/",
+      "destination": "https://www.sims.college/life-at-sims",
+      "statusCode": 301
+    },
+    {
+      "source": "/2862-2",
+      "destination": "https://www.sims.college/",
+      "statusCode": 301
+    },
+    {
+      "source": "/2862-2/",
+      "destination": "https://www.sims.college/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "https://www.sims.college/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/life-at-sims/",
+      "destination": "https://www.sims.college/life-at-sims",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.+)/",
+      "has": [
+        {
+          "type": "host",
+          "value": "sims.college"
+        }
+      ],
+      "destination": "https://www.sims.college/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "sims.college"
+        }
+      ],
+      "destination": "https://www.sims.college/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.+)/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-forwarded-proto",
+          "value": "http"
+        },
+        {
+          "type": "host",
+          "value": "www.sims.college"
+        }
+      ],
+      "destination": "https://www.sims.college/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-forwarded-proto",
+          "value": "http"
+        },
+        {
+          "type": "host",
+          "value": "www.sims.college"
+        }
+      ],
+      "destination": "https://www.sims.college/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.+)/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.sims.college"
+        }
+      ],
+      "destination": "https://www.sims.college/:path",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
     {
       "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.sims.college"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(.*staging\\..*|.*\\.vercel\\.app|.*\\.onrender\\.com)$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(.*staging\\..*|.*\\.vercel\\.app|.*\\.onrender\\.com)$"
+        }
+      ],
+      "destination": "/robots-noindex.txt"
+    },
+    {
+      "source": "/((?!api/|assets/|og/|images/|attached_assets/|downloads/|favicon\\.|logo\\.png|robots\\.txt|robots-noindex\\.txt|sitemap\\.xml|google[a-z0-9]+\\.html).*)",
       "destination": "/index.html"
     }
   ]

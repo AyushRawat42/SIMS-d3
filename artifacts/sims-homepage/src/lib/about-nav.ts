@@ -22,7 +22,7 @@ export const ABOUT_NAV_LINKS = [
   {
     label: 'Articles & News',
     href: '/blog',
-    description: 'Fee guides, BPT & nursing career articles for parents',
+    description: 'BPT, nursing & paramedical career guides for parents',
   },
 ] as const;
 

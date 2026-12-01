@@ -18,6 +18,29 @@ const REQUIRED_BLOG_SLUGS = [
   'scholarships-education-loan-guide-nursing-paramedical-uttarakhand',
 ];
 
+const REQUIRED_PROGRAM_SLUGS = [
+  'bsc-nursing',
+  'post-basic-bsc-nursing',
+  'gnm',
+  'msc-nursing',
+  'bpt',
+  'bmlt',
+  'bmrit',
+  'b-optometry',
+  'bott',
+  'msc-microbiology',
+  'msc-medical-biochemistry',
+  'baslp',
+];
+
+const ALL_PUBLISHED_BLOG_SLUGS = [
+  ...REQUIRED_BLOG_SLUGS,
+  'bsc-nursing-vs-gnm-salary-scope-eligibility-uttarakhand',
+  'hnbumu-nursing-paramedical-counseling-guide-uttarakhand',
+  'bsc-nursing-vs-gnm-vs-bpt-scope-salary-uttarakhand',
+  'top-private-bsc-nursing-colleges-dehradun-affiliation-eligibility-checklist',
+];
+
 const MONEY_URLS = [
   `${origin}/`,
   `${origin}/programs/bsc-nursing`,
@@ -99,6 +122,7 @@ for (const file of files.sort()) {
   }
   if (jsonLd.count < 1) issues.push('missing JSON-LD');
   if (jsonLd.errors.length) issues.push(`JSON-LD ${jsonLd.errors[0]}`);
+  if (/https:\/\/sims\.college\b/.test(html)) issues.push('non-www sims.college URL in HTML');
   if (!title) issues.push('missing title');
   if (!description) issues.push('missing description');
   if (!ogImage) issues.push('missing og:image');
@@ -187,7 +211,34 @@ for (const slug of REQUIRED_BLOG_SLUGS) {
     if (!articleJsonLd.types.includes(type)) sitemapIssues.push(`${type} schema missing for ${loc}`);
   }
 }
-if (!sitemap.includes(`${origin}/programs/bsc-nursing`)) sitemapIssues.push('sitemap missing course pages');
+for (const slug of REQUIRED_PROGRAM_SLUGS) {
+  const loc = `${origin}/programs/${slug}`;
+  if (!sitemap.includes(`<loc>${loc}</loc>`)) sitemapIssues.push(`sitemap missing ${loc}`);
+  if (!fs.existsSync(path.join(distDir, 'programs', slug, 'index.html'))) {
+    sitemapIssues.push(`prerendered program missing ${loc}`);
+  }
+}
+for (const slug of ALL_PUBLISHED_BLOG_SLUGS) {
+  const loc = `${origin}/blog/${slug}`;
+  if (!sitemap.includes(`<loc>${loc}</loc>`)) sitemapIssues.push(`sitemap missing ${loc}`);
+  if (!fs.existsSync(path.join(distDir, 'blog', slug, 'index.html'))) {
+    sitemapIssues.push(`prerendered blog post missing ${loc}`);
+  }
+}
+for (const match of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  const loc = match[1];
+  if (!loc.startsWith(`${origin}/`)) sitemapIssues.push(`sitemap non-canonical origin: ${loc}`);
+  if (loc !== `${origin}/` && loc.endsWith('/')) sitemapIssues.push(`sitemap trailing slash: ${loc}`);
+}
+if (!robots.includes(`Sitemap: ${origin}/sitemap.xml`)) {
+  sitemapIssues.push('dist/public/robots.txt missing canonical Sitemap URL');
+}
+if (!fs.existsSync(path.join(distDir, 'robots-noindex.txt'))) {
+  sitemapIssues.push('dist/public/robots-noindex.txt missing');
+}
+if (!fs.existsSync(path.join(distDir, 'logo.png'))) {
+  sitemapIssues.push('dist/public/logo.png missing');
+}
 if (!sitemap.includes(`${origin}/about`)) sitemapIssues.push('sitemap missing static pages');
 
 console.log(`\nPages scanned: ${rows.length}. Failures: ${failures}.`);

@@ -13,7 +13,7 @@ export function CourseSchema({
   courseName,
   description,
   providerName = 'Sushila Institute of Medical Sciences',
-  providerSameAs = 'https://sims.college',
+  providerSameAs = 'https://www.sims.college',
   courseMode = 'Onsite',
   locationName = 'SIMS Campus Dehradun',
 }: CourseSchemaProps) {

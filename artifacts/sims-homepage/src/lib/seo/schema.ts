@@ -51,8 +51,8 @@ export function collegeSchema(): JsonLdValue {
     '@id': ORGANIZATION_ID,
     name: 'Sushila Institute of Medical Sciences',
     alternateName: 'SIMS Dehradun',
-    url: 'https://sims.college',
-    logo: 'https://sims.college/logo.png',
+    url: SITE_ORIGIN,
+    logo: `${SITE_ORIGIN}/logo.png`,
     description: 'A premier nursing and paramedical college located in Dehradun, Uttarakhand.',
     telephone: ['+91-9759761244', '+91-9759761243', '+91-9759761241'],
     address: {
@@ -117,8 +117,8 @@ export function courseSchema(program: CourseSchemaInput): JsonLdValue {
       '@type': 'CollegeOrUniversity',
       '@id': ORGANIZATION_ID,
       name: 'Sushila Institute of Medical Sciences',
-      url: 'https://sims.college',
-      sameAs: 'https://sims.college',
+      url: SITE_ORIGIN,
+      sameAs: SITE_ORIGIN,
     },
     hasCourseInstance: {
       '@type': 'CourseInstance',

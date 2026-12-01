@@ -18,11 +18,25 @@ function upsertMeta(attr: MetaAttr, key: string, content: string) {
   return { meta, created, previous };
 }
 
+function isStagingHostname(hostname: string): boolean {
+  const lower = hostname.toLowerCase();
+  return (
+    lower.includes('staging.') ||
+    lower.endsWith('.vercel.app') ||
+    lower.endsWith('.onrender.com')
+  );
+}
+
 function applyPageHead(head: PageHead) {
   const prevTitle = document.title;
   document.title = head.title;
+  const robotsValue =
+    typeof window !== 'undefined' && isStagingHostname(window.location.hostname)
+      ? 'noindex, nofollow'
+      : 'index, follow';
 
   const metas = [
+    upsertMeta('name', 'robots', robotsValue),
     upsertMeta('name', 'description', head.description),
     upsertMeta('name', 'keywords', head.keywords),
     upsertMeta('property', 'og:title', head.openGraph.title),

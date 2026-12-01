@@ -206,7 +206,7 @@ export const SITE_CONTENT = {
     whatsappNumber: WHATSAPP_CONTACT.display,
   },
   footer: {
-    address: "SUSHILA INSTITUTE OF MEDICAL SCIENCES\n8VRF+25, Central Hope Town, Uttarakhand 248011, India",
+    address: "SUSHILA INSTITUTE OF MEDICAL SCIENCES\n8VRF+25, Central Hope Town, Dehradun, Uttarakhand 248197, India",
     links: [
       "Admission Procedure",
       "About Us",
@@ -261,7 +261,7 @@ export const SITE_CONTENT = {
         { display: "+91 9759761241", tel: "+919759761241" },
       ],
       email: "Info@sims.college",
-      web: "sims.college"
+      web: "www.sims.college"
     },
     copyright: "Recognized by Ministry of Health & Family Welfare | Approved by Government of Uttarakhand\n© 2025 Sushila Institute of Medical Sciences. All rights reserved."
   }

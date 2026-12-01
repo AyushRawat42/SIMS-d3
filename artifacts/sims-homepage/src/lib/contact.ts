@@ -27,7 +27,7 @@ export const CONTACT_DETAILS = {
   email: 'Info@sims.college',
   officeHours: 'Monday to Saturday, 9 AM – 5 PM',
   officeHoursNote: 'Closed on Sundays and public holidays (confirm with admissions for exceptions).',
-  website: 'https://sims.college',
+  website: 'https://www.sims.college',
   inquiryNote: 'For admissions and general inquiries',
 };
 

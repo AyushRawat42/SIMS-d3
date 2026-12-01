@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE_ORIGIN } from '@/lib/seo/urls';
 
 export interface CourseSchemaProps {
   courseName: string;
@@ -13,7 +14,7 @@ export function CourseSchema({
   courseName,
   description,
   providerName = 'Sushila Institute of Medical Sciences',
-  providerSameAs = 'https://sims.college',
+  providerSameAs = SITE_ORIGIN,
   courseMode = 'Onsite',
   locationName = 'SIMS Campus Dehradun',
 }: CourseSchemaProps) {
