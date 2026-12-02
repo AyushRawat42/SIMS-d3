@@ -23,6 +23,7 @@ import { CONTACT_DETAILS, MAP_CONFIG } from '@/lib/contact';
 import { SITE_CONTENT } from '@/lib/site-content';
 import { isPublicSiteHref } from '@/lib/public-routes';
 import { RelatedBlogGuides } from '@/components/RelatedBlogGuides';
+import { OfficialVerificationNotice } from '@/components/OfficialVerificationNotice';
 import { NURSING_HUB_GUIDES } from '@/lib/blog-internal-links';
 import {
   ADMISSIONS_PAGE,
@@ -291,6 +292,7 @@ export function AdmissionsPage() {
             subtitle="Need help with eligibility, documents, or the current intake? Reach our admissions team."
             className="mb-8"
           />
+          <OfficialVerificationNotice showContactLink className="mb-8 max-w-4xl" />
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-5 mb-8">
             <a
               href={`tel:${primaryPhone.tel}`}

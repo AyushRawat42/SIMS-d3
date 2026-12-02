@@ -84,6 +84,24 @@ const SCHOLARSHIPS: RelatedGuide = {
   blurb: 'Organize bank documents and check current NSP and Uttarakhand scholarship requirements.',
 };
 
+const BASLP_GUIDE: RelatedGuide = {
+  href: blogPostPath('baslp-course-uttarakhand-eligibility-scope-career-2027'),
+  label: 'BASLP course eligibility, clinical scope & careers (2027–28)',
+  blurb: 'Audiology vs speech-language pathology, 4-year training, HNBUMU pathway & hospital roles.',
+};
+
+const BOTT_BMLT_BMRIT_GUIDE: RelatedGuide = {
+  href: blogPostPath('bott-vs-bmlt-vs-bmrit-paramedical-courses-uttarakhand'),
+  label: 'BOTT vs BMLT vs BMRIT paramedical comparison (2027–28)',
+  blurb: 'Compare OT suites, diagnostic pathology labs, and medical imaging duties after 12th Science.',
+};
+
+const MSC_MICRO_BIOCHEM_GUIDE: RelatedGuide = {
+  href: blogPostPath('msc-medical-microbiology-vs-biochemistry-career-uttarakhand'),
+  label: 'M.Sc Medical Microbiology vs Biochemistry (2027–28)',
+  blurb: 'Compare eligibility, lab instrumentation, NABL diagnostic roles & research pathways.',
+};
+
 function onlyPublished(guides: RelatedGuide[]): RelatedGuide[] {
   return guides.filter((g) => isPublicSiteHref(g.href));
 }
@@ -126,7 +144,29 @@ export function guidesForProgram(slug: string): RelatedGuide[] {
       return onlyPublished([BPT_VS_NURSING, COMPARE, BPT, CLINICAL_POSTINGS, CAMPUS]);
     case 'bmlt':
     case 'bmrit':
-      return onlyPublished([PARAMEDICAL, CLINICAL_POSTINGS, SCHOLARSHIPS, HOSTEL, COUNSELING, CAMPUS]);
+      return onlyPublished([
+        BOTT_BMLT_BMRIT_GUIDE,
+        PARAMEDICAL,
+        CLINICAL_POSTINGS,
+        SCHOLARSHIPS,
+        HOSTEL,
+        COUNSELING,
+        CAMPUS,
+      ]);
+    case 'bott':
+      return onlyPublished([
+        BOTT_BMLT_BMRIT_GUIDE,
+        CLINICAL_POSTINGS,
+        COUNSELING,
+        SCHOLARSHIPS,
+        HOSTEL,
+        CAMPUS,
+      ]);
+    case 'baslp':
+      return onlyPublished([BASLP_GUIDE, COUNSELING, CLINICAL_POSTINGS, SCHOLARSHIPS, CAMPUS]);
+    case 'msc-microbiology':
+    case 'msc-medical-biochemistry':
+      return onlyPublished([MSC_MICRO_BIOCHEM_GUIDE, CLINICAL_POSTINGS, CAMPUS, COUNSELING]);
     default:
       return onlyPublished([COUNSELING, CAMPUS]);
   }

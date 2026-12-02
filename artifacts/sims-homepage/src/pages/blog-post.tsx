@@ -1449,6 +1449,52 @@ function ResourceGuideBody({
                 ))}
               </ul>
             ) : null}
+            {section.table ? (
+              <div className="w-full overflow-x-auto my-6 rounded-xl border border-sims-border bg-white shadow-sm">
+                <table className="w-full min-w-[540px] text-left text-sm border-collapse">
+                  <caption className="sr-only">{section.table.caption}</caption>
+                  <thead>
+                    <tr className="bg-sims-primary text-white">
+                      {section.table.headers.map((header) => (
+                        <th key={header} scope="col" className="px-4 py-3 font-semibold">
+                          {header}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-sims-border">
+                    {section.table.rows.map((row, rowIndex) => (
+                      <tr
+                        key={row[0]}
+                        className={rowIndex % 2 === 0 ? 'bg-white' : 'bg-sims-surface/70'}
+                      >
+                        <th scope="row" className="px-4 py-3.5 font-semibold text-sims-primary align-top">
+                          {row[0]}
+                        </th>
+                        {row.slice(1).map((cell, cellIndex) => (
+                          <td key={cellIndex} className="px-4 py-3.5 text-sims-text-muted align-top leading-relaxed">
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : null}
+            {section.links?.length ? (
+              <div className="mt-5 flex flex-wrap gap-2.5">
+                {publicNavLinks(section.links).map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="inline-flex items-center min-h-[44px] rounded-lg border border-sims-primary/25 bg-white px-3.5 py-2 text-sm font-semibold text-sims-primary hover:bg-sims-primary hover:text-white transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
+            ) : null}
             {section.subsections?.map((subsection) => (
               <div key={subsection.heading} className="mt-6">
                 <h3 className="mb-3 font-display text-lg font-bold leading-snug text-sims-primary sm:text-xl">

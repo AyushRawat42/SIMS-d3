@@ -67,6 +67,9 @@ const ARTICLE_PRIMARY_SLUG: Record<string, string> = {
   'bpt-vs-bsc-nursing-career-scope-comparison': 'bpt',
   'hospital-clinical-postings-practical-training-sims-dehradun': 'bmlt',
   'scholarships-education-loan-guide-nursing-paramedical-uttarakhand': 'bsc-nursing',
+  'baslp-course-uttarakhand-eligibility-scope-career-2027': 'baslp',
+  'bott-vs-bmlt-vs-bmrit-paramedical-courses-uttarakhand': 'bott',
+  'msc-medical-microbiology-vs-biochemistry-career-uttarakhand': 'msc-microbiology',
 };
 
 export function primaryProgramSlugForArticle(articleSlug: string): string | undefined {

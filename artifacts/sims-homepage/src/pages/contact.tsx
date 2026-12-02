@@ -17,6 +17,7 @@ import { Footer } from '@/components/Footer';
 import { ContactModal } from '@/components/ContactModal';
 import { SectionHeading } from '@/components/Shared';
 import { SocialFeedGrid } from '@/components/SocialFeedGrid';
+import { OfficialVerificationNotice } from '@/components/OfficialVerificationNotice';
 import { Button } from '@/components/ui/button';
 import { trackAdmissionFormSubmit } from '@/lib/analytics/trackLead';
 import { usePageSeo } from '@/lib/seo';
@@ -443,6 +444,7 @@ export function ContactPage() {
             </div>
 
             <div className="lg:col-span-7">
+              <OfficialVerificationNotice className="mb-6" />
               <div className="rounded-2xl border border-sims-border bg-white p-6 md:p-8 shadow-sm">
                 {isSuccess ? (
                   <div className="flex flex-col items-center justify-center py-10 text-center">

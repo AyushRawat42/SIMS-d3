@@ -4,6 +4,7 @@ import { ArrowRight, CalendarDays, Clock, Search } from 'lucide-react';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { ContactModal } from '@/components/ContactModal';
+import { OfficialVerificationNotice } from '@/components/OfficialVerificationNotice';
 import { SectionHeading } from '@/components/Shared';
 import { Button } from '@/components/ui/button';
 import { usePageSeo } from '@/lib/seo';
@@ -80,6 +81,9 @@ export function BlogIndexPage() {
             >
               Apply Now
             </Button>
+            <div className="mt-4">
+              <OfficialVerificationNotice variant="compact" tone="dark" />
+            </div>
           </div>
         </div>
       </section>
@@ -136,27 +140,29 @@ export function BlogIndexPage() {
           {posts.length > 0 ? (
             <ul className="grid grid-cols-1 gap-4 sm:gap-6 max-w-4xl">
               {posts.map((post) => {
-              const ctaLabel = isFeeStructurePost(post)
-                ? 'Read fee guide'
-                : isNursingUpgradePost(post)
-                  ? 'Compare PB B.Sc vs M.Sc'
-                  : isCareerGuidePost(post)
-                    ? 'Read BPT career guide'
-                    : isCampusTourPost(post)
-                      ? 'Take the campus photo tour'
-                      : isResourceGuidePost(post)
-                        ? post.slug === 'hnbumu-nursing-paramedical-entrance-exam-preparation-syllabus'
-                          ? 'View the HNBUMU study plan'
-                          : post.slug === 'bpt-vs-bsc-nursing-career-scope-comparison'
-                            ? 'Compare BPT and B.Sc Nursing'
-                            : post.slug === 'hospital-clinical-postings-practical-training-sims-dehradun'
-                              ? 'Explore clinical training'
-                              : post.slug === 'scholarships-education-loan-guide-nursing-paramedical-uttarakhand'
-                                ? 'Read the scholarship guide'
-                                : post.slug.startsWith('hnbumu')
-                                  ? 'Read HNBUMU counseling guide'
-                                  : 'Compare B.Sc, GNM and BPT'
-                        : 'Read college guide';
+              const ctaLabel =
+                post.cardCtaLabel ??
+                (isFeeStructurePost(post)
+                  ? 'Read fee guide'
+                  : isNursingUpgradePost(post)
+                    ? 'Compare PB B.Sc vs M.Sc'
+                    : isCareerGuidePost(post)
+                      ? 'Read BPT career guide'
+                      : isCampusTourPost(post)
+                        ? 'Take the campus photo tour'
+                        : isResourceGuidePost(post)
+                          ? post.slug === 'hnbumu-nursing-paramedical-entrance-exam-preparation-syllabus'
+                            ? 'View the HNBUMU study plan'
+                            : post.slug === 'bpt-vs-bsc-nursing-career-scope-comparison'
+                              ? 'Compare BPT and B.Sc Nursing'
+                              : post.slug === 'hospital-clinical-postings-practical-training-sims-dehradun'
+                                ? 'Explore clinical training'
+                                : post.slug === 'scholarships-education-loan-guide-nursing-paramedical-uttarakhand'
+                                  ? 'Read the scholarship guide'
+                                  : post.slug.startsWith('hnbumu')
+                                    ? 'Read HNBUMU counseling guide'
+                                    : 'Compare B.Sc, GNM and BPT'
+                          : 'Read college guide');
               return (
                 <li key={post.slug} className="min-w-0">
                   <article className="rounded-2xl border border-sims-border bg-white p-4 sm:p-6 md:p-8 shadow-sm hover:shadow-md hover:border-sims-primary/25 transition-all duration-200">

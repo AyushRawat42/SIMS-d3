@@ -13,6 +13,11 @@ import {
   HOSTEL_SAFETY_POST,
   PARAMEDICAL_CAREER_POST,
 } from '@/lib/blog-resource-guides';
+import {
+  BASLP_GUIDE_POST,
+  BOTT_BMLT_BMRIT_POST,
+  MSC_MICRO_VS_BIOCHEM_POST,
+} from '@/lib/blog-gap-guides';
 import type { ResponsiveImage } from '@/lib/responsive-image';
 import {
   DSC00177_scaled,
@@ -91,6 +96,8 @@ export type BlogPostBase = {
   keywords: string[];
   excerpt: string;
   breadcrumbLabel: string;
+  /** Optional custom button label on the /blog index card. */
+  cardCtaLabel?: string;
   /** Direct-answer opening for featured snippet / above-the-fold clarity. */
   directAnswer: string;
   faqs: BlogFaq[];
@@ -260,10 +267,18 @@ export type NursingUpgradePost = BlogPostBase & {
   exploreLinks: { href: string; label: string }[];
 };
 
+export type GuideSectionTable = {
+  caption: string;
+  headers: string[];
+  rows: string[][];
+};
+
 export type GuideSection = {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  table?: GuideSectionTable;
+  links?: { href: string; label: string }[];
   subsections?: {
     heading: string;
     paragraphs: string[];
@@ -1358,6 +1373,9 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  BASLP_GUIDE_POST,
+  BOTT_BMLT_BMRIT_POST,
+  MSC_MICRO_VS_BIOCHEM_POST,
   PARAMEDICAL_CAREER_POST,
   HOSTEL_SAFETY_POST,
   BSC_VS_GNM_POST,

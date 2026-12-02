@@ -394,6 +394,45 @@ const REGISTRY_LIST: SeoEntry[] = [
       'Guides for BPT, B.Sc Nursing, GNM, Post Basic vs M.Sc, fees, and admissions at Sushila Institute of Medical Sciences (SIMS), Dehradun — clear advice for students and parents.',
     keywords: ['SIMS blog', 'nursing admission guide Dehradun', 'BPT vs nursing Uttarakhand'],
   }),
+  blogPostSeo({
+    slug: 'baslp-course-uttarakhand-eligibility-scope-career-2027',
+    metaTitle: 'BASLP Course in Uttarakhand (2027–28): Eligibility & Scope',
+    metaDescription:
+      'Explore BASLP (Audiology & Speech-Language Pathology) in Uttarakhand for 2027–28: 12th eligibility, 4-year structure, hospital careers & SIMS Dehradun.',
+    keywords: [
+      'BASLP course Uttarakhand',
+      'BASLP college Dehradun',
+      'Bachelor of Audiology and Speech-Language Pathology',
+      'BASLP eligibility 2027',
+      'SIMS Dehradun BASLP',
+    ],
+  }),
+  blogPostSeo({
+    slug: 'bott-vs-bmlt-vs-bmrit-paramedical-courses-uttarakhand',
+    metaTitle: 'BOTT vs BMLT vs BMRIT (2027–28): Which Course Is Better?',
+    metaDescription:
+      'Compare BOTT, BMLT & BMRIT in Uttarakhand for 2027–28: eligibility, OT vs lab vs radiology duties, hospital career scope & courses at SIMS Dehradun.',
+    keywords: [
+      'BOTT vs BMLT vs BMRIT',
+      'paramedical courses Uttarakhand',
+      'BOTT course Dehradun',
+      'BMLT vs BMRIT scope',
+      'SIMS Dehradun paramedical',
+    ],
+  }),
+  blogPostSeo({
+    slug: 'msc-medical-microbiology-vs-biochemistry-career-uttarakhand',
+    metaTitle: 'M.Sc Medical Microbiology vs Biochemistry (2027–28 Careers)',
+    metaDescription:
+      'Compare M.Sc Medical Microbiology vs M.Sc Medical Biochemistry for 2027–28: eligibility, diagnostic lab & research careers, syllabus & SIMS Dehradun.',
+    keywords: [
+      'M.Sc Medical Microbiology Dehradun',
+      'M.Sc Medical Biochemistry Uttarakhand',
+      'M.Sc Medical Microbiology vs Biochemistry',
+      'postgraduate paramedical courses Dehradun',
+      'SIMS Dehradun M.Sc',
+    ],
+  }),
 ];
 
 const BY_PATH = new Map(REGISTRY_LIST.map((entry) => [entry.path, entry]));

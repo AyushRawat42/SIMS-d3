@@ -16,6 +16,9 @@ const REQUIRED_BLOG_SLUGS = [
   'bpt-vs-bsc-nursing-career-scope-comparison',
   'hospital-clinical-postings-practical-training-sims-dehradun',
   'scholarships-education-loan-guide-nursing-paramedical-uttarakhand',
+  'baslp-course-uttarakhand-eligibility-scope-career-2027',
+  'bott-vs-bmlt-vs-bmrit-paramedical-courses-uttarakhand',
+  'msc-medical-microbiology-vs-biochemistry-career-uttarakhand',
 ];
 
 const REQUIRED_PROGRAM_SLUGS = [
@@ -256,6 +259,13 @@ if (/maximum-scale=1|user-scalable=no/i.test(homeHtml)) {
   sitemapIssues.push('dist/public/index.html viewport restricts zoom');
 }
 if (!sitemap.includes(`${origin}/about`)) sitemapIssues.push('sitemap missing static pages');
+
+for (const verifiedRoute of ['admissions', 'contact-us']) {
+  const verifiedHtml = fs.readFileSync(path.join(distDir, verifiedRoute, 'index.html'), 'utf8');
+  if (!verifiedHtml.includes('Official Admissions Verification (2027–28)')) {
+    sitemapIssues.push(`OfficialVerificationNotice missing on /${verifiedRoute}`);
+  }
+}
 
 console.log(`\nPages scanned: ${rows.length}. Failures: ${failures}.`);
 if (sitemapIssues.length) {
