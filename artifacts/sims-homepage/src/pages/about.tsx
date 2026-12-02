@@ -48,6 +48,8 @@ export function AboutPage() {
       <Header onApplyClick={() => setModalOpen(true)} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
+      <main id="main-content">
+
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
@@ -74,7 +76,7 @@ export function AboutPage() {
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <Button
                 size="lg"
-                className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+                className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
                 onClick={() => setModalOpen(true)}
               >
                 Apply Now
@@ -265,7 +267,7 @@ export function AboutPage() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button
               size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+              className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
               onClick={() => setModalOpen(true)}
             >
               Apply Now
@@ -289,6 +291,8 @@ export function AboutPage() {
           </div>
         </div>
       </section>
+
+      </main>
 
       <Footer />
     </div>

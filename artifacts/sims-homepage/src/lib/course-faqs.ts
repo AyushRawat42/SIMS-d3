@@ -59,7 +59,7 @@ export const COURSE_FAQS: Record<string, CourseFaq[]> = {
     {
       question: 'Do Post Basic students still get clinical postings in Dehradun?',
       answer:
-        'Yes. The programme builds on GNM ward experience with advanced practice, nursing education, research, and administration, plus specialty clinical exposure through the institute’s Dehradun hospital tie-up network and campus skills labs. Working nurses should confirm the theory and posting timetable for 2026–27 in counselling.',
+        'Yes. The programme builds on GNM ward experience with advanced practice, nursing education, research, and administration, plus specialty clinical exposure through the institute’s Dehradun hospital tie-up network and campus skills labs. Working nurses should confirm the theory and posting timetable for 2027–28 in counselling.',
     },
     {
       question: 'Is hostel, mess, and transport available for Post Basic B.Sc Nursing?',

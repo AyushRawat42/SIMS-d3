@@ -5,10 +5,10 @@ export const HNBUMU_COUNSELING_POST: ResourceGuidePost = {
   slug: 'hnbumu-nursing-paramedical-counseling-guide-uttarakhand',
   published: true,
   category: 'HNBUMU Exams & Counseling',
-  title: 'HNBUMU Nursing & Paramedical Entrance Exam Counseling Guide',
-  metaTitle: 'HNBUMU Nursing & Paramedical Counseling Guide | SIMS',
+  title: 'HNBUMU Nursing & Paramedical Counselling 2027–28: Complete Uttarakhand Portal Guide',
+  metaTitle: 'HNBUMU Nursing & Paramedical Counselling 2027–28 Guide',
   metaDescription:
-    'Step-by-step HNBUMU nursing and paramedical counseling for Uttarakhand: registration, documents, choice filling, allotment rounds, and locking SIMS Dehradun.',
+    'Step-by-step HNBUMU 2027–28 counselling guide for Uttarakhand B.Sc Nursing, GNM, BPT & BMLT: portal registration, choice filling, seat allotment & documents.',
   publishedAt: '2026-10-09',
   updatedAt: '2026-10-09',
   author: 'SIMS Admissions',
@@ -24,6 +24,20 @@ export const HNBUMU_COUNSELING_POST: ResourceGuidePost = {
     'A parent’s walkthrough of HNBUMU nursing and paramedical counseling: registration, the document file, choice filling, allotment rounds, and how to lock SIMS Dehradun.',
   directAnswer:
     'Hemwati Nandan Bahuguna Uttarakhand Medical Education University (HNBUMU) counseling matches a rank or qualifying result to a nursing or paramedical seat. For SIMS Dehradun, most seats follow an All India entrance examination plus an institute interview (about 75%), with a notified share of NRI/sponsored seats using qualifying marks plus an interview. Undergraduate eligibility is generally a recognised 10+2 with PCB/PCM at a minimum 45% aggregate, with category relaxation as per norms. Register on the notice for that year, fill choices only after the document file is complete, and lock Sushila Institute of Medical Sciences, Dehradun against the exact course name. Portal clicks change every session — follow the current HNBUMU notice before you travel to Sheeshambara, Chakrata Road.',
+  keyTakeaways: {
+    heading: 'Key Takeaways (2027–28)',
+    summary:
+      'HNBUMU 2027–28 counselling allocates Uttarakhand nursing and paramedical seats through portal registration, document verification, choice locking, and allotment rounds. Keep 10th/12th PCB mark sheets, admit/rank card, domicile, and category certificates ready before locking Sushila Institute of Medical Sciences, Dehradun. Confirm the 2027–28 fee schedule directly with SIMS Admissions.',
+    links: [
+      { href: '/admissions', label: 'SIMS 2027–28 Admissions' },
+      { href: '/programs/bsc-nursing', label: 'B.Sc Nursing' },
+      { href: '/programs/gnm', label: 'GNM Nursing' },
+      {
+        href: '/blog/hnbumu-nursing-paramedical-entrance-exam-preparation-syllabus',
+        label: 'HNBUMU Entrance Syllabus Guide',
+      },
+    ],
+  },
   sections: [
     {
       heading: 'What HNBUMU counseling means for SIMS applicants',
@@ -101,9 +115,12 @@ export const HNBUMU_COUNSELING_POST: ResourceGuidePost = {
   ],
   exploreLinks: [
     { href: '/admissions', label: 'Admissions procedure' },
-    { href: '/nursing', label: 'Nursing programmes' },
     { href: '/programs/bsc-nursing', label: 'B.Sc Nursing admission in Dehradun' },
     { href: '/programs/gnm', label: 'GNM nursing diploma in Dehradun' },
+    {
+      href: '/blog/hnbumu-nursing-paramedical-entrance-exam-preparation-syllabus',
+      label: 'HNBUMU entrance exam preparation & syllabus',
+    },
     { href: '/programs/bpt', label: 'Bachelor of Physiotherapy (BPT) course details' },
   ],
   faqs: [
@@ -458,10 +475,10 @@ export const PARAMEDICAL_CAREER_POST: ResourceGuidePost = {
   published: true,
   category: 'Physiotherapy & Paramedical',
   title:
-    'Paramedical Career Scope in India: Why BMLT & B.Sc MRIT Are High-Demand Courses After 12th',
-  metaTitle: 'BMLT & B.Sc MRIT Career Scope After 12th | SIMS Dehradun',
+    'Best Private BMLT & Radiology (BMRIT) Colleges & Career Scope in Uttarakhand (2027–28)',
+  metaTitle: 'Best BMLT & Radiology Colleges in Uttarakhand (2027 Scope)',
   metaDescription:
-    'BMLT and B.Sc MRIT (BMRIT) after 12th science: hospital lab and radiology roles, Uttarakhand starting-pay planning bands, and SIMS Dehradun admission.',
+    'Looking for private BMLT or Radiology (BMRIT) colleges in Uttarakhand? Compare 2027–28 eligibility, lab training, hospital jobs & career scope after 12th PCB.',
   publishedAt: '2026-10-20',
   updatedAt: '2026-10-20',
   author: 'SIMS Admissions',
@@ -477,6 +494,27 @@ export const PARAMEDICAL_CAREER_POST: ResourceGuidePost = {
     'Why hospital laboratories and radiology departments keep hiring after 12th science, how BMLT differs from B.Sc MRIT / BMRIT, and what early-career pay looks like as a planning band.',
   directAnswer:
     'BMLT and B.Sc MRIT (published at SIMS as BMRIT) are 3-year degrees plus a 6-month internship after 10+2 science. BMLT trains for hospital laboratories, pathology, and blood bank. B.Sc MRIT trains for X-ray, CT, MRI, and ultrasound support under radiation-safety rules. SIMS does not publish a starting salary. Pay varies by city, shift, and employer.',
+  keyTakeaways: {
+    heading: 'Key Takeaways (2027–28)',
+    summary:
+      'BMLT, BMRIT (B.Sc MRIT), BOTT, and BPT offer strong 2027–28 hospital and diagnostic careers in Uttarakhand after 10+2 science (PCB/PCM). Affiliated with HNBUMU, SIMS Dehradun pairs classroom study with mandatory clinical internships across pathology labs, radiology suites, operation theatres, and rehab centres. Confirm 2027–28 fees with Admissions.',
+    table: {
+      caption: 'SIMS Dehradun paramedical degree options for 2027–28',
+      headers: ['Program', 'Duration', 'Core Clinical Training & Roles'],
+      rows: [
+        ['BMLT', '3 Years + 6 Months Internship', 'Pathology, biochemistry, microbiology & blood bank diagnostics'],
+        ['BMRIT (B.Sc MRIT)', '3 Years + 6 Months Internship', 'X-ray, CT, MRI, ultrasound & radiation-safety workflows'],
+        ['BOTT', '3–4 Years', 'Operation theatre suites, surgical assistance & anesthesia support'],
+        ['BPT', '4.5 Years + 6 Months Internship', 'Orthopaedic, neuro & sports physiotherapy rehabilitation'],
+      ],
+    },
+    links: [
+      { href: '/programs/bmlt', label: 'BMLT at SIMS Dehradun' },
+      { href: '/programs/bmrit', label: 'BMRIT (Radiology)' },
+      { href: '/programs/bott', label: 'BOTT (Operation Theatre)' },
+      { href: '/programs/bpt', label: 'BPT (Physiotherapy)' },
+    ],
+  },
   sections: [
     {
       heading: 'Why laboratories and imaging departments hire after 12th science',
@@ -552,15 +590,9 @@ export const PARAMEDICAL_CAREER_POST: ResourceGuidePost = {
   exploreLinks: [
     { href: '/programs/bmlt', label: 'BMLT admission in Dehradun' },
     { href: '/programs/bmrit', label: 'BMRIT / B.Sc MRIT course details' },
+    { href: '/programs/bott', label: 'BOTT Operation Theatre Technology' },
+    { href: '/programs/bpt', label: 'BPT Physiotherapy program' },
     { href: '/admissions', label: 'Admissions procedure' },
-    {
-      href: '/blog/hnbumu-nursing-paramedical-counseling-guide-uttarakhand',
-      label: 'HNBUMU counseling guide',
-    },
-    {
-      href: '/blog/inside-sims-dehradun-photo-facility-tour-nursing-labs-campus',
-      label: 'Campus photo and facility tour',
-    },
   ],
   faqs: [
     {

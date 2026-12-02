@@ -14,7 +14,7 @@ export const SITE_CONTENT = {
   header: {
     logoText: "SUSHILA INSTITUTE OF MEDICAL SCIENCES",
     tagline: "Dehradun, Uttarakhand",
-    announcement: "Admission Open 2026–27 | B.Sc. Nursing · BPT · BMLT · BMRIT · B.O.T.T · B.Optometry · B.A.S.L.P · GNM · P.B. B.Sc Nursing · M.Sc. Nursing · M.Sc. Medical Microbiology · M.Sc. Medical Biochemistry",
+    announcement: "Admissions Open 2027–28 | B.Sc. Nursing · BPT · BMLT · BMRIT · B.O.T.T · B.Optometry · B.A.S.L.P · GNM · P.B. B.Sc Nursing · M.Sc. Nursing · M.Sc. Medical Microbiology · M.Sc. Medical Biochemistry",
     navLinks: [
       { label: "Home", href: "#home" },
       { label: "About", href: "/about" },
@@ -263,6 +263,6 @@ export const SITE_CONTENT = {
       email: "Info@sims.college",
       web: "www.sims.college"
     },
-    copyright: "Recognized by Ministry of Health & Family Welfare | Approved by Government of Uttarakhand\n© 2025 Sushila Institute of Medical Sciences. All rights reserved."
+    copyright: `Recognized by Ministry of Health & Family Welfare | Approved by Government of Uttarakhand\n© ${new Date().getFullYear()} Sushila Institute of Medical Sciences. All rights reserved.`
   }
 };

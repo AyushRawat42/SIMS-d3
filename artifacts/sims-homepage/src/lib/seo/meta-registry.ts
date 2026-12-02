@@ -3,7 +3,7 @@
  * `lastUpdated` is the date a title was last tuned for search CTR tests.
  */
 
-export const SEO_TUNED_AT = '2026-10-20';
+export const SEO_TUNED_AT = '2026-12-01';
 
 export const FALLBACK_KEYWORDS = ['SIMS Dehradun', 'HNBUMU', 'Chakrata Road Dehradun'];
 
@@ -87,12 +87,12 @@ const DEHRADUN_CORE = [
 const REGISTRY_LIST: SeoEntry[] = [
   contentSeo({
     path: '/',
-    seoTitle: 'Nursing College in Dehradun | SIMS Admissions',
+    seoTitle: 'SIMS Dehradun: Nursing & Medical Sciences College (2027–28)',
     seoDescription:
-      'INC & HNBUMU approved nursing and paramedical college on Chakrata Road, Dehradun. Compare courses and clinical training. Book a counselling call.',
-    ogTitle: 'SIMS Dehradun — Admissions for Students & Parents',
+      'Sushila Institute of Medical Sciences (SIMS), Dehradun. HNBUMU & INC approved B.Sc Nursing, GNM, BPT, BMLT & BMRIT. Admissions open for 2027–28. Enquire now.',
+    ogTitle: 'SIMS Dehradun: Nursing & Medical Sciences College (2027–28)',
     ogDescription:
-      'INC and HNBUMU approved nursing college on Chakrata Road. Clinical training, campus safety, and counselling for families. Admissions open.',
+      'Sushila Institute of Medical Sciences (SIMS), Dehradun. HNBUMU & INC approved B.Sc Nursing, GNM, BPT, BMLT & BMRIT. Admissions open for 2027–28. Enquire now.',
     keywords: DEHRADUN_CORE,
   }),
   contentSeo({
@@ -129,12 +129,12 @@ const REGISTRY_LIST: SeoEntry[] = [
   }),
   contentSeo({
     path: '/admissions',
-    seoTitle: 'SIMS Dehradun Admissions 2026 | Apply Now',
+    seoTitle: 'SIMS Dehradun Admissions 2027–28: Eligibility & Apply',
     seoDescription:
-      'See eligibility, seats, and admission steps for nursing and paramedical courses at SIMS Dehradun. Apply or book a counselling call today.',
-    ogTitle: 'SIMS Dehradun Admissions — Apply with Your Family',
+      'Apply for 2027–28 Nursing & Paramedical admissions at SIMS Dehradun. Check HNBUMU counselling dates, 12th PCB eligibility, documents & direct enquiry steps.',
+    ogTitle: 'SIMS Dehradun Admissions 2027–28: Eligibility & Apply',
     ogDescription:
-      'Clear admission steps at an INC and HNBUMU approved college. Ask about clinical training, campus safety, and the next counselling date.',
+      'Apply for 2027–28 Nursing & Paramedical admissions at SIMS Dehradun. Check HNBUMU counselling dates, 12th PCB eligibility, documents & direct enquiry steps.',
     keywords: [
       'SIMS admissions Dehradun',
       'nursing admission Uttarakhand',
@@ -177,12 +177,12 @@ const REGISTRY_LIST: SeoEntry[] = [
   }),
   contentSeo({
     path: '/programs/bsc-nursing',
-    seoTitle: 'B.Sc Nursing in Dehradun | SIMS | Apply 2026',
+    seoTitle: 'B.Sc Nursing College in Dehradun | SIMS (Admissions 2027)',
     seoDescription:
-      '4-year B.Sc Nursing at SIMS Dehradun with skills labs and hospital training. INC & HNBUMU approved. Check eligibility and apply now.',
-    ogTitle: 'B.Sc Nursing at SIMS Dehradun',
+      'Study 4-year B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). Check 2027–28 eligibility, clinical hospital postings, syllabus & apply via WhatsApp.',
+    ogTitle: 'B.Sc Nursing College in Dehradun | SIMS (Admissions 2027)',
     ogDescription:
-      'A 4-year B.Sc Nursing seat on an INC and HNBUMU approved campus. Skills labs, hospital training, and a secure Chakrata Road college.',
+      'Study 4-year B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). Check 2027–28 eligibility, clinical hospital postings, syllabus & apply via WhatsApp.',
     keywords: [
       'B.Sc Nursing Dehradun',
       'B.Sc Nursing admission Uttarakhand',
@@ -193,12 +193,12 @@ const REGISTRY_LIST: SeoEntry[] = [
   }),
   contentSeo({
     path: '/programs/gnm',
-    seoTitle: 'GNM Nursing College in Dehradun | SIMS',
+    seoTitle: 'GNM Nursing College in Dehradun | SIMS (2027–28)',
     seoDescription:
-      '3-year GNM at SIMS Dehradun with bedside skills and clinical postings. HNBUMU guidance and INC-aligned training. Ask about the next intake.',
-    ogTitle: 'GNM Nursing at SIMS Dehradun',
+      '3-year GNM diploma at SIMS Dehradun with hospital training & midwifery labs. INC & HNBUMU aligned program after 10+2. Enquire for 2027–28 admissions.',
+    ogTitle: 'GNM Nursing College in Dehradun | SIMS (2027–28)',
     ogDescription:
-      'GNM training at an INC and HNBUMU approved college on Chakrata Road. Clinical postings and a campus families can visit. Admissions open.',
+      '3-year GNM diploma at SIMS Dehradun with hospital training & midwifery labs. INC & HNBUMU aligned program after 10+2. Enquire for 2027–28 admissions.',
     keywords: [
       'GNM college Dehradun',
       'GNM admission Uttarakhand',
@@ -209,12 +209,12 @@ const REGISTRY_LIST: SeoEntry[] = [
   }),
   contentSeo({
     path: '/programs/post-basic-bsc-nursing',
-    seoTitle: 'Post Basic B.Sc Nursing in Dehradun | SIMS',
+    seoTitle: 'Post Basic B.Sc Nursing in Dehradun | SIMS (2027–28)',
     seoDescription:
-      'Upgrade GNM to a bachelor’s degree at SIMS Dehradun. HNBUMU-affiliated Post Basic B.Sc Nursing with clinical training. Book a counselling call.',
-    ogTitle: 'Post Basic B.Sc Nursing at SIMS',
+      'Upgrade GNM to Post Basic B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). 2-year degree with clinical postings. Apply for 2027–28 intake.',
+    ogTitle: 'Post Basic B.Sc Nursing in Dehradun | SIMS (2027–28)',
     ogDescription:
-      'GNM nurses can upgrade at an INC and HNBUMU approved Dehradun campus. Clinical training on Chakrata Road. Talk with admissions.',
+      'Upgrade GNM to Post Basic B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). 2-year degree with clinical postings. Apply for 2027–28 intake.',
     keywords: [
       'Post Basic B.Sc Nursing Dehradun',
       'GNM to B.Sc Nursing Uttarakhand',
@@ -224,13 +224,28 @@ const REGISTRY_LIST: SeoEntry[] = [
     ],
   }),
   contentSeo({
-    path: '/programs/bpt',
-    seoTitle: 'BPT College in Dehradun | Physiotherapy | SIMS',
+    path: '/programs/msc-nursing',
+    seoTitle: 'M.Sc Nursing College in Dehradun | SIMS (2027–28)',
     seoDescription:
-      'Study Bachelor of Physiotherapy at SIMS Dehradun — rehab labs and clinical postings. HNBUMU affiliated. Apply for the next batch.',
-    ogTitle: 'BPT Physiotherapy at SIMS Dehradun',
+      '2-year M.Sc Nursing at SIMS Dehradun for B.Sc & Post Basic nurses. HNBUMU & INC approved clinical specialisations & research. Apply for 2027–28.',
+    ogTitle: 'M.Sc Nursing College in Dehradun | SIMS (2027–28)',
     ogDescription:
-      'Physiotherapy training on an HNBUMU affiliated, INC-recognised health campus. Rehab labs, clinical postings, and a secure Dehradun college.',
+      '2-year M.Sc Nursing at SIMS Dehradun for B.Sc & Post Basic nurses. HNBUMU & INC approved clinical specialisations & research. Apply for 2027–28.',
+    keywords: [
+      'M.Sc Nursing Dehradun',
+      'M.Sc Nursing colleges Uttarakhand',
+      'SIMS M.Sc Nursing',
+      'HNBUMU M.Sc Nursing',
+    ],
+  }),
+  contentSeo({
+    path: '/programs/bpt',
+    seoTitle: 'BPT Physiotherapy College in Dehradun | SIMS (2027–28)',
+    seoDescription:
+      '4.5-year BPT + 6-month internship at SIMS Dehradun. HNBUMU-affiliated physiotherapy college with rehab labs for 12th PCB students. Apply 2027–28.',
+    ogTitle: 'BPT Physiotherapy College in Dehradun | SIMS (2027–28)',
+    ogDescription:
+      '4.5-year BPT + 6-month internship at SIMS Dehradun. HNBUMU-affiliated physiotherapy college with rehab labs for 12th PCB students. Apply 2027–28.',
     keywords: [
       'BPT college Dehradun',
       'physiotherapy admission Uttarakhand',
@@ -241,12 +256,12 @@ const REGISTRY_LIST: SeoEntry[] = [
   }),
   contentSeo({
     path: '/programs/bmlt',
-    seoTitle: 'BMLT College in Dehradun | Lab Technology | SIMS',
+    seoTitle: 'BMLT College in Dehradun, Uttarakhand | SIMS (2027–28)',
     seoDescription:
-      'BMLT at SIMS Dehradun covers pathology, biochemistry, and diagnostics in campus labs. HNBUMU affiliated. Talk to admissions today.',
-    ogTitle: 'BMLT Lab Technology at SIMS Dehradun',
+      'Pursue 3-year BMLT at SIMS Dehradun with pathology, microbiology & phlebotomy labs. HNBUMU-affiliated program for 12th PCB students. Apply for 2027–28.',
+    ogTitle: 'BMLT College in Dehradun, Uttarakhand | SIMS (2027–28)',
     ogDescription:
-      'Diagnostic lab training at an HNBUMU affiliated college on Chakrata Road. Clinical practice and a campus parents can inspect. Admissions open.',
+      'Pursue 3-year BMLT at SIMS Dehradun with pathology, microbiology & phlebotomy labs. HNBUMU-affiliated program for 12th PCB students. Apply for 2027–28.',
     keywords: [
       'BMLT college Dehradun',
       'medical lab technology Uttarakhand',
@@ -257,18 +272,91 @@ const REGISTRY_LIST: SeoEntry[] = [
   }),
   contentSeo({
     path: '/programs/bmrit',
-    seoTitle: 'BMRIT in Dehradun | Radiology Course | SIMS',
+    seoTitle: 'BMRIT Radiology College in Dehradun | SIMS (2027–28)',
     seoDescription:
-      'BMRIT at SIMS Dehradun covers imaging labs and clinical radiology training. HNBUMU affiliated. Check eligibility and apply now.',
-    ogTitle: 'BMRIT Radiology at SIMS Dehradun',
+      'Enroll in B.Sc Medical Radiology & Imaging Technology (BMRIT) at SIMS Dehradun. Hands-on X-ray, CT & imaging lab training under HNBUMU. Apply for 2027–28.',
+    ogTitle: 'BMRIT Radiology College in Dehradun | SIMS (2027–28)',
     ogDescription:
-      'Radiology and imaging training at an HNBUMU affiliated Chakrata Road campus. Supervised labs, clinical exposure, and admissions support.',
+      'Enroll in B.Sc Medical Radiology & Imaging Technology (BMRIT) at SIMS Dehradun. Hands-on X-ray, CT & imaging lab training under HNBUMU. Apply for 2027–28.',
     keywords: [
       'BMRIT Dehradun',
       'radiology course Uttarakhand',
       'medical imaging technology Dehradun',
       'SIMS BMRIT',
       'HNBUMU radiology',
+    ],
+  }),
+  contentSeo({
+    path: '/programs/b-optometry',
+    seoTitle: 'B.Optometry College in Dehradun | SIMS (2027–28)',
+    seoDescription:
+      '4-year B.Optometry at SIMS Dehradun (HNBUMU affiliated). Eye care, visual optics & clinical optometry training for science students. Apply 2027–28.',
+    ogTitle: 'B.Optometry College in Dehradun | SIMS (2027–28)',
+    ogDescription:
+      '4-year B.Optometry at SIMS Dehradun (HNBUMU affiliated). Eye care, visual optics & clinical optometry training for science students. Apply 2027–28.',
+    keywords: [
+      'B.Optometry Dehradun',
+      'optometry college Uttarakhand',
+      'SIMS B.Optometry',
+      'HNBUMU optometry',
+    ],
+  }),
+  contentSeo({
+    path: '/programs/bott',
+    seoTitle: 'BOTT Operation Theatre Course in Dehradun | SIMS (2027–28)',
+    seoDescription:
+      'Study BOTT (Bachelor of Operation Theatre Technology) at SIMS Dehradun. Surgical suite, anesthesia & OT clinical training under HNBUMU. Apply 2027–28.',
+    ogTitle: 'BOTT Operation Theatre Course in Dehradun | SIMS (2027–28)',
+    ogDescription:
+      'Study BOTT (Bachelor of Operation Theatre Technology) at SIMS Dehradun. Surgical suite, anesthesia & OT clinical training under HNBUMU. Apply 2027–28.',
+    keywords: [
+      'BOTT Dehradun',
+      'Operation Theatre Technology Uttarakhand',
+      'SIMS BOTT',
+      'HNBUMU BOTT',
+    ],
+  }),
+  contentSeo({
+    path: '/programs/baslp',
+    seoTitle: 'BASLP Audiology & Speech College in Dehradun | SIMS 2027–28',
+    seoDescription:
+      '4-year BASLP at SIMS Dehradun, Uttarakhand. Audiology & speech-language pathology training with clinical rehab exposure. Enquire for 2027–28 intake.',
+    ogTitle: 'BASLP Audiology & Speech College in Dehradun | SIMS 2027–28',
+    ogDescription:
+      '4-year BASLP at SIMS Dehradun, Uttarakhand. Audiology & speech-language pathology training with clinical rehab exposure. Enquire for 2027–28 intake.',
+    keywords: [
+      'BASLP Dehradun',
+      'BASLP college Uttarakhand',
+      'audiology speech pathology SIMS',
+      'HNBUMU BASLP',
+    ],
+  }),
+  contentSeo({
+    path: '/programs/msc-microbiology',
+    seoTitle: 'M.Sc Medical Microbiology in Dehradun | SIMS (2027–28)',
+    seoDescription:
+      '2-year M.Sc Medical Microbiology at SIMS Dehradun (Uttarakhand). Advanced bacteriology, virology & diagnostic lab training. Apply for 2027–28.',
+    ogTitle: 'M.Sc Medical Microbiology in Dehradun | SIMS (2027–28)',
+    ogDescription:
+      '2-year M.Sc Medical Microbiology at SIMS Dehradun (Uttarakhand). Advanced bacteriology, virology & diagnostic lab training. Apply for 2027–28.',
+    keywords: [
+      'M.Sc Medical Microbiology Dehradun',
+      'microbiology college Uttarakhand',
+      'SIMS M.Sc Microbiology',
+    ],
+  }),
+  contentSeo({
+    path: '/programs/msc-medical-biochemistry',
+    seoTitle: 'M.Sc Medical Biochemistry in Dehradun | SIMS (2027–28)',
+    seoDescription:
+      '2-year M.Sc Medical Biochemistry at SIMS Dehradun, Uttarakhand. Clinical biochemistry, enzymology & lab diagnostics training. Apply for 2027–28.',
+    ogTitle: 'M.Sc Medical Biochemistry in Dehradun | SIMS (2027–28)',
+    ogDescription:
+      '2-year M.Sc Medical Biochemistry at SIMS Dehradun, Uttarakhand. Clinical biochemistry, enzymology & lab diagnostics training. Apply for 2027–28.',
+    keywords: [
+      'M.Sc Medical Biochemistry Dehradun',
+      'biochemistry college Uttarakhand',
+      'SIMS M.Sc Medical Biochemistry',
     ],
   }),
   contentSeo({

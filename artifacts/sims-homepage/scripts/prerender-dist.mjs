@@ -1,6 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import react from '@vitejs/plugin-react';
 import sharp from 'sharp';
+import { build as viteBuild } from 'vite';
 
 const WIDTH = 1200;
 const HEIGHT = 630;
@@ -69,10 +72,35 @@ function upsertTag(html, pattern, tag) {
   return html.replace('</head>', `    ${tag}\n  </head>`);
 }
 
-export function injectHead(html, head) {
+function extractPriorityImagePreload(appHtml) {
+  const imgTags = appHtml.match(/<img\b[^>]*>/gi) ?? [];
+  for (const tag of imgTags) {
+    if (!/fetchpriority="high"/i.test(tag)) continue;
+    const src = tag.match(/\ssrc="([^"]+)"/i)?.[1] ?? '';
+    const srcSet = tag.match(/\ssrcset="([^"]+)"/i)?.[1] ?? '';
+    const sizes = tag.match(/\ssizes="([^"]+)"/i)?.[1] ?? '';
+    if (!src && !srcSet) continue;
+    const attrs = [
+      'rel="preload"',
+      'as="image"',
+      'data-hero-preload="1"',
+      !srcSet && src ? `href="${escapeXml(src)}"` : '',
+      srcSet ? `imagesrcset="${escapeXml(srcSet)}"` : '',
+      sizes ? `imagesizes="${escapeXml(sizes)}"` : '',
+      'fetchpriority="high"',
+    ]
+      .filter(Boolean)
+      .join(' ');
+    return `<link ${attrs} />`;
+  }
+  return '';
+}
+
+export function injectHead(html, head, appHtml = '') {
   const og = head.openGraph;
   const tw = head.twitter;
   let next = html.replace(/<!-- seo-last-updated: [^>]*-->\s*/g, '');
+  next = next.replace(/<link rel="preload" as="image" data-hero-preload="1"[^>]*>\s*/g, '');
   next = upsertTag(next, /<title>[\s\S]*?<\/title>/, `<title>${escapeXml(head.title)}</title>`);
   const metas = [
     [`<meta name="description" content="${escapeXml(head.description)}" />`, /<meta name="description"[^>]*>/],
@@ -102,8 +130,16 @@ export function injectHead(html, head) {
       .join('\n');
     next = next.replace('</head>', `${blocks}\n  </head>`);
   }
+  const heroPreload = extractPriorityImagePreload(appHtml);
+  if (heroPreload) {
+    next = next.replace('</head>', `    ${heroPreload}\n  </head>`);
+  }
   const stamp = `<!-- seo-last-updated: ${head.lastUpdated} -->`;
   if (!next.includes(stamp)) next = next.replace('</head>', `    ${stamp}\n  </head>`);
+  if (appHtml) {
+    const cleanAppHtml = appHtml.replace(/^(?:<link\b[^>]*\/?>\s*)+/i, '');
+    next = next.replace('<div id="root"></div>', `<div id="root">${cleanAppHtml}</div>`);
+  }
   return next;
 }
 
@@ -117,9 +153,63 @@ function imageFile(outDir, imageUrl) {
   return path.join(outDir, pathname.replace(/^\//, ''));
 }
 
+async function loadSsrRenderer(projectRoot) {
+  const ssrOutDir = path.join(projectRoot, '.seo', 'ssr');
+  await viteBuild({
+    configFile: false,
+    root: projectRoot,
+    logLevel: 'error',
+    plugins: [react()],
+    resolve: {
+      alias: {
+        '@': path.resolve(projectRoot, 'src'),
+        '@assets': path.resolve(projectRoot, '..', '..', 'attached_assets'),
+      },
+      dedupe: ['react', 'react-dom'],
+    },
+    build: {
+      ssr: path.resolve(projectRoot, 'src/entry-server.tsx'),
+      outDir: ssrOutDir,
+      emptyOutDir: true,
+      ssrEmitAssets: false,
+      rollupOptions: {
+        output: {
+          format: 'es',
+          entryFileNames: 'entry-server.mjs',
+        },
+      },
+    },
+  });
+  const mod = await import(`${pathToFileURL(path.join(ssrOutDir, 'entry-server.mjs')).href}?t=${Date.now()}`);
+  return mod.renderRouteHtml;
+}
+
+/**
+ * Remaps any /assets/<stem>-<ssrHash>.<ext> produced by the SSR bundle
+ * to the exact filename in dist/public/assets/ so preloads & hydration match 100%.
+ */
+function buildAssetRemapper(outDir) {
+  const assetsDir = path.join(outDir, 'assets');
+  if (!fs.existsSync(assetsDir)) return (html) => html;
+  const byStem = new Map();
+  for (const name of fs.readdirSync(assetsDir)) {
+    const match = /^(.+)-[A-Za-z0-9_-]{8}(\.[a-z0-9]+)$/i.exec(name);
+    if (match) {
+      byStem.set(`${match[1]}${match[2]}`, `/assets/${name}`);
+    }
+  }
+  return (html) =>
+    html.replace(/\/assets\/([^"'()\s]+?)-[A-Za-z0-9_-]{8}(\.[a-z0-9]+)/gi, (full, stem, ext) => {
+      return byStem.get(`${stem}${ext}`) ?? full;
+    });
+}
+
 export async function prerenderDist(outDir, manifestFile) {
+  const projectRoot = path.resolve(path.dirname(manifestFile), '..');
   const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
   const heads = JSON.parse(fs.readFileSync(manifestFile, 'utf8'));
+  const renderRouteHtml = await loadSsrRenderer(projectRoot);
+  const remapAssets = buildAssetRemapper(outDir);
 
   for (const head of heads) {
     const svg = ogSvg(head.openGraph.title);
@@ -127,9 +217,9 @@ export async function prerenderDist(outDir, manifestFile) {
     fs.mkdirSync(path.dirname(pngPath), { recursive: true });
     await sharp(Buffer.from(svg)).png().toFile(pngPath);
 
+    const appHtml = remapAssets(renderRouteHtml(head.path));
     const file = htmlFile(outDir, head.path);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    const source = head.path === '/' ? template : template;
-    fs.writeFileSync(file, injectHead(source, head), 'utf8');
+    fs.writeFileSync(file, injectHead(template, head, appHtml), 'utf8');
   }
 }

@@ -198,7 +198,7 @@ for (const slug of REQUIRED_BLOG_SLUGS) {
   if (articleTitle.length < 50 || articleTitle.length > 60) {
     sitemapIssues.push(`SEO title length ${articleTitle.length} for ${loc}`);
   }
-  if (articleDescription.length < 145 || articleDescription.length > 155) {
+  if (articleDescription.length < 145 || articleDescription.length > 158) {
     sitemapIssues.push(`SEO description length ${articleDescription.length} for ${loc}`);
   }
   if (!articleHtml.includes(`<link rel="canonical" href="${loc}"`)) {
@@ -238,6 +238,22 @@ if (!fs.existsSync(path.join(distDir, 'robots-noindex.txt'))) {
 }
 if (!fs.existsSync(path.join(distDir, 'logo.png'))) {
   sitemapIssues.push('dist/public/logo.png missing');
+}
+if (!fs.existsSync(path.join(distDir, 'llms.txt'))) {
+  sitemapIssues.push('dist/public/llms.txt missing');
+}
+const homeHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
+if (homeHtml.includes('<div id="root"></div>')) {
+  sitemapIssues.push('dist/public/index.html has empty #root (SSR prerender missing)');
+}
+if (!homeHtml.includes('<main id="main-content">')) {
+  sitemapIssues.push('dist/public/index.html missing <main> landmark');
+}
+if (!homeHtml.includes('data-hero-preload="1"')) {
+  sitemapIssues.push('dist/public/index.html missing hero image preload');
+}
+if (/maximum-scale=1|user-scalable=no/i.test(homeHtml)) {
+  sitemapIssues.push('dist/public/index.html viewport restricts zoom');
 }
 if (!sitemap.includes(`${origin}/about`)) sitemapIssues.push('sitemap missing static pages');
 

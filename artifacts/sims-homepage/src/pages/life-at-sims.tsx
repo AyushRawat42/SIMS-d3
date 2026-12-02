@@ -377,6 +377,8 @@ export function LifeAtSimsPage() {
       <Header onApplyClick={() => setModalOpen(true)} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
+      <main id="main-content">
+
       <section className="relative overflow-x-hidden overflow-hidden bg-gradient-to-b from-[#071733] via-sims-primary to-[#0f2d5c] pt-24 pb-16 text-white sm:pt-28 md:pb-20 lg:pt-36">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] opacity-10 [background-size:20px_20px]" />
 
@@ -866,6 +868,8 @@ export function LifeAtSimsPage() {
           </div>
         </div>
       )}
+
+      </main>
 
       <Footer />
     </div>

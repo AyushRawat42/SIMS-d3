@@ -1,7 +1,19 @@
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 
-import App from './App';
+import App, { preloadRouteModule } from './App';
 
 import './index.css';
 
-createRoot(document.getElementById('root')!).render(<App />);
+const rootEl = document.getElementById('root')!;
+const hasSsr = rootEl.hasChildNodes();
+
+async function bootstrap() {
+  if (hasSsr) {
+    await preloadRouteModule(window.location.pathname);
+    hydrateRoot(rootEl, <App />);
+  } else {
+    createRoot(rootEl).render(<App />);
+  }
+}
+
+void bootstrap();

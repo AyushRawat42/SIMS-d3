@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'wouter';
 import { cn } from '@/lib/utils';
 import { SITE_CONTENT } from '@/lib/site-content';
-import { programPath } from '@/lib/programs';
+import { programPath } from '@/lib/program-nav';
 import { Activity, Radio, Heart, Book, FlaskConical, Home, UtensilsCrossed, Bus } from 'lucide-react';
 
 const FACILITY_ICONS: Record<string, React.ElementType> = {

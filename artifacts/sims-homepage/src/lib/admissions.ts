@@ -1,9 +1,9 @@
 export const ADMISSIONS_PAGE = {
-  title: 'Admissions at SIMS',
+  title: 'SIMS Dehradun Admissions 2027–28: Courses, Eligibility & Process',
   subtitle:
-    'A transparent, merit-based process with clear eligibility guidelines, seat allocation details, and admissions support for applicants.',
+    'A transparent, merit-based 2027–28 process with clear HNBUMU eligibility guidelines, seat allocation details, and admissions support for applicants.',
   metaDescription:
-    'Admissions at Sushila Institute of Medical Sciences (SIMS), Dehradun — admission procedure, eligibility criteria, seat distribution, additional weightage, and contact guidance.',
+    'Apply for 2027–28 Nursing & Paramedical admissions at SIMS Dehradun. Check HNBUMU counselling dates, 12th PCB eligibility, documents & direct enquiry steps.',
 };
 
 export const LEGAL_NOTE =

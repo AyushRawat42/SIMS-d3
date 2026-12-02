@@ -100,6 +100,16 @@ export type BlogPostBase = {
   closingCtaTitle: string;
   closingCtaBody: string;
   relatedArticles?: BlogArticleLink[];
+  keyTakeaways?: {
+    heading?: string;
+    summary: string;
+    table?: {
+      caption: string;
+      headers: string[];
+      rows: string[][];
+    };
+    links: { href: string; label: string }[];
+  };
 };
 
 export type FeeStructurePost = BlogPostBase & {
@@ -496,10 +506,10 @@ export const COLLEGE_SELECTION_POST: CollegeGuidePost = {
     },
   ],
   title:
-    'Top Private B.Sc Nursing Colleges in Dehradun: Affiliation, Eligibility, and Campus Selection Checklist',
-  metaTitle: 'Top Private B.Sc Nursing Colleges in Dehradun | Checklist | SIMS',
+    'Private B.Sc Nursing Colleges in Dehradun: 2027–28 Affiliation & Eligibility Checklist',
+  metaTitle: 'Private B.Sc Nursing Colleges in Dehradun (2027 Checklist)',
   metaDescription:
-    'Compare private B.Sc Nursing colleges in Dehradun: INC/State Council recognition, HNBUMU affiliation, hospital tie-ups, faculty ratio, eligibility, and a campus checklist.',
+    'Compare private B.Sc Nursing colleges in Dehradun for 2027–28. Verify HNBUMU affiliation, INC approval, hospital clinical postings & 12th PCB eligibility.',
   publishedAt: '2026-09-09',
   updatedAt: '2026-09-09',
   author: 'SIMS Academic Guidance',
@@ -515,6 +525,15 @@ export const COLLEGE_SELECTION_POST: CollegeGuidePost = {
     'A commercial-investigation guide for students comparing private B.Sc Nursing colleges in Dehradun—recognition, affiliation, clinical beds, faculty, eligibility, and red flags.',
   directAnswer:
     'Before you pay any admission fee at a private nursing college in Dehradun, verify four non-negotiables: INC / State Nursing Council recognition, HNBUMU (or equivalent) university affiliation, hospital tie-ups with adequate clinical bed exposure, and a workable faculty-to-student ratio. Skip campuses that cannot document all four in writing.',
+  keyTakeaways: {
+    heading: 'Key Takeaways (2027–28)',
+    summary:
+      'For 2027–28 B.Sc Nursing admission in Dehradun, verify written INC and State Nursing Council recognition, HNBUMU affiliation, active hospital clinical postings, and regular nursing faculty before depositing any fee. Applicants need 10+2 PCB with English (45% aggregate, relaxation per norms). Confirm current 2027–28 seats and fee schedule via SIMS Admissions.',
+    links: [
+      { href: '/programs/bsc-nursing', label: 'B.Sc Nursing at SIMS Dehradun' },
+      { href: '/admissions', label: 'SIMS 2027–28 Admissions & Eligibility' },
+    ],
+  },
   parametersTitle: 'Four checks before you pay admission fees',
   parameters: [
     {
@@ -833,7 +852,7 @@ export const BPT_CAREER_POST: CareerGuidePost = {
     'Quick answers for PCB students comparing BPT colleges in Uttarakhand and physiotherapy admission routes in Dehradun.',
   whatsappCtaLabel: 'Ask about BPT seats on WhatsApp',
   whatsappPrefill:
-    'Hello SIMS Admissions, I am a 12th PCB student interested in Bachelor of Physiotherapy (BPT) seats at SIMS Dehradun. Please share eligibility, admission steps, and seat availability for 2026–27.',
+    'Hello SIMS Admissions, I am a 12th PCB student interested in Bachelor of Physiotherapy (BPT) seats at SIMS Dehradun. Please share eligibility, admission steps, and seat availability for 2027–28.',
   closingCtaTitle: 'Check BPT seat availability at SIMS Dehradun',
   closingCtaBody:
     'Message admissions on WhatsApp for direct seat inquiries, eligibility confirmation, and the next counselling steps—or open the BPT program and admissions pages on sims.college.',
@@ -855,10 +874,10 @@ export const CAMPUS_TOUR_POST: CampusTourPost = {
     },
   ],
   title:
-    'Inside SIMS Dehradun: A Photo & Facility Tour of Our Nursing Labs, Paramedical Setup, and Campus',
-  metaTitle: 'SIMS Dehradun Photos, Labs & Location | Campus Tour | SIMS',
+    'Inside SIMS Dehradun: Campus Tour, Nursing & Paramedical Labs & Hostel Facilities',
+  metaTitle: 'SIMS Dehradun Campus, Labs & Hostel Tour | HNBUMU Approved',
   metaDescription:
-    'Explore SIMS Dehradun labs, hostel, and campus facilities through photos. Find the Selaqui location, Chakrata Road directions, and visit tips for families.',
+    "Explore SIMS Dehradun's Selaqui campus: 25+ nursing & paramedical labs, clinical simulation rooms, library, hostels & transport for 2027–28 applicants.",
   publishedAt: '2026-09-09',
   updatedAt: '2026-09-09',
   author: 'SIMS Campus Life',
@@ -874,6 +893,18 @@ export const CAMPUS_TOUR_POST: CampusTourPost = {
     'Walk the SIMS Dehradun campus through photos—nursing simulation labs, anatomy and pathology rooms, library, hostel, and exact Chakrata Road directions before you visit.',
   directAnswer:
     'Sushila Institute of Medical Sciences (SIMS) is on Chakrata Road at Sheeshambara, Sighniwala, Central Hope Town, Dehradun – 248197. Families searching Sushila Institute of Medical Sciences photos or SIMS College of Nursing Dehradun location can verify labs, classrooms, and hostel life in person Monday–Saturday, 9 AM–5 PM, after a short appointment with the admissions cell.',
+  keyTakeaways: {
+    heading: 'Key Takeaways (2027–28)',
+    summary:
+      'SIMS Dehradun (Sheeshambara, Chakrata Road, Dehradun 248197) features dedicated nursing simulation, anatomy, pathology, radiology, physiotherapy, and audiology labs alongside a central library, separate hostels, and campus transport. Families applying for 2027–28 can inspect facilities Monday–Saturday (9 AM–5 PM) and verify program options directly with Admissions.',
+    links: [
+      { href: '/programs/bsc-nursing', label: 'B.Sc Nursing' },
+      { href: '/programs/bmlt', label: 'BMLT' },
+      { href: '/programs/bmrit', label: 'BMRIT (Radiology)' },
+      { href: '/programs/bpt', label: 'BPT (Physiotherapy)' },
+      { href: '/programs/baslp', label: 'BASLP (Audiology & Speech)' },
+    ],
+  },
   introTitle: 'Why a photo tour matters before you travel',
   intro: [
     'Parents and applicants from Uttarakhand, Uttar Pradesh, and Bihar rarely enrol on a brochure alone. They want to see whether the campus looks like a working healthcare college: demonstration beds, microscopes, a library that students actually use, and a hostel they would trust. This guide is a virtual walkthrough of SIMS Dehradun—built around Sushila Institute of Medical Sciences photos of SIMS labs and student spaces—so you can check infrastructure before you book a train or taxi.',
@@ -992,7 +1023,7 @@ export const CAMPUS_TOUR_POST: CampusTourPost = {
       title: 'Hostel, Mess, and Student Recreation Areas',
       paragraphs: [
         'Outstation families judge a college by where a student sleeps and eats. SIMS maintains separate boys’ and girls’ hostel arrangements with furnished rooms, campus-linked access to classes, 24×7 CCTV, and trained security. Mess and canteen service is planned around long academic days—hygiene and routine matter as much as the room photograph.',
-        'Recreation is not an afterthought on a healthcare campus: common rooms, a multipurpose hall for events, and informal gathering spaces help students recover between labs and clinical schedules. On your tour, ask about warden contact, visitor rules, and mess inclusions for 2026–27—then walk the route from hostel to the academic block so commute on campus feels real.',
+        'Recreation is not an afterthought on a healthcare campus: common rooms, a multipurpose hall for events, and informal gathering spaces help students recover between labs and clinical schedules. On your tour, ask about warden contact, visitor rules, and mess inclusions for 2027–28—then walk the route from hostel to the academic block so commute on campus feels real.',
       ],
       figures: [
         {
@@ -1095,10 +1126,12 @@ export const CAMPUS_TOUR_POST: CampusTourPost = {
   whatsappPrefill:
     'Hello SIMS Admissions, I would like to book a campus visit to see nursing labs, paramedical labs, and hostel facilities at Sushila Institute of Medical Sciences, Chakrata Road, Dehradun.',
   exploreLinks: [
-    { href: '/nursing', label: 'Nursing programmes' },
     { href: '/programs/bsc-nursing', label: 'B.Sc Nursing program' },
+    { href: '/programs/bmlt', label: 'BMLT program' },
+    { href: '/programs/bmrit', label: 'BMRIT program' },
+    { href: '/programs/bpt', label: 'BPT program' },
+    { href: '/programs/baslp', label: 'BASLP program' },
     { href: '/facilities/laboratories', label: 'All laboratories' },
-    { href: '/facilities', label: 'Facilities overview' },
     { href: '/admissions', label: 'Admissions procedure' },
   ],
   closingCtaTitle: 'See the campus in person',
@@ -1132,10 +1165,10 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
     },
   ],
   title:
-    'Post Basic B.Sc Nursing vs. M.Sc Nursing: Which Program Best Elevates Your Nursing Career?',
-  metaTitle: 'Post Basic B.Sc vs M.Sc Nursing Career Upgrade | SIMS',
+    'Post Basic B.Sc Nursing vs M.Sc Nursing (2027–28): Eligibility, Duration & Career Growth',
+  metaTitle: 'Post Basic B.Sc Nursing vs M.Sc Nursing (2027 Career Guide)',
   metaDescription:
-    'Compare Post Basic B.Sc Nursing and M.Sc Nursing pathways, eligibility and career development in Uttarakhand. See training options at SIMS Dehradun.',
+    'GNM or B.Sc Nursing graduate? Compare Post Basic B.Sc Nursing vs M.Sc Nursing for 2027–28: eligibility, duration, HNBUMU admission, salary & hospital roles.',
   publishedAt: '2026-09-09',
   updatedAt: '2026-09-09',
   author: 'SIMS Academic Guidance',
@@ -1151,6 +1184,33 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
     'A side-by-side guide for GNM and B.Sc nurses comparing Post Basic B.Sc Nursing and M.Sc Nursing—pay-band upgrades, faculty routes, NORCET, and international licensing.',
   directAnswer:
     'Choose Post Basic B.Sc Nursing if you are a GNM with RN/RM registration and need a recognised bachelor’s degree for hospital pay bands and NORCET-style recruitment. Choose M.Sc Nursing if you already hold B.Sc or Post Basic B.Sc Nursing plus required experience and want clinical specialisation, nurse-educator posts, or professorship tracks. Both pathways at SIMS Dehradun are two years; neither replaces a live State Nursing Council registration.',
+  keyTakeaways: {
+    heading: 'Key Takeaways (2027–28)',
+    summary:
+      'Choose 2-year Post Basic B.Sc Nursing after GNM (with active RN/RM registration) to earn a recognised bachelor’s degree for NORCET and senior hospital roles. Choose 2-year M.Sc Nursing after B.Sc or Post Basic B.Sc Nursing to qualify for specialist, nurse-educator, and academic posts. Confirm 2027–28 fees with SIMS Admissions.',
+    table: {
+      caption: 'Post Basic B.Sc Nursing vs M.Sc Nursing quick comparison for 2027–28',
+      headers: ['Course', 'Duration', 'Entry Qualification', 'Primary Career Path'],
+      rows: [
+        [
+          'Post Basic B.Sc Nursing',
+          '2 Years',
+          'GNM + active State RN/RM registration',
+          'NORCET eligibility, Ward In-charge, Nursing Superintendent, M.Sc bridge',
+        ],
+        [
+          'M.Sc Nursing',
+          '2 Years',
+          'B.Sc / P.B. B.Sc Nursing + RN/RM + experience per INC norms',
+          'Clinical Specialist, Nurse Educator / Faculty, Nursing Administration',
+        ],
+      ],
+    },
+    links: [
+      { href: '/programs/post-basic-bsc-nursing', label: 'Post Basic B.Sc Nursing at SIMS' },
+      { href: '/programs/msc-nursing', label: 'M.Sc Nursing at SIMS' },
+    ],
+  },
   audienceIntroTitle: 'Who this comparison is for',
   audienceIntro:
     'This guide is written for working Staff Nurses, GNM diploma holders, and B.Sc graduates who are searching M.Sc Nursing colleges, M.Sc Nursing colleges in Uttarakhand, or Post Basic B.Sc Nursing Dehradun options because they want a nursing career upgrade in India—higher hospital pay bands, Nursing Superintendent pathways, or faculty roles. If you cannot document INC-aligned education plus a current RN/RM licence, pause the application until registration is in order.',
@@ -1194,7 +1254,7 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
   ],
   trainingTitle: 'How SIMS Dehradun structures class time and hospital training for post-basic learners',
   trainingIntro:
-    'Post Basic B.Sc Nursing at SIMS is built for GNM-qualified nurses who already know the ward—and now need degree-level theory, research, education, and administration alongside supervised clinical hours. Working nurses should treat the timetable as a professional roster: theory and skills labs on campus, then hospital postings through the institute’s clinical tie-up network. Exact lecture hours and posting blocks for 2026–27 are confirmed in counselling; do not assume an evening-only batch unless admissions states it in writing for your intake.',
+    'Post Basic B.Sc Nursing at SIMS is built for GNM-qualified nurses who already know the ward—and now need degree-level theory, research, education, and administration alongside supervised clinical hours. Working nurses should treat the timetable as a professional roster: theory and skills labs on campus, then hospital postings through the institute’s clinical tie-up network. Exact lecture hours and posting blocks for 2027–28 are confirmed in counselling; do not assume an evening-only batch unless admissions states it in writing for your intake.',
   trainingBlocks: [
     {
       title: 'Campus theory & skills labs',
@@ -1278,7 +1338,7 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
     {
       question: 'What should I bring to Post Basic Nursing counselling at SIMS Dehradun?',
       answer:
-        'Carry GNM mark sheets and diploma, State Nursing Council RN/RM certificates, photo ID, and experience letters if you have been working. For M.Sc counselling, add B.Sc or Post Basic degree certificates, internship/experience proof, and registration showing the additional qualification where already entered. SIMS will match these against the live HNBUMU/INC eligibility list for 2026–27.',
+        'Carry GNM mark sheets and diploma, State Nursing Council RN/RM certificates, photo ID, and experience letters if you have been working. For M.Sc counselling, add B.Sc or Post Basic degree certificates, internship/experience proof, and registration showing the additional qualification where already entered. SIMS will match these against the live HNBUMU/INC eligibility list for 2027–28.',
     },
   ],
   faqSectionSubtitle:
@@ -1294,7 +1354,7 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
   ],
   closingCtaTitle: 'Ready to upgrade from GNM or B.Sc Nursing?',
   closingCtaBody:
-    'Apply for Post Basic Nursing counseling on the SIMS application portal—or message a counsellor—to match your RN/RM documents to Post Basic B.Sc or M.Sc Nursing seats for 2026–27.',
+    'Apply for Post Basic Nursing counseling on the SIMS application portal—or message a counsellor—to match your RN/RM documents to Post Basic B.Sc or M.Sc Nursing seats for 2027–28.',
 };
 
 export const BLOG_POSTS: BlogPost[] = [
@@ -1333,14 +1393,8 @@ export function getBlogPost(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);
 }
 
-/** Hide footer / in-article links that point at unpublished blog URLs. */
-export function isPublicSiteHref(href: string): boolean {
-  if (!href.startsWith('/blog/')) return true;
-  const slug = href.slice('/blog/'.length).split(/[?#]/)[0];
-  if (!slug) return true;
-  const post = getBlogPost(slug);
-  return !post || isBlogPostPublished(post);
-}
+import { isPublicSiteHref } from '@/lib/public-routes';
+export { isPublicSiteHref };
 
 export function blogPostPath(slug: string): string {
   return `/blog/${slug}`;

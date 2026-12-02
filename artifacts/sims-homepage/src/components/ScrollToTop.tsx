@@ -1,5 +1,7 @@
-import { useLayoutEffect } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 import { useLocation } from 'wouter';
+
+const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 /**
  * Resets window scroll on route pathname changes (SPA navigation).
@@ -7,18 +9,24 @@ import { useLocation } from 'wouter';
  */
 export function ScrollToTop() {
   const [pathname] = useLocation();
+  const isInitialMount = useRef(true);
 
-  useLayoutEffect(() => {
+  useIsomorphicLayoutEffect(() => {
     const hash = window.location.hash;
 
     if (hash.length > 1) {
       const id = decodeURIComponent(hash.slice(1));
       const target = document.getElementById(id);
       if (target) {
-        // Let the section land in view; avoid forcing top when hash navigation is intentional.
         target.scrollIntoView({ behavior: 'auto', block: 'start' });
+        isInitialMount.current = false;
         return;
       }
+    }
+
+    if (isInitialMount.current) {
+      isInitialMount.current = false;
+      return;
     }
 
     // Instant jump — overrides html { scroll-behavior: smooth } for route changes.

@@ -44,7 +44,7 @@ export function BlogInlineCTA({
         ))}
         <Button
           asChild
-          className="min-h-[48px] w-full rounded-lg bg-[#25D366] font-semibold text-white hover:bg-[#1ebe57] sm:w-auto"
+          className="min-h-[48px] w-full rounded-lg bg-[#117A42] font-semibold text-white hover:bg-[#0E6436] sm:w-auto"
         >
           <a
             href={whatsappHref}

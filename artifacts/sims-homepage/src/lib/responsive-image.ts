@@ -17,8 +17,8 @@ export interface ResponsiveImage {
 
 /** Common sizes attributes matched to SIMS layouts */
 export const IMAGE_SIZES = {
-  /** Full-bleed hero backgrounds */
-  hero: '100vw',
+  /** Full-bleed hero backgrounds — caps mobile selection at 480w/640w for faster LCP */
+  hero: '(max-width: 480px) 480px, (max-width: 768px) 640px, 100vw',
   /** Hero featured card (~5/12 of desktop width) */
   heroFeatured: '(max-width: 1023px) 100vw, 42vw',
   /** Half-width content blocks */

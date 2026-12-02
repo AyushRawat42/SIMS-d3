@@ -17,7 +17,7 @@ type ContactFormProps = {
 export function ContactForm({
   idPrefix = 'home-contact',
   className = '',
-  title = 'Apply for Admission 2026–27',
+  title = 'Apply for Admission 2027–28',
   description = 'Fill out the form below and our admissions team will contact you shortly.',
 }: ContactFormProps) {
   const [isSubmitting, setIsSubmitting] = React.useState(false);

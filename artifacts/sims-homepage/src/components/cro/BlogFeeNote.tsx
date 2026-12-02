@@ -21,7 +21,7 @@ export function BlogFeeNote({ defaultCourse }: { defaultCourse?: string }) {
     <aside className="my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 sm:p-6">
       <p className="text-sm sm:text-base text-sims-text leading-relaxed mb-4">{BLOG_FEE_NOTE}</p>
       <div className="flex flex-col sm:flex-row flex-wrap gap-3">
-        <Button asChild className="bg-[#25D366] hover:bg-[#1ebe57] text-white font-semibold rounded-lg">
+        <Button asChild className="bg-[#117A42] hover:bg-[#0E6436] text-white font-semibold rounded-lg">
           <a
             href={FEE_WHATSAPP}
             target="_blank"

@@ -207,7 +207,7 @@
       "destination": "/robots-noindex.txt"
     },
     {
-      "source": "/((?!api/|assets/|og/|images/|attached_assets/|downloads/|favicon\\.|logo\\.png|robots\\.txt|robots-noindex\\.txt|sitemap\\.xml|google[a-z0-9]+\\.html).*)",
+      "source": "/((?!api/|assets/|og/|images/|attached_assets/|downloads/|\\.well-known/|ai-catalog\\.json|llms\\.txt|favicon\\.|logo\\.png|robots\\.txt|robots-noindex\\.txt|sitemap\\.xml|google[a-z0-9]+\\.html).*)",
       "destination": "/index.html"
     }
   ]

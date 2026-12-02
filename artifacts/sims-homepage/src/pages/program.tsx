@@ -19,6 +19,7 @@ import { guidesForProgram } from '@/lib/blog-internal-links';
 import { getCourseFaqs } from '@/lib/course-faqs';
 import { useSeoEntry } from '@/lib/seo';
 import { getSeoEntry, programSeo } from '@/lib/seo/meta-registry';
+import { WHATSAPP_CONTACT } from '@/lib/site-content';
 import { AutoLinkText } from '@/components/AutoLinkText';
 import {
   PROGRAM_CATEGORIES,
@@ -74,6 +75,8 @@ function ProgramContent({ program }: { program: Program }) {
         </Suspense>
       ) : null}
 
+      <main id="main-content">
+
       {/* Hero */}
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden">
         <div className="absolute inset-0 z-0">
@@ -116,7 +119,7 @@ function ProgramContent({ program }: { program: Program }) {
                 {categoryLabel}
               </p>
               <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight">
-                {program.name}
+                {program.heroH1 ?? program.name}
               </h1>
               <p className="text-base md:text-lg text-white/90 max-w-2xl leading-relaxed">
                 {program.subtitle}
@@ -125,7 +128,7 @@ function ProgramContent({ program }: { program: Program }) {
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
                 <Button
                   size="lg"
-                  className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+                  className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
                   onClick={handleApplyClick}
                 >
                   Apply Now
@@ -157,6 +160,98 @@ function ProgramContent({ program }: { program: Program }) {
       </section>
 
       <TrustSignals courseSlug={program.slug} variant="badges" />
+
+      {/* Program Quick Facts */}
+      <section className="py-10 md:py-12 bg-sims-surface-2/60 border-b border-sims-border/70">
+        <div className={containerPad}>
+          <div className="max-w-4xl">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-2">
+              {program.shortName} Program Quick Facts (2027–28)
+            </h2>
+            <p className="text-sm sm:text-base text-sims-text-muted mb-5">
+              Key academic, affiliation, campus, and 2027–28 admission enquiry details for Sushila Institute of Medical Sciences (SIMS), Dehradun.
+            </p>
+            <div className="overflow-x-auto rounded-2xl border border-sims-border bg-white shadow-sm">
+              <table className="w-full text-left text-sm sm:text-[0.95rem] border-collapse">
+                <caption className="sr-only">
+                  {program.shortName} quick facts for 2027–28 admissions at SIMS Dehradun
+                </caption>
+                <tbody className="divide-y divide-sims-border/80">
+                  <tr>
+                    <th scope="row" className="w-44 sm:w-56 px-4 sm:px-5 py-3.5 font-semibold text-sims-primary bg-sims-surface-2/40 align-top">
+                      Degree / Course
+                    </th>
+                    <td className="px-4 sm:px-5 py-3.5 text-sims-text font-medium">
+                      {program.name} ({program.level})
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row" className="px-4 sm:px-5 py-3.5 font-semibold text-sims-primary bg-sims-surface-2/40 align-top">
+                      Duration
+                    </th>
+                    <td className="px-4 sm:px-5 py-3.5 text-sims-text-muted">
+                      {program.duration}
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row" className="px-4 sm:px-5 py-3.5 font-semibold text-sims-primary bg-sims-surface-2/40 align-top">
+                      Eligibility (2027–28)
+                    </th>
+                    <td className="px-4 sm:px-5 py-3.5 text-sims-text-muted">
+                      {program.eligibility}
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row" className="px-4 sm:px-5 py-3.5 font-semibold text-sims-primary bg-sims-surface-2/40 align-top">
+                      Affiliation &amp; Approval
+                    </th>
+                    <td className="px-4 sm:px-5 py-3.5 text-sims-text-muted">
+                      {program.category === 'nursing'
+                        ? 'Affiliated to HNBUMU (Hemvati Nandan Bahuguna Uttarakhand Medical Education University) & Approved by Indian Nursing Council (INC) / Uttarakhand Nurses & Midwives Council'
+                        : 'Affiliated to HNBUMU (Hemvati Nandan Bahuguna Uttarakhand Medical Education University) & Aligned with Uttarakhand Paramedical / Healthcare Regulatory Norms'}
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row" className="px-4 sm:px-5 py-3.5 font-semibold text-sims-primary bg-sims-surface-2/40 align-top">
+                      Campus Location
+                    </th>
+                    <td className="px-4 sm:px-5 py-3.5 text-sims-text-muted">
+                      Selaqui / Central Hope Town (Sheeshambara, Sighniwala), Chakrata Road, Dehradun – 248197, Uttarakhand
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row" className="px-4 sm:px-5 py-3.5 font-semibold text-sims-primary bg-sims-surface-2/40 align-top">
+                      Admission Enquiry
+                    </th>
+                    <td className="px-4 sm:px-5 py-3.5 text-sims-text-muted">
+                      <span>Confirm the official 2027–28 fee structure &amp; seat availability with the SIMS Admissions Office: </span>
+                      <span className="inline-flex flex-wrap items-center gap-3 mt-2 sm:mt-0 sm:ml-1">
+                        <a
+                          href={`${WHATSAPP_CONTACT.href}?text=${encodeURIComponent(
+                            `Hello SIMS Admissions, please share the official 2027–28 fee structure, eligibility, and seat availability for ${program.shortName} at SIMS Dehradun.`,
+                          )}`}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="font-semibold text-[#117A42] underline underline-offset-2 hover:text-[#0E6436]"
+                        >
+                          WhatsApp Admissions
+                        </a>
+                        <button
+                          type="button"
+                          onClick={handleApplyClick}
+                          className="font-semibold text-sims-primary underline underline-offset-2 hover:text-sims-primary-2"
+                        >
+                          Apply / Enquire Online
+                        </button>
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Overview */}
       <section className={`${sectionPad} bg-white`}>
@@ -318,7 +413,7 @@ function ProgramContent({ program }: { program: Program }) {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button
               size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+              className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
               onClick={handleApplyClick}
             >
               Apply Now
@@ -342,6 +437,8 @@ function ProgramContent({ program }: { program: Program }) {
           </div>
         </div>
       </section>
+
+      </main>
 
       <Footer />
       <MobileStickyCTA courseName={program.shortName} onBrochureClick={openBrochure} />

@@ -35,6 +35,8 @@ export function VisionMissionPage() {
       <Header onApplyClick={() => setModalOpen(true)} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
+      <main id="main-content">
+
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
@@ -77,7 +79,7 @@ export function VisionMissionPage() {
                 <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center mb-5">
                   <Compass className="w-5 h-5" aria-hidden="true" />
                 </div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-amber-600 mb-2">
+                <p className="text-xs font-semibold uppercase tracking-wider text-amber-800 mb-2">
                   Vision
                 </p>
                 <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 leading-tight">
@@ -157,7 +159,7 @@ export function VisionMissionPage() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button
               size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+              className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
               onClick={() => setModalOpen(true)}
             >
               Apply Now
@@ -181,6 +183,8 @@ export function VisionMissionPage() {
           </div>
         </div>
       </section>
+
+      </main>
 
       <Footer />
     </div>

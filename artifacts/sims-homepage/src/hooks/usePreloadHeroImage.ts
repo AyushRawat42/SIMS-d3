@@ -11,6 +11,9 @@ export function usePreloadHeroImage(image: ResponsiveImage | string | undefined)
     const src = typeof image === 'string' ? image : image.src;
     const srcSet = typeof image === 'string' ? undefined : image.srcSet;
     if (!src) return;
+    if (document.querySelector('link[rel="preload"][as="image"][data-hero-preload="1"]')) {
+      return;
+    }
 
     const link = document.createElement('link');
     link.rel = 'preload';

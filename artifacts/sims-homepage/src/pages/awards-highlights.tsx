@@ -37,6 +37,8 @@ export function AwardsHighlightsPage() {
       <Header onApplyClick={() => setModalOpen(true)} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
+      <main id="main-content">
+
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
@@ -89,7 +91,7 @@ export function AwardsHighlightsPage() {
           <div className="rounded-2xl border border-sims-border bg-sims-bg overflow-hidden shadow-sm">
             <div className="grid grid-cols-1 lg:grid-cols-12">
               <div className="lg:col-span-8 p-6 sm:p-8 md:p-10">
-                <p className="text-xs font-semibold uppercase tracking-wider text-amber-600 mb-2">
+                <p className="text-xs font-semibold uppercase tracking-wider text-amber-800 mb-2">
                   {AI_HIGHLIGHT.eyebrow}
                 </p>
                 <div className="flex items-start gap-3 mb-5">
@@ -280,7 +282,7 @@ export function AwardsHighlightsPage() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button
               size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+              className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
               onClick={() => setModalOpen(true)}
             >
               Apply Now
@@ -304,6 +306,8 @@ export function AwardsHighlightsPage() {
           </div>
         </div>
       </section>
+
+      </main>
 
       <Footer />
     </div>

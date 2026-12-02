@@ -37,7 +37,7 @@ export function MobileStickyCTA({
           target="_blank"
           rel="noreferrer"
           data-lead-placement="sticky_mobile_bar"
-          className="flex flex-col items-center justify-center gap-1 min-h-12 rounded-lg bg-[#25D366] text-white text-[11px] font-bold leading-tight text-center px-1"
+          className="flex flex-col items-center justify-center gap-1 min-h-12 rounded-lg bg-[#117A42] text-white text-[11px] font-bold leading-tight text-center px-1"
           onClick={(event) => {
             trackWhatsAppLeadClick({
               whatsappNumber: WHATSAPP_CONTACT.number,
@@ -51,7 +51,7 @@ export function MobileStickyCTA({
         </a>
         <button
           type="button"
-          className="flex flex-col items-center justify-center gap-1 min-h-12 rounded-lg bg-amber-500 text-white text-[11px] font-bold leading-tight text-center px-1"
+          className="flex flex-col items-center justify-center gap-1 min-h-12 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-[11px] font-bold leading-tight text-center px-1"
           onClick={onBrochureClick}
         >
           Apply / Brochure

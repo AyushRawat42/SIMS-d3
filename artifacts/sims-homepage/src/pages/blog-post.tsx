@@ -45,6 +45,7 @@ import { primaryProgramSlugForArticle } from '@/lib/related-courses';
 import { markLeadTracked, phoneFromHref, trackWhatsAppLeadClick } from '@/lib/analytics/trackLead';
 import { useSeoEntry } from '@/lib/seo';
 import { blogPostSeo, contentSeo, FALLBACK_KEYWORDS, getSeoEntry } from '@/lib/seo/meta-registry';
+import { UNLISTED_BLOG_SLUGS, isPublicSiteHref } from '@/lib/public-routes';
 import {
   blogDateLabel,
   counselorWhatsappHref,
@@ -56,7 +57,6 @@ import {
   isCollegeGuidePost,
   isFeeStructurePost,
   isNursingUpgradePost,
-  isPublicSiteHref,
   isResourceGuidePost,
   type BlogPost,
   type CampusTourPost,
@@ -76,7 +76,6 @@ import { cn } from '@/lib/utils';
 
 const sectionPad = 'py-10 sm:py-14 md:py-16 lg:py-20';
 const containerPad = 'container mx-auto px-4 sm:px-5 md:px-6 min-w-0';
-const UNLISTED_BLOG_SLUGS = new Set(['bsc-nursing-gnm-fee-structure-dehradun-2026-27']);
 
 function publicNavLinks<T extends { href: string }>(links: T[]): T[] {
   return links.filter((link) => isPublicSiteHref(link.href));
@@ -110,7 +109,7 @@ function BlogCtaStrip({
         <Button
           type="button"
           size="lg"
-          className={cn(btnClass, 'bg-amber-500 hover:bg-amber-600 text-white')}
+          className={cn(btnClass, 'bg-amber-500 hover:bg-amber-400 text-slate-950')}
           onClick={onApplyClick}
         >
           <span className="min-w-0">{applyLabel}</span>
@@ -123,7 +122,7 @@ function BlogCtaStrip({
             btnClass,
             onApplyClick
               ? 'bg-white text-sims-primary hover:bg-sims-surface-2'
-              : 'bg-amber-500 hover:bg-amber-600 text-white',
+              : 'bg-amber-500 hover:bg-amber-400 text-slate-950',
           )}
           asChild
         >
@@ -141,7 +140,7 @@ function BlogCtaStrip({
       ) : null}
       <Button
         size="lg"
-        className={cn(btnClass, 'bg-[#25D366] hover:bg-[#1ebe57] text-white')}
+        className={cn(btnClass, 'bg-[#117A42] hover:bg-[#0E6436] text-white')}
         asChild
       >
         <a
@@ -263,6 +262,8 @@ function BlogShell({
       <Header onApplyClick={() => setModalOpen(true)} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
+      <main id="main-content">
+
       <section className="relative pt-24 sm:pt-28 md:pt-32 lg:pt-36 pb-10 sm:pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
@@ -314,7 +315,76 @@ function BlogShell({
         </div>
       </section>
 
-      <main className="blog-article min-w-0">{children}</main>
+      {post.keyTakeaways ? (
+        <section
+          aria-labelledby="key-takeaways-heading"
+          className="py-7 sm:py-9 bg-white border-b border-sims-border/70"
+        >
+          <div className={`${containerPad} max-w-3xl`}>
+            <div className="rounded-2xl border border-sims-primary/20 bg-sims-surface-2/60 p-5 sm:p-6 shadow-sm">
+              <h2
+                id="key-takeaways-heading"
+                className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2.5"
+              >
+                {post.keyTakeaways.heading ?? 'Key Takeaways (2027–28)'}
+              </h2>
+              <p className="text-sm sm:text-base text-sims-text-muted leading-relaxed break-words">
+                {post.keyTakeaways.summary}
+              </p>
+
+              {post.keyTakeaways.table ? (
+                <div className="w-full overflow-x-auto mt-4 rounded-xl border border-sims-border bg-white">
+                  <table className="w-full min-w-[500px] text-left text-xs sm:text-sm border-collapse">
+                    <caption className="sr-only">{post.keyTakeaways.table.caption}</caption>
+                    <thead>
+                      <tr className="bg-sims-primary text-white">
+                        {post.keyTakeaways.table.headers.map((header) => (
+                          <th key={header} scope="col" className="px-3.5 py-2.5 font-semibold">
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-sims-border">
+                      {post.keyTakeaways.table.rows.map((row) => (
+                        <tr key={row[0]} className="bg-white">
+                          <th scope="row" className="px-3.5 py-2.5 font-semibold text-sims-primary align-top">
+                            {row[0]}
+                          </th>
+                          {row.slice(1).map((cell, idx) => (
+                            <td key={idx} className="px-3.5 py-2.5 text-sims-text-muted align-top">
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ) : null}
+
+              {post.keyTakeaways.links.length ? (
+                <div className="mt-4 pt-3.5 border-t border-sims-border/70 flex flex-wrap items-center gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-wide text-sims-primary mr-1">
+                    Explore Next:
+                  </span>
+                  {post.keyTakeaways.links.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="inline-flex items-center min-h-[44px] rounded-lg border border-sims-primary/25 bg-white px-3.5 py-2 text-xs sm:text-sm font-semibold text-sims-primary hover:bg-sims-primary hover:text-white transition-colors"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      <div className="blog-article min-w-0">{children}</div>
 
       {post.relatedArticles?.length ? (
         <section className="border-t border-sims-border/60 bg-white py-8 sm:py-10">
@@ -395,6 +465,8 @@ function BlogShell({
       </section>
 
       <RelatedCoursesGrid currentCourseSlug={primaryProgramSlugForArticle(post.slug)} />
+
+      </main>
 
       <Footer />
     </div>
@@ -776,7 +848,7 @@ function CareerGuideBody({ post }: { post: CareerGuidePost }) {
           </div>
 
           <div className="mt-6 flex gap-3 rounded-xl border border-amber-200 bg-amber-50 p-3.5 sm:p-4 md:p-5 max-w-4xl">
-            <Briefcase className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" aria-hidden="true" />
+            <Briefcase className="w-5 h-5 text-amber-800 shrink-0 mt-0.5" aria-hidden="true" />
             <p className="text-sm text-sims-text-muted leading-relaxed break-words">
               {post.salaryDisclaimer}
             </p>
@@ -1244,7 +1316,7 @@ function NursingUpgradeBody({
 
           <div className="mt-6 flex gap-3 rounded-xl border border-amber-200 bg-amber-50 p-3.5 sm:p-4 md:p-5 max-w-4xl">
             <AlertTriangle
-              className="w-5 h-5 text-amber-600 shrink-0 mt-0.5"
+              className="w-5 h-5 text-amber-800 shrink-0 mt-0.5"
               aria-hidden="true"
             />
             <p className="text-sm text-sims-text-muted leading-relaxed break-words">

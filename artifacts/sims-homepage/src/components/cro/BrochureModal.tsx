@@ -114,7 +114,7 @@ export function BrochureModal({
           {error ? <p className="text-sm text-red-600">{error}</p> : null}
           <Button
             type="submit"
-            className="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold h-11 rounded-lg"
+            className="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold h-11 rounded-lg"
           >
             Get details on WhatsApp
           </Button>

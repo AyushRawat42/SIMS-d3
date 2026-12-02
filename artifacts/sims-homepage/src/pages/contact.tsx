@@ -108,6 +108,8 @@ export function ContactPage() {
       <Header onApplyClick={() => setModalOpen(true)} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
+      <main id="main-content">
+
       {/* Hero */}
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2 opacity-95" />
@@ -134,7 +136,7 @@ export function ContactPage() {
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <Button
                 size="lg"
-                className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+                className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
                 asChild
               >
                 <a href={`tel:${primaryPhone.tel}`}>Call Now</a>
@@ -344,7 +346,7 @@ export function ContactPage() {
                     <Compass className="w-5 h-5" aria-hidden="true" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-amber-600 mb-1.5">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-amber-800 mb-1.5">
                       {CAREER_COUNSELLING.eyebrow}
                     </p>
                     <h2 className="font-display text-xl sm:text-2xl md:text-[1.75rem] font-bold text-sims-primary leading-tight mb-3">
@@ -367,7 +369,7 @@ export function ContactPage() {
                     <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                       <Button
                         size="lg"
-                        className="w-full sm:w-auto bg-amber-500 hover:bg-amber-600 text-white h-11 px-5 sm:px-6 font-bold rounded-lg text-sm sm:text-base whitespace-normal"
+                        className="w-full sm:w-auto bg-amber-500 hover:bg-amber-400 text-slate-950 h-11 px-5 sm:px-6 font-bold rounded-lg text-sm sm:text-base whitespace-normal"
                         onClick={() => setModalOpen(true)}
                       >
                         {CAREER_COUNSELLING.cta}
@@ -582,7 +584,7 @@ export function ContactPage() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button
               size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+              className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
               onClick={() => setModalOpen(true)}
             >
               Apply Now
@@ -657,6 +659,8 @@ export function ContactPage() {
           </div>
         </div>
       </section>
+
+      </main>
 
       <Footer />
     </div>

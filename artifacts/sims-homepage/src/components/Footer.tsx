@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'wouter';
 import { SITE_CONTENT } from '@/lib/site-content';
-import { programPath } from '@/lib/programs';
-import { isPublicSiteHref } from '@/lib/blog-posts';
+import { programPath } from '@/lib/program-nav';
+import { isPublicSiteHref } from '@/lib/public-routes';
 import { Youtube, Facebook, Instagram, Phone, Mail, Globe, MapPin } from 'lucide-react';
 import { SimsLogo } from '@/components/SimsLogo';
 import { WhatsAppIcon } from '@/components/WhatsAppIcon';
@@ -12,9 +12,9 @@ function FooterLink({ href, label }: { href: string; label: string }) {
     <li>
       <Link
         href={href}
-        className="text-sims-border hover:text-amber-400 transition-colors text-sm flex items-center gap-2 leading-snug"
+        className="text-sims-border hover:text-amber-300 transition-colors text-sm flex items-center gap-2 leading-snug min-h-[44px] md:min-h-[32px] py-1"
       >
-        <span className="w-1 h-1 rounded-full bg-amber-500 shrink-0" />
+        <span className="w-1 h-1 rounded-full bg-amber-400 shrink-0" aria-hidden="true" />
         {label}
       </Link>
     </li>
@@ -48,34 +48,34 @@ export function Footer() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Facebook"
-                className="w-10 h-10 rounded-full bg-white/10 text-[#1877F2] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
+                className="w-11 h-11 rounded-full bg-white/10 text-[#60A5FA] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
               >
-                <Facebook className="w-5 h-5" />
+                <Facebook className="w-5 h-5" aria-hidden="true" />
               </a>
               <a
                 href={SITE_CONTENT.social.instagram}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Instagram"
-                className="w-10 h-10 rounded-full bg-white/10 text-[#E4405F] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
+                className="w-11 h-11 rounded-full bg-white/10 text-[#F472B6] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
               >
-                <Instagram className="w-5 h-5" />
+                <Instagram className="w-5 h-5" aria-hidden="true" />
               </a>
               <a
                 href={SITE_CONTENT.social.youtube}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="YouTube"
-                className="w-10 h-10 rounded-full bg-white/10 text-[#FF0000] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
+                className="w-11 h-11 rounded-full bg-white/10 text-[#F87171] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
               >
-                <Youtube className="w-5 h-5" />
+                <Youtube className="w-5 h-5" aria-hidden="true" />
               </a>
               <a
                 href={SITE_CONTENT.social.whatsapp}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="WhatsApp"
-                className="w-10 h-10 rounded-full bg-white/10 text-[#25D366] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
+                className="w-11 h-11 rounded-full bg-white/10 text-[#4ADE80] flex items-center justify-center hover:bg-amber-500 hover:text-sims-primary transition-all"
               >
                 <WhatsAppIcon className="w-5 h-5" />
               </a>
@@ -84,10 +84,10 @@ export function Footer() {
 
           {/* Column 2: Important Links */}
           <div>
-            <h4 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Important Links
-            </h4>
-            <ul className="flex flex-col gap-2.5">
+            </h2>
+            <ul className="flex flex-col gap-1">
               {SITE_CONTENT.footer.links.map((link) => {
                 const href =
                   link === 'About Us'
@@ -109,10 +109,10 @@ export function Footer() {
 
           {/* Column 3: Blog / Articles */}
           <div>
-            <h4 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Blog / Articles
-            </h4>
-            <ul className="flex flex-col gap-2.5">
+            </h2>
+            <ul className="flex flex-col gap-1">
               {SITE_CONTENT.footer.blogLinks
                 .filter((item) => isPublicSiteHref(item.href))
                 .map((item) => (
@@ -123,10 +123,10 @@ export function Footer() {
 
           {/* Column 4: Courses */}
           <div>
-            <h4 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Our Courses
-            </h4>
-            <ul className="flex flex-col gap-2.5">
+            </h2>
+            <ul className="flex flex-col gap-1">
               {SITE_CONTENT.footer.courses.map((course) => (
                 <FooterLink
                   key={course.slug}
@@ -139,19 +139,19 @@ export function Footer() {
 
           {/* Column 5: Contact */}
           <div>
-            <h4 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Contact Us
-            </h4>
-            <div className="flex flex-col gap-3.5 text-sm text-sims-border">
+            </h2>
+            <div className="flex flex-col gap-2 text-sm text-sims-border">
               <div className="flex items-start gap-3">
-                <Phone className="w-5 h-5 flex-shrink-0 text-amber-500 mt-0.5" />
-                <div className="flex flex-col gap-1">
+                <Phone className="w-5 h-5 flex-shrink-0 text-amber-400 mt-2.5" aria-hidden="true" />
+                <div className="flex flex-col">
                   {SITE_CONTENT.footer.contact.phones.map((phone) => (
                     <a
                       key={phone.tel}
                       href={`tel:${phone.tel}`}
                       data-lead-placement="footer"
-                      className="hover:text-white transition-colors leading-snug"
+                      className="hover:text-white transition-colors leading-snug min-h-[44px] md:min-h-[32px] flex items-center"
                     >
                       {phone.display}
                     </a>
@@ -159,21 +159,21 @@ export function Footer() {
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <Mail className="w-5 h-5 flex-shrink-0 text-amber-500" />
+                <Mail className="w-5 h-5 flex-shrink-0 text-amber-400" aria-hidden="true" />
                 <a
                   href={`mailto:${SITE_CONTENT.footer.contact.email}`}
-                  className="hover:text-white transition-colors break-all"
+                  className="hover:text-white transition-colors break-all min-h-[44px] md:min-h-[32px] flex items-center"
                 >
                   {SITE_CONTENT.footer.contact.email}
                 </a>
               </div>
               <div className="flex items-center gap-3">
-                <Globe className="w-5 h-5 flex-shrink-0 text-amber-500" />
+                <Globe className="w-5 h-5 flex-shrink-0 text-amber-400" aria-hidden="true" />
                 <a
                   href={`https://${SITE_CONTENT.footer.contact.web}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:text-white transition-colors"
+                  className="hover:text-white transition-colors min-h-[44px] md:min-h-[32px] flex items-center"
                 >
                   {SITE_CONTENT.footer.contact.web}
                 </a>
@@ -185,7 +185,7 @@ export function Footer() {
 
       <div className="border-t border-white/10 bg-black/20 py-5">
         <div className="container mx-auto px-4 md:px-6 text-center">
-          <p className="text-sims-border/80 text-xs md:text-sm whitespace-pre-line leading-relaxed">
+          <p className="text-sims-border/90 text-xs md:text-sm whitespace-pre-line leading-relaxed">
             {SITE_CONTENT.footer.copyright}
           </p>
         </div>

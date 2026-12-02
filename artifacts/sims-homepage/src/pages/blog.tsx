@@ -47,6 +47,8 @@ export function BlogIndexPage() {
       <Header onApplyClick={() => setModalOpen(true)} />
       <ContactModal isOpen={modalOpen} onOpenChange={setModalOpen} />
 
+      <main id="main-content">
+
       <section className="relative pt-24 sm:pt-28 md:pt-32 lg:pt-36 pb-10 sm:pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
@@ -73,7 +75,7 @@ export function BlogIndexPage() {
             </p>
             <Button
               size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-white h-12 px-7 font-bold rounded-lg"
+              className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
               onClick={() => setModalOpen(true)}
             >
               Apply Now
@@ -127,7 +129,7 @@ export function BlogIndexPage() {
 
           <SectionHeading
             title="Latest articles"
-            subtitle="Walk the campus in photos, compare Post Basic vs M.Sc Nursing, then confirm fees with admissions for the 2026–27 intake."
+            subtitle="Walk the campus in photos, compare Post Basic vs M.Sc Nursing, then confirm fees with admissions for the 2027–28 intake."
             className="mb-6 sm:mb-10"
           />
 
@@ -200,6 +202,8 @@ export function BlogIndexPage() {
           )}
         </div>
       </section>
+
+      </main>
 
       <Footer />
     </div>

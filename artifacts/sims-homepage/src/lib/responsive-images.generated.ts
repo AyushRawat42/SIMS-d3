@@ -302,9 +302,9 @@ import facility_multipurpose_hall_event_640 from '@assets/optimized/facility-mul
 import facility_multipurpose_hall_event_1024 from '@assets/optimized/facility-multipurpose-hall-event-1024.webp';
 import facility_multipurpose_hall_event_1600 from '@assets/optimized/facility-multipurpose-hall-event-1600.webp';
 import facility_multipurpose_hall_event_full from '@assets/optimized/facility-multipurpose-hall-event-full.webp';
+import hero_campus_life_collage_v2_480 from '@assets/optimized/hero-campus-life-collage-v2-480.webp';
 import hero_campus_life_collage_v2_640 from '@assets/optimized/hero-campus-life-collage-v2-640.webp';
 import hero_campus_life_collage_v2_1024 from '@assets/optimized/hero-campus-life-collage-v2-1024.webp';
-import hero_campus_life_collage_v2_1600 from '@assets/optimized/hero-campus-life-collage-v2-1600.webp';
 import hero_campus_life_collage_v2_full from '@assets/optimized/hero-campus-life-collage-v2-full.webp';
 import hnb_umeu_logo_640 from '@assets/optimized/hnb-umeu-logo-640.webp';
 import hnb_umeu_logo_1024 from '@assets/optimized/hnb-umeu-logo-1024.webp';
@@ -366,9 +366,9 @@ import labs_collage_640 from '@assets/optimized/labs-collage-640.webp';
 import labs_collage_1024 from '@assets/optimized/labs-collage-1024.webp';
 import labs_collage_1600 from '@assets/optimized/labs-collage-1600.webp';
 import labs_collage_full from '@assets/optimized/labs-collage-full.webp';
+import logo_transparent_480 from '@assets/optimized/logo-transparent-480.webp';
 import logo_transparent_640 from '@assets/optimized/logo-transparent-640.webp';
 import logo_transparent_1024 from '@assets/optimized/logo-transparent-1024.webp';
-import logo_transparent_1600 from '@assets/optimized/logo-transparent-1600.webp';
 import logo_transparent_full from '@assets/optimized/logo-transparent-full.webp';
 import mission_skills_lab_640 from '@assets/optimized/mission-skills-lab-640.webp';
 import mission_skills_lab_1024 from '@assets/optimized/mission-skills-lab-1024.webp';
@@ -1097,8 +1097,8 @@ export const facility_multipurpose_hall_event = ri(
 
 /** Optimized from hero-campus-life-collage-v2.png (876×726) */
 export const hero_campus_life_collage_v2 = ri(
-  hero_campus_life_collage_v2_1600,
-  `${hero_campus_life_collage_v2_640} 640w, ${hero_campus_life_collage_v2_1024} 1024w, ${hero_campus_life_collage_v2_1600} 1600w`,
+  hero_campus_life_collage_v2_1024,
+  `${hero_campus_life_collage_v2_480} 480w, ${hero_campus_life_collage_v2_640} 640w, ${hero_campus_life_collage_v2_1024} 1024w`,
   876,
   726,
   hero_campus_life_collage_v2_full,
@@ -1241,8 +1241,8 @@ export const labs_collage = ri(
 
 /** Optimized from logo-transparent.png (1600×219) */
 export const logo_transparent = ri(
-  logo_transparent_1600,
-  `${logo_transparent_640} 640w, ${logo_transparent_1024} 1024w, ${logo_transparent_1600} 1600w`,
+  logo_transparent_640,
+  `${logo_transparent_480} 480w, ${logo_transparent_640} 640w, ${logo_transparent_1024} 1024w`,
   1600,
   219,
   logo_transparent_full,

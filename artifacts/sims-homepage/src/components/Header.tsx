@@ -1,14 +1,13 @@
 import React from 'react';
 import { Link, useLocation } from 'wouter';
-import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ChevronDown, ChevronRight, Phone } from 'lucide-react';
 import { SITE_CONTENT, WHATSAPP_CONTACT } from '@/lib/site-content';
 import {
   PROGRAM_CATEGORIES,
-  getProgramsByCategory,
+  getProgramNavByCategory,
   programPath,
   type ProgramCategoryId,
-} from '@/lib/programs';
+} from '@/lib/program-nav';
 import { ABOUT_NAV_LINKS, isAboutSectionPath } from '@/lib/about-nav';
 import { FACILITIES_NAV_LINKS, isFacilitiesSectionPath } from '@/lib/facilities-nav';
 import { Button } from '@/components/ui/button';
@@ -29,7 +28,7 @@ function CallAdmissionsButton({ className }: { className?: string }) {
       data-lead-placement="hero_cta"
       aria-label="Call Admissions"
       className={cn(
-        'inline-flex items-center justify-center size-10 rounded-full border border-sims-border bg-white text-sims-primary shadow-sm',
+        'inline-flex items-center justify-center size-11 rounded-full border border-sims-border bg-white text-sims-primary shadow-sm',
         'hover:bg-sims-surface hover:border-sims-primary/30 transition-colors',
         'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sims-primary/40 focus-visible:ring-offset-2',
         className,
@@ -72,7 +71,7 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
 
   React.useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -244,7 +243,7 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
     return location === href || location.startsWith(`${href}/`);
   };
 
-  const activePrograms = getProgramsByCategory(activeCategory);
+  const activePrograms = getProgramNavByCategory(activeCategory);
 
   return (
     <header
@@ -306,20 +305,15 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                       />
                     </button>
 
-                    <AnimatePresence>
-                      {desktopAboutOpen && (
-                        <motion.div
-                          id="about-megamenu"
-                          role="menu"
-                          aria-label="About SIMS pages"
-                          initial={{ opacity: 0, y: 8 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: 6 }}
-                          transition={{ duration: 0.16 }}
-                          className="absolute left-1/2 -translate-x-1/2 top-full pt-3 md:pt-10 w-[min(92vw,360px)] z-[60]"
-                          onMouseEnter={openDesktopAbout}
-                          onMouseLeave={scheduleCloseDesktopAbout}
-                        >
+                    {desktopAboutOpen && (
+                      <div
+                        id="about-megamenu"
+                        role="menu"
+                        aria-label="About SIMS pages"
+                        className="absolute left-1/2 -translate-x-1/2 top-full pt-3 md:pt-10 w-[min(92vw,360px)] z-[60] animate-in fade-in slide-in-from-top-1 duration-150"
+                        onMouseEnter={openDesktopAbout}
+                        onMouseLeave={scheduleCloseDesktopAbout}
+                      >
                           <div className="bg-white rounded-2xl border border-sims-border shadow-xl overflow-hidden p-2">
                             <ul className="space-y-0.5">
                               {ABOUT_NAV_LINKS.map((item) => (
@@ -346,9 +340,8 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                               ))}
                             </ul>
                           </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                        </div>
+                    )}
                   </div>
                 );
               }
@@ -396,20 +389,15 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                       />
                     </button>
 
-                    <AnimatePresence>
-                      {desktopProgramsOpen && (
-                        <motion.div
-                          id="programs-megamenu"
-                          role="menu"
-                          aria-label="Programs by category"
-                          initial={{ opacity: 0, y: 8 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: 6 }}
-                          transition={{ duration: 0.16 }}
-                          className="absolute left-1/2 -translate-x-1/2 top-full pt-3 md:pt-10 w-[min(92vw,640px)] z-[60]"
-                          onMouseEnter={openDesktopPrograms}
-                          onMouseLeave={scheduleCloseDesktopPrograms}
-                        >
+                    {desktopProgramsOpen && (
+                      <div
+                        id="programs-megamenu"
+                        role="menu"
+                        aria-label="Programs by category"
+                        className="absolute left-1/2 -translate-x-1/2 top-full pt-3 md:pt-10 w-[min(92vw,640px)] z-[60] animate-in fade-in slide-in-from-top-1 duration-150"
+                        onMouseEnter={openDesktopPrograms}
+                        onMouseLeave={scheduleCloseDesktopPrograms}
+                      >
                           <div className="bg-white rounded-2xl border border-sims-border shadow-xl overflow-hidden grid grid-cols-[200px_1fr]">
                             <div
                               className="bg-sims-surface-2/80 border-r border-sims-border p-2"
@@ -486,9 +474,8 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                               </div>
                             </div>
                           </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                        </div>
+                    )}
                   </div>
                 );
               }
@@ -536,20 +523,15 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                       />
                     </button>
 
-                    <AnimatePresence>
-                      {desktopFacilitiesOpen && (
-                        <motion.div
-                          id="facilities-megamenu"
-                          role="menu"
-                          aria-label="Facilities pages"
-                          initial={{ opacity: 0, y: 8 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: 6 }}
-                          transition={{ duration: 0.16 }}
-                          className="absolute left-1/2 -translate-x-1/2 top-full pt-3 md:pt-10 w-[min(92vw,360px)] z-[60]"
-                          onMouseEnter={openDesktopFacilities}
-                          onMouseLeave={scheduleCloseDesktopFacilities}
-                        >
+                    {desktopFacilitiesOpen && (
+                      <div
+                        id="facilities-megamenu"
+                        role="menu"
+                        aria-label="Facilities pages"
+                        className="absolute left-1/2 -translate-x-1/2 top-full pt-3 md:pt-10 w-[min(92vw,360px)] z-[60] animate-in fade-in slide-in-from-top-1 duration-150"
+                        onMouseEnter={openDesktopFacilities}
+                        onMouseLeave={scheduleCloseDesktopFacilities}
+                      >
                           <div className="bg-white rounded-2xl border border-sims-border shadow-xl overflow-hidden p-2">
                             <ul className="space-y-0.5">
                               {FACILITIES_NAV_LINKS.map((item) => (
@@ -576,9 +558,8 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                               ))}
                             </ul>
                           </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                        </div>
+                    )}
                   </div>
                 );
               }
@@ -634,7 +615,7 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
             <CallAdmissionsButton />
             <button
               type="button"
-              className="p-2 -mr-1 text-sims-primary z-50 rounded-lg hover:bg-sims-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sims-primary/40"
+              className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center p-2 -mr-1 text-sims-primary z-50 rounded-lg hover:bg-sims-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sims-primary/40"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={mobileMenuOpen}
@@ -647,15 +628,11 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
       </div>
 
       {/* Mobile Menu */}
-      <AnimatePresence>
-        {mobileMenuOpen && (
-          <motion.div
-            id="mobile-nav"
-            initial={{ opacity: 0, y: -12 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            className="xl:hidden absolute top-full left-0 right-0 bg-white border-b border-sims-border shadow-lg max-h-[min(80vh,640px)] overflow-y-auto"
-          >
+      {mobileMenuOpen && (
+        <div
+          id="mobile-nav"
+          className="xl:hidden absolute top-full left-0 right-0 bg-white border-b border-sims-border shadow-lg max-h-[min(80vh,640px)] overflow-y-auto animate-in fade-in slide-in-from-top-2 duration-150"
+        >
             <div className="container mx-auto px-4 md:px-6 py-5 flex flex-col gap-1">
               {SITE_CONTENT.header.navLinks.map((link) => {
                 if (link.label === 'About') {
@@ -743,7 +720,7 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                         <div id="mobile-programs-accordion" className="pb-2 space-y-1">
                           {PROGRAM_CATEGORIES.map((category) => {
                             const isOpen = mobileOpenCategory === category.id;
-                            const programs = getProgramsByCategory(category.id);
+                            const programs = getProgramNavByCategory(category.id);
                             return (
                               <div
                                 key={category.id}
@@ -920,9 +897,8 @@ export function Header({ onApplyClick }: { onApplyClick: () => void }) {
                 </Button>
               </div>
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          </div>
+      )}
 
       {/* Announcement Strip */}
       <div className="w-full bg-amber-500 border-t border-amber-600/30 py-1.5 absolute top-full left-0 hidden md:block">

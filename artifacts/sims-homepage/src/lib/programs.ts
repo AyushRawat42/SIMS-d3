@@ -27,6 +27,7 @@ export interface Program {
   slug: string;
   name: string;
   shortName: string;
+  heroH1?: string;
   category: ProgramCategoryId;
   subtitle: string;
   duration: string;
@@ -54,6 +55,7 @@ export const PROGRAMS: Program[] = [
     slug: 'bsc-nursing',
     name: 'B.Sc Nursing',
     shortName: 'B.Sc Nursing',
+    heroH1: 'B.Sc Nursing College in Dehradun, Uttarakhand',
     category: 'nursing',
     subtitle: 'A four-year undergraduate pathway into professional nursing practice.',
     duration: '4 Years',
@@ -90,7 +92,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals, community, higher studies' },
     ],
     metaDescription:
-      'B.Sc Nursing at Sushila Institute of Medical Sciences (SIMS), Dehradun — a 4-year undergraduate nursing program with clinical training and hospital exposure.',
+      'Study 4-year B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). Check 2027–28 eligibility, clinical hospital postings, syllabus & apply via WhatsApp.',
     image: DSC00007,
     imageAlt:
       'Instructor in a white lab coat guiding SIMS students during a classroom session for B.Sc Nursing.',
@@ -99,6 +101,7 @@ export const PROGRAMS: Program[] = [
     slug: 'post-basic-bsc-nursing',
     name: 'Post Basic B.Sc Nursing',
     shortName: 'Post Basic B.Sc Nursing',
+    heroH1: 'Post Basic B.Sc Nursing College in Dehradun, Uttarakhand',
     category: 'nursing',
     subtitle: 'Upgrade your GNM qualification to a bachelor’s degree in nursing.',
     duration: '2 Years',
@@ -134,7 +137,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Clinical leadership & education' },
     ],
     metaDescription:
-      'Post Basic B.Sc Nursing at SIMS Dehradun — a 2-year program for GNM graduates seeking a bachelor’s degree and advanced nursing roles.',
+      'Upgrade GNM to Post Basic B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). 2-year degree with clinical postings. Apply for 2027–28 intake.',
     image: DSC00009,
     imageAlt:
       'SIMS faculty member reviewing coursework with nursing students in a bright classroom.',
@@ -143,6 +146,7 @@ export const PROGRAMS: Program[] = [
     slug: 'gnm',
     name: 'GNM',
     shortName: 'GNM',
+    heroH1: 'GNM Nursing College in Dehradun, Uttarakhand',
     category: 'nursing',
     subtitle: 'General Nursing and Midwifery — practical preparation for hospital and community care.',
     duration: '3 Years',
@@ -178,7 +182,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals & community care' },
     ],
     metaDescription:
-      'GNM at Sushila Institute of Medical Sciences, Dehradun — a 3-year General Nursing and Midwifery diploma with practical clinical training.',
+      '3-year GNM diploma at SIMS Dehradun with hospital training & midwifery labs. INC & HNBUMU aligned program after 10+2. Enquire for 2027–28 admissions.',
     image: DSC00066,
     imageAlt:
       'GNM nursing students in white uniforms attending a theory class at SIMS.',
@@ -187,6 +191,7 @@ export const PROGRAMS: Program[] = [
     slug: 'msc-nursing',
     name: 'M.Sc Nursing',
     shortName: 'M.Sc Nursing',
+    heroH1: 'M.Sc Nursing College in Dehradun, Uttarakhand',
     category: 'nursing',
     subtitle: 'Postgraduate nursing education focused on specialty practice, leadership, and research.',
     duration: '2 Years',
@@ -222,7 +227,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Clinical leadership & academia' },
     ],
     metaDescription:
-      'M.Sc Nursing at SIMS Dehradun — a 2-year postgraduate program for advanced clinical practice, research, and nursing leadership.',
+      '2-year M.Sc Nursing at SIMS Dehradun for B.Sc & Post Basic nurses. HNBUMU & INC approved clinical specialisations & research. Apply for 2027–28.',
     image: DSC00338,
     imageAlt:
       'SIMS nursing students in lab coats observing bedside clinical teaching with an instructor.',
@@ -231,6 +236,7 @@ export const PROGRAMS: Program[] = [
     slug: 'bpt',
     name: 'BPT',
     shortName: 'BPT',
+    heroH1: 'BPT (Physiotherapy) College in Dehradun, Uttarakhand',
     category: 'allied',
     subtitle: 'Bachelor of Physiotherapy — movement science, rehabilitation, and clinical therapy.',
     duration: '4.5 Years + 6 Months Internship',
@@ -265,7 +271,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Clinics, hospitals, sports rehab' },
     ],
     metaDescription:
-      'BPT at Sushila Institute of Medical Sciences, Dehradun — Bachelor of Physiotherapy with clinical training and a mandatory internship.',
+      '4.5-year BPT + 6-month internship at SIMS Dehradun. HNBUMU-affiliated physiotherapy college with rehab labs for 12th PCB students. Apply 2027–28.',
     image: DSC00365,
     imageAlt:
       'SIMS students examining anatomical bone and organ models during physiotherapy-related practical learning.',
@@ -274,6 +280,7 @@ export const PROGRAMS: Program[] = [
     slug: 'bmlt',
     name: 'BMLT',
     shortName: 'BMLT',
+    heroH1: 'BMLT College in Dehradun, Uttarakhand',
     category: 'allied',
     subtitle: 'Bachelor of Medical Laboratory Technology — diagnostics that guide patient care.',
     duration: '3 Years + 6 Months Internship',
@@ -309,7 +316,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals, labs, research' },
     ],
     metaDescription:
-      'BMLT at SIMS Dehradun — Bachelor of Medical Laboratory Technology with diagnostic lab training and a mandatory internship.',
+      'Pursue 3-year BMLT at SIMS Dehradun with pathology, microbiology & phlebotomy labs. HNBUMU-affiliated program for 12th PCB students. Apply for 2027–28.',
     image: DSC00503,
     imageAlt:
       'SIMS students in lab coats measuring and mixing liquids during a medical laboratory practical.',
@@ -318,6 +325,7 @@ export const PROGRAMS: Program[] = [
     slug: 'bmrit',
     name: 'BMRIT',
     shortName: 'BMRIT',
+    heroH1: 'BMRIT (Radiology) College in Dehradun, Uttarakhand',
     category: 'allied',
     subtitle: 'Bachelor of Medical Radiology & Imaging Technology — imaging for accurate diagnosis.',
     duration: '3 Years + 6 Months Internship',
@@ -352,7 +360,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals & imaging centres' },
     ],
     metaDescription:
-      'BMRIT at Sushila Institute of Medical Sciences — radiology and imaging technology training with clinical internship support.',
+      'Enroll in B.Sc Medical Radiology & Imaging Technology (BMRIT) at SIMS Dehradun. Hands-on X-ray, CT & imaging lab training under HNBUMU. Apply for 2027–28.',
     image: DSC00050,
     imageAlt:
       'SIMS instructor teaching medical theory at a whiteboard during an imaging and healthcare sciences class.',
@@ -361,6 +369,7 @@ export const PROGRAMS: Program[] = [
     slug: 'b-optometry',
     name: 'B.Optometry',
     shortName: 'B.Optometry',
+    heroH1: 'B.Optometry College in Dehradun, Uttarakhand',
     category: 'allied',
     subtitle: 'Primary eye care education combining vision science with clinical training.',
     duration: '4 Years',
@@ -396,7 +405,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Clinics, hospitals, optical care' },
     ],
     metaDescription:
-      'B.Optometry at SIMS Dehradun — a 4-year primary eye care program combining classroom learning with clinical training.',
+      '4-year B.Optometry at SIMS Dehradun (HNBUMU affiliated). Eye care, visual optics & clinical optometry training for science students. Apply 2027–28.',
     image: DSC00114,
     imageAlt:
       'SIMS students in uniform engaged in focused classroom learning related to healthcare sciences.',
@@ -405,6 +414,7 @@ export const PROGRAMS: Program[] = [
     slug: 'bott',
     name: 'BOTT — Bachelor of Operation Theatre Technology',
     shortName: 'BOTT',
+    heroH1: 'BOTT (Operation Theatre) College in Dehradun, Uttarakhand',
     category: 'allied',
     subtitle: 'Train for the technical and clinical environment of surgical suites.',
     duration: '3–4 Years',
@@ -440,7 +450,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals & trauma centres' },
     ],
     metaDescription:
-      'BOTT — Bachelor of Operation Theatre Technology at SIMS Dehradun, training students for surgical suite support and OT workflows.',
+      'Study BOTT (Bachelor of Operation Theatre Technology) at SIMS Dehradun. Surgical suite, anesthesia & OT clinical training under HNBUMU. Apply 2027–28.',
     image: DSC00287,
     imageAlt:
       'SIMS students in white lab coats practicing a clinical procedure during hands-on OT-related training.',
@@ -449,6 +459,7 @@ export const PROGRAMS: Program[] = [
     slug: 'msc-microbiology',
     name: 'M.Sc Medical Microbiology',
     shortName: 'M.Sc Medical Microbiology',
+    heroH1: 'M.Sc Medical Microbiology College in Dehradun, Uttarakhand',
     category: 'life-sciences',
     subtitle: 'Postgraduate study of microorganisms with intensive laboratory learning.',
     duration: '2 Years',
@@ -484,7 +495,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Labs, research, biotech' },
     ],
     metaDescription:
-      'M.Sc Medical Microbiology at Sushila Institute of Medical Sciences, Dehradun — postgraduate microbiology with strong laboratory focus.',
+      '2-year M.Sc Medical Microbiology at SIMS Dehradun (Uttarakhand). Advanced bacteriology, virology & diagnostic lab training. Apply for 2027–28.',
     image: DSC00312,
     imageAlt:
       'SIMS students in uniform observing an anatomy demonstration in a medical laboratory classroom.',
@@ -493,6 +504,7 @@ export const PROGRAMS: Program[] = [
     slug: 'msc-medical-biochemistry',
     name: 'M.Sc. Medical Biochemistry',
     shortName: 'M.Sc. Medical Biochemistry',
+    heroH1: 'M.Sc Medical Biochemistry College in Dehradun, Uttarakhand',
     category: 'life-sciences',
     subtitle:
       'Postgraduate study of the chemical basis of health, disease, and laboratory diagnostics.',
@@ -534,7 +546,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Labs, diagnostics, research, academia' },
     ],
     metaDescription:
-      'M.Sc. Medical Biochemistry at Sushila Institute of Medical Sciences (SIMS), Dehradun — postgraduate training in clinical biochemistry, metabolism, and diagnostic laboratory science.',
+      '2-year M.Sc Medical Biochemistry at SIMS Dehradun, Uttarakhand. Clinical biochemistry, enzymology & lab diagnostics training. Apply for 2027–28.',
     image: DSC00447,
     imageAlt:
       'SIMS students studying anatomical models and medical charts in a bright life sciences laboratory classroom.',
@@ -543,6 +555,7 @@ export const PROGRAMS: Program[] = [
     slug: 'baslp',
     name: 'BASLP — Bachelor of Audiology and Speech-Language Pathology',
     shortName: 'BASLP',
+    heroH1: 'BASLP (Audiology & Speech) College in Dehradun, Uttarakhand',
     category: 'life-sciences',
     subtitle: 'Diagnose and treat hearing, balance, speech, and language disorders.',
     duration: '4 Years',
@@ -578,7 +591,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Clinics, hospitals, rehab centres' },
     ],
     metaDescription:
-      'BASLP — Bachelor of Audiology and Speech-Language Pathology at SIMS Dehradun, preparing students for hearing and communication care roles.',
+      '4-year BASLP at SIMS Dehradun, Uttarakhand. Audiology & speech-language pathology training with clinical rehab exposure. Enquire for 2027–28 intake.',
     image: DSC00051,
     imageAlt:
       'SIMS students in formal uniforms collaborating around a study table in a classroom with audio-aids teaching materials.',
