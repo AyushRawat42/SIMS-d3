@@ -24,6 +24,7 @@ import {
   Stethoscope,
 } from 'lucide-react';
 import { OptimizedImage } from '@/components/OptimizedImage';
+import { AutoLinkText } from '@/components/AutoLinkText';
 import { IMAGE_SIZES } from '@/lib/responsive-image';
 import { CONTACT_DETAILS, MAP_CONFIG } from '@/lib/contact';
 import { Header } from '@/components/Header';
@@ -165,9 +166,17 @@ function BlogCtaStrip({
   );
 }
 
-function RichParagraph({ parts }: { parts: RichPart[] }) {
+function RichParagraph({
+  parts,
+  autoLink = false,
+  className = 'text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words',
+}: {
+  parts: RichPart[];
+  autoLink?: boolean;
+  className?: string;
+}) {
   return (
-    <p className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words">
+    <p className={className}>
       {parts.map((part, i) =>
         part.type === 'link' ? (
           <Link
@@ -177,6 +186,8 @@ function RichParagraph({ parts }: { parts: RichPart[] }) {
           >
             {part.value}
           </Link>
+        ) : autoLink ? (
+          <AutoLinkText key={i}>{part.value}</AutoLinkText>
         ) : (
           <React.Fragment key={i}>{part.value}</React.Fragment>
         ),
@@ -291,7 +302,9 @@ function BlogShell({
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-white/70 mb-3 sm:mb-4">
               <span className="inline-flex items-center gap-1.5">
                 <CalendarDays className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                <time dateTime={post.publishedAt}>Updated {blogDateLabel(post.updatedAt)}</time>
+                <time dateTime={post.publishedAt}>
+                  {post.displayDateLabel ?? `Updated ${blogDateLabel(post.updatedAt)}`}
+                </time>
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
@@ -433,6 +446,30 @@ function BlogShell({
           </Accordion>
         </div>
       </section>
+
+      {post.counsellingCta ? (
+        <section className="py-8 sm:py-10 bg-white border-t border-sims-border/60">
+          <div className={`${containerPad} max-w-3xl`}>
+            <div className="rounded-2xl border border-sims-primary/20 bg-sims-surface-2/60 p-6 sm:p-8 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+              <div className="min-w-0">
+                <p className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-1.5 break-words">
+                  {post.counsellingCta.title}
+                </p>
+                <p className="text-sm sm:text-base text-sims-text-muted leading-relaxed break-words">
+                  {post.counsellingCta.body}
+                </p>
+              </div>
+              <Button
+                asChild
+                size="lg"
+                className="w-full sm:w-auto shrink-0 min-h-[48px] bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-lg px-6"
+              >
+                <Link href={post.counsellingCta.href}>{post.counsellingCta.buttonLabel}</Link>
+              </Button>
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className={`${sectionPad} bg-sims-primary`}>
         <div className={`${containerPad} max-w-3xl text-center`}>
@@ -1421,9 +1458,43 @@ function ResourceGuideBody({
   post: ResourceGuidePost;
   whatsappHref: string;
 }) {
+  const autoLink = post.enableAutoLinks === true;
+
   return (
     <section className={`${sectionPad} bg-sims-bg`}>
       <div className={`${containerPad} max-w-3xl`}>
+        {post.heroImage ? (
+          <figure className="mb-8 min-w-0">
+            <OptimizedImage
+              src={post.heroImage.src}
+              width={post.heroImage.width}
+              height={post.heroImage.height}
+              alt={post.heroImage.alt}
+              sizes="(max-width: 768px) 100vw, 768px"
+              priority
+              className="w-full h-auto rounded-2xl border border-sims-border bg-white shadow-sm"
+            />
+            {post.heroImage.caption ? (
+              <figcaption className="mt-2.5 text-xs sm:text-sm text-sims-text-muted leading-relaxed break-words">
+                {post.heroImage.caption}
+              </figcaption>
+            ) : null}
+          </figure>
+        ) : null}
+
+        {post.introParagraphs?.length ? (
+          <div className="space-y-4 mb-10">
+            {post.introParagraphs.map((paragraph) => (
+              <p
+                key={paragraph.slice(0, 48)}
+                className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
+              >
+                {autoLink ? <AutoLinkText>{paragraph}</AutoLinkText> : paragraph}
+              </p>
+            ))}
+          </div>
+        ) : null}
+
         {post.sections.map((section, index) => (
           <div key={section.heading} className={index === 0 ? undefined : 'mt-10'}>
             <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-4 break-words">
@@ -1435,8 +1506,16 @@ function ResourceGuideBody({
                   key={paragraph.slice(0, 48)}
                   className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
                 >
-                  {paragraph}
+                  {autoLink ? <AutoLinkText>{paragraph}</AutoLinkText> : paragraph}
                 </p>
+              ))}
+              {section.richParagraphs?.map((parts, idx) => (
+                <RichParagraph
+                  key={`rich-${idx}`}
+                  parts={parts}
+                  autoLink={autoLink}
+                  className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
+                />
               ))}
             </div>
             {section.bullets?.length ? (
@@ -1444,10 +1523,22 @@ function ResourceGuideBody({
                 {section.bullets.map((bullet) => (
                   <li key={bullet} className="flex gap-2 text-base sm:text-lg text-sims-text leading-relaxed">
                     <CheckCircle2 className="w-4 h-4 text-sims-primary-2 shrink-0 mt-1" aria-hidden="true" />
-                    <span>{bullet}</span>
+                    <span>{autoLink ? <AutoLinkText>{bullet}</AutoLinkText> : bullet}</span>
                   </li>
                 ))}
               </ul>
+            ) : null}
+            {section.afterBulletsParagraphs?.length ? (
+              <div className="mt-4 space-y-4">
+                {section.afterBulletsParagraphs.map((paragraph) => (
+                  <p
+                    key={paragraph.slice(0, 48)}
+                    className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
+                  >
+                    {autoLink ? <AutoLinkText>{paragraph}</AutoLinkText> : paragraph}
+                  </p>
+                ))}
+              </div>
             ) : null}
             {section.table ? (
               <div className="w-full overflow-x-auto my-6 rounded-xl border border-sims-border bg-white shadow-sm">
@@ -1528,7 +1619,10 @@ function ResourceGuideBody({
                 ) : null}
               </div>
             ))}
-            {index === post.inlineCtaAfterSection ? (
+            {post.inlineCtaAfterSection !== undefined &&
+            index === post.inlineCtaAfterSection &&
+            post.inlineCtaTitle &&
+            post.inlineCtaBody ? (
               <BlogInlineCTA
                 title={post.inlineCtaTitle}
                 body={post.inlineCtaBody}

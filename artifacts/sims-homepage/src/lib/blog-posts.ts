@@ -16,7 +16,12 @@ import {
 import {
   BASLP_GUIDE_POST,
   BOTT_BMLT_BMRIT_POST,
+  BSC_NURSING_COLLEGES_DEHRADUN_POST,
+  DEHRADUN_MEDICAL_COLLEGE_POST,
+  DEHRADUN_NURSING_COLLEGES_POST,
+  MEDICAL_COLLEGES_DEHRADUN_POST,
   MSC_MICRO_VS_BIOCHEM_POST,
+  NURSING_COLLEGES_DEHRADUN_POST,
 } from '@/lib/blog-gap-guides';
 import type { ResponsiveImage } from '@/lib/responsive-image';
 import {
@@ -91,6 +96,8 @@ export type BlogPostBase = {
   published: boolean;
   publishedAt: string;
   updatedAt: string;
+  /** Optional custom date string shown in UI cards and article header. */
+  displayDateLabel?: string;
   author: string;
   readingTime: string;
   keywords: string[];
@@ -98,6 +105,21 @@ export type BlogPostBase = {
   breadcrumbLabel: string;
   /** Optional custom button label on the /blog index card. */
   cardCtaLabel?: string;
+  /** Optional verified public WebP hero image rendered at natural aspect ratio. */
+  heroImage?: {
+    src: string;
+    width: number;
+    height: number;
+    alt: string;
+    caption?: string;
+  };
+  /** Optional bottom counselling CTA card linking to the admission enquiry form. */
+  counsellingCta?: {
+    title: string;
+    body: string;
+    buttonLabel: string;
+    href: string;
+  };
   /** Direct-answer opening for featured snippet / above-the-fold clarity. */
   directAnswer: string;
   faqs: BlogFaq[];
@@ -276,7 +298,9 @@ export type GuideSectionTable = {
 export type GuideSection = {
   heading: string;
   paragraphs: string[];
+  richParagraphs?: RichPart[][];
   bullets?: string[];
+  afterBulletsParagraphs?: string[];
   table?: GuideSectionTable;
   links?: { href: string; label: string }[];
   subsections?: {
@@ -309,11 +333,13 @@ export type GuidePairCompareRow = {
 
 export type ResourceGuidePost = BlogPostBase & {
   template: 'resource-guide';
+  introParagraphs?: string[];
+  enableAutoLinks?: boolean;
   sections: GuideSection[];
   /** Insert the mid-article CTA after this zero-based section index. */
-  inlineCtaAfterSection: number;
-  inlineCtaTitle: string;
-  inlineCtaBody: string;
+  inlineCtaAfterSection?: number;
+  inlineCtaTitle?: string;
+  inlineCtaBody?: string;
   /** When set, the mid-article CTA links these pages instead of Admissions and Nursing. */
   inlineCtaLinks?: { href: string; label: string }[];
   compareTitle?: string;
@@ -1373,6 +1399,11 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  DEHRADUN_MEDICAL_COLLEGE_POST,
+  MEDICAL_COLLEGES_DEHRADUN_POST,
+  DEHRADUN_NURSING_COLLEGES_POST,
+  BSC_NURSING_COLLEGES_DEHRADUN_POST,
+  NURSING_COLLEGES_DEHRADUN_POST,
   BASLP_GUIDE_POST,
   BOTT_BMLT_BMRIT_POST,
   MSC_MICRO_VS_BIOCHEM_POST,

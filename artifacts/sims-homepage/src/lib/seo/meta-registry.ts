@@ -395,6 +395,71 @@ const REGISTRY_LIST: SeoEntry[] = [
     keywords: ['SIMS blog', 'nursing admission guide Dehradun', 'BPT vs nursing Uttarakhand'],
   }),
   blogPostSeo({
+    slug: 'dehradun-medical-college',
+    metaTitle: 'Dehradun Medical College Admissions: NEET MBBS vs. Medical Science Careers',
+    metaDescription:
+      'Searching for Dehradun medical college options? Learn the difference between Doon Medical College MBBS and HNBUMU medical science degrees (BPT, BMLT, BMRIT, Nursing).',
+    keywords: [
+      'dehradun medical college',
+      'government doon medical college mbbs',
+      'non neet medical science degrees dehradun',
+      'hnbumu allied medical sciences',
+      'sims dehradun medical science courses',
+    ],
+  }),
+  blogPostSeo({
+    slug: 'medical-colleges-in-dehradun',
+    metaTitle: 'Medical Colleges in Dehradun: MBBS, Nursing & Allied Health Sciences Directory',
+    metaDescription:
+      'Explore medical colleges in Dehradun across MBBS, Nursing & Paramedical sciences. Compare government, private MBBS & HNBUMU allied medical institutes.',
+    keywords: [
+      'medical colleges in dehradun',
+      'mbbs and nursing colleges dehradun',
+      'allied medical sciences dehradun',
+      'hnbumu medical colleges uttarakhand',
+      'sims dehradun healthcare courses',
+    ],
+  }),
+  blogPostSeo({
+    slug: 'dehradun-nursing-colleges',
+    metaTitle: 'Dehradun Nursing Colleges: Campus Locations, Clinical Exposure & Student Guide',
+    metaDescription:
+      'Relocating to study at Dehradun nursing colleges? Compare education corridors, hospital clinical tie-ups, lab standards & campus life before choosing.',
+    keywords: [
+      'dehradun nursing colleges',
+      'nursing colleges in dehradun location',
+      'sims dehradun campus visit',
+      'nursing clinical exposure dehradun',
+      'chakrata road nursing college dehradun',
+    ],
+  }),
+  blogPostSeo({
+    slug: 'bsc-nursing-colleges-in-dehradun',
+    metaTitle: 'B.Sc Nursing Colleges in Dehradun: Eligibility, HNBUMU Admission & Top Institutes',
+    metaDescription:
+      'Explore B.Sc Nursing colleges in Dehradun for 2027–28. Check 10+2 PCB eligibility, HNBUMU entrance process, 8-semester clinical training & SIMS Dehradun details.',
+    keywords: [
+      'bsc nursing colleges in dehradun',
+      'bsc nursing eligibility dehradun',
+      'hnbumu bsc nursing admission',
+      'sims dehradun bsc nursing',
+      'nursing colleges in dehradun 2027',
+    ],
+  }),
+  blogPostSeo({
+    slug: 'nursing-colleges-in-dehradun',
+    metaTitle: 'Nursing Colleges in Dehradun (2027–28): Courses, Approvals & Selection Guide',
+    metaDescription:
+      'Compare nursing colleges in Dehradun for B.Sc Nursing, GNM, Post Basic & M.Sc Nursing. Verify HNBUMU affiliation, INC approval, labs & hospital exposure.',
+    keywords: [
+      'nursing colleges in dehradun',
+      'bsc nursing colleges in dehradun',
+      'gnm nursing college dehradun',
+      'hnbumu affiliated nursing colleges',
+      'sushila institute of medical sciences dehradun',
+    ],
+  }),
+  blogPostSeo({
     slug: 'baslp-course-uttarakhand-eligibility-scope-career-2027',
     metaTitle: 'BASLP Course in Uttarakhand (2027–28): Eligibility & Scope',
     metaDescription:

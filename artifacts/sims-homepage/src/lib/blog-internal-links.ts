@@ -6,6 +6,36 @@ export type RelatedGuide = {
   blurb: string;
 };
 
+const DEHRADUN_MEDICAL_COLLEGE: RelatedGuide = {
+  href: blogPostPath('dehradun-medical-college'),
+  label: 'Dehradun Medical College (MBBS vs Allied Sciences)',
+  blurb: 'Difference between GDMC MBBS via NEET-UG and HNBUMU non-NEET medical science degrees.',
+};
+
+const MEDICAL_COLLEGES_DEHRADUN: RelatedGuide = {
+  href: blogPostPath('medical-colleges-in-dehradun'),
+  label: 'Medical colleges in Dehradun (MBBS & Allied Health)',
+  blurb: 'Directory of government/private MBBS and HNBUMU nursing, physiotherapy & paramedical colleges.',
+};
+
+const DEHRADUN_NURSING_COLLEGES: RelatedGuide = {
+  href: blogPostPath('dehradun-nursing-colleges'),
+  label: 'Dehradun nursing colleges (campus & clinical guide)',
+  blurb: 'Compare Dehradun education corridors, skill labs, clinical posting rosters & campus life.',
+};
+
+const BSC_NURSING_COLLEGES_DEHRADUN: RelatedGuide = {
+  href: blogPostPath('bsc-nursing-colleges-in-dehradun'),
+  label: 'B.Sc Nursing colleges in Dehradun (2027–28 guide)',
+  blurb: '10+2 PCB eligibility, HNBUMU entrance counselling, 8-semester clinical training & SIMS Dehradun.',
+};
+
+const NURSING_COLLEGES_DEHRADUN: RelatedGuide = {
+  href: blogPostPath('nursing-colleges-in-dehradun'),
+  label: 'Nursing colleges in Dehradun (2027–28 guide)',
+  blurb: 'Compare B.Sc Nursing, GNM, Post Basic & M.Sc Nursing pathways, HNBUMU affiliation, INC approval & clinical training.',
+};
+
 const CHECKLIST: RelatedGuide = {
   href: blogPostPath('top-private-bsc-nursing-colleges-dehradun-affiliation-eligibility-checklist'),
   label: 'Private B.Sc Nursing college checklist',
@@ -107,6 +137,10 @@ function onlyPublished(guides: RelatedGuide[]): RelatedGuide[] {
 }
 
 export const NURSING_HUB_GUIDES: RelatedGuide[] = onlyPublished([
+  MEDICAL_COLLEGES_DEHRADUN,
+  DEHRADUN_NURSING_COLLEGES,
+  BSC_NURSING_COLLEGES_DEHRADUN,
+  NURSING_COLLEGES_DEHRADUN,
   BSC_VS_GNM,
   COUNSELING,
   ENTRANCE_PREPARATION,
@@ -119,6 +153,7 @@ export const NURSING_HUB_GUIDES: RelatedGuide[] = onlyPublished([
 ]);
 
 export const FACILITIES_HUB_GUIDES: RelatedGuide[] = onlyPublished([
+  DEHRADUN_NURSING_COLLEGES,
   HOSTEL,
   CAMPUS,
   CLINICAL_POSTINGS,
@@ -129,6 +164,9 @@ export function guidesForProgram(slug: string): RelatedGuide[] {
     case 'bsc-nursing':
     case 'gnm':
       return onlyPublished([
+        DEHRADUN_NURSING_COLLEGES,
+        BSC_NURSING_COLLEGES_DEHRADUN,
+        NURSING_COLLEGES_DEHRADUN,
         BSC_VS_GNM,
         COMPARE,
         COUNSELING,
@@ -139,12 +177,14 @@ export function guidesForProgram(slug: string): RelatedGuide[] {
       ]);
     case 'post-basic-bsc-nursing':
     case 'msc-nursing':
-      return onlyPublished([UPGRADE, COUNSELING, SCHOLARSHIPS, CLINICAL_POSTINGS, CAMPUS, CHECKLIST]);
+      return onlyPublished([NURSING_COLLEGES_DEHRADUN, UPGRADE, COUNSELING, SCHOLARSHIPS, CLINICAL_POSTINGS, CAMPUS, CHECKLIST]);
     case 'bpt':
-      return onlyPublished([BPT_VS_NURSING, COMPARE, BPT, CLINICAL_POSTINGS, CAMPUS]);
+      return onlyPublished([DEHRADUN_MEDICAL_COLLEGE, MEDICAL_COLLEGES_DEHRADUN, BPT_VS_NURSING, COMPARE, BPT, CLINICAL_POSTINGS, CAMPUS]);
     case 'bmlt':
     case 'bmrit':
       return onlyPublished([
+        DEHRADUN_MEDICAL_COLLEGE,
+        MEDICAL_COLLEGES_DEHRADUN,
         BOTT_BMLT_BMRIT_GUIDE,
         PARAMEDICAL,
         CLINICAL_POSTINGS,
@@ -155,6 +195,8 @@ export function guidesForProgram(slug: string): RelatedGuide[] {
       ]);
     case 'bott':
       return onlyPublished([
+        DEHRADUN_MEDICAL_COLLEGE,
+        MEDICAL_COLLEGES_DEHRADUN,
         BOTT_BMLT_BMRIT_GUIDE,
         CLINICAL_POSTINGS,
         COUNSELING,
@@ -163,10 +205,12 @@ export function guidesForProgram(slug: string): RelatedGuide[] {
         CAMPUS,
       ]);
     case 'baslp':
-      return onlyPublished([BASLP_GUIDE, COUNSELING, CLINICAL_POSTINGS, SCHOLARSHIPS, CAMPUS]);
+      return onlyPublished([DEHRADUN_MEDICAL_COLLEGE, MEDICAL_COLLEGES_DEHRADUN, BASLP_GUIDE, COUNSELING, CLINICAL_POSTINGS, SCHOLARSHIPS, CAMPUS]);
+    case 'b-optometry':
+      return onlyPublished([DEHRADUN_MEDICAL_COLLEGE, MEDICAL_COLLEGES_DEHRADUN, CLINICAL_POSTINGS, COUNSELING, CAMPUS]);
     case 'msc-microbiology':
     case 'msc-medical-biochemistry':
-      return onlyPublished([MSC_MICRO_BIOCHEM_GUIDE, CLINICAL_POSTINGS, CAMPUS, COUNSELING]);
+      return onlyPublished([DEHRADUN_MEDICAL_COLLEGE, MSC_MICRO_BIOCHEM_GUIDE, CLINICAL_POSTINGS, CAMPUS, COUNSELING]);
     default:
       return onlyPublished([COUNSELING, CAMPUS]);
   }

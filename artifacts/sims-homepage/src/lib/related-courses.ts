@@ -56,6 +56,11 @@ export const RELATED_COURSE_CARDS: RelatedCourseCard[] = [
 const NURSING = new Set(['bsc-nursing', 'gnm', 'post-basic-bsc-nursing']);
 
 const ARTICLE_PRIMARY_SLUG: Record<string, string> = {
+  'dehradun-medical-college': 'bpt',
+  'medical-colleges-in-dehradun': 'bsc-nursing',
+  'dehradun-nursing-colleges': 'bsc-nursing',
+  'bsc-nursing-colleges-in-dehradun': 'bsc-nursing',
+  'nursing-colleges-in-dehradun': 'bsc-nursing',
   'hnbumu-nursing-paramedical-counseling-guide-uttarakhand': 'bsc-nursing',
   'bsc-nursing-vs-gnm-salary-scope-eligibility-uttarakhand': 'bsc-nursing',
   'bsc-nursing-vs-gnm-vs-bpt-scope-salary-uttarakhand': 'bsc-nursing',

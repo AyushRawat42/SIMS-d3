@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'wouter';
 import {
   Phone,
@@ -43,6 +43,12 @@ export function ContactPage() {
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   usePageSeo('/contact-us');
+
+  useEffect(() => {
+    if (window.location.hash === '#enquiry-form') {
+      document.getElementById('enquiry-form')?.scrollIntoView({ behavior: 'auto', block: 'start' });
+    }
+  }, []);
 
   const primaryPhone = CONTACT_DETAILS.phones[0];
 
@@ -421,7 +427,7 @@ export function ContactPage() {
       </section>
 
       {/* Inquiry form */}
-      <section className={`${sectionPad} bg-sims-surface-2 border-y border-sims-border/60`}>
+      <section id="enquiry-form" className={`${sectionPad} bg-sims-surface-2 border-y border-sims-border/60`}>
         <div className={containerPad}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             <div className="lg:col-span-5">

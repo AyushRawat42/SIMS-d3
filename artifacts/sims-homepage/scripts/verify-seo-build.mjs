@@ -38,6 +38,11 @@ const REQUIRED_PROGRAM_SLUGS = [
 
 const ALL_PUBLISHED_BLOG_SLUGS = [
   ...REQUIRED_BLOG_SLUGS,
+  'dehradun-medical-college',
+  'medical-colleges-in-dehradun',
+  'dehradun-nursing-colleges',
+  'bsc-nursing-colleges-in-dehradun',
+  'nursing-colleges-in-dehradun',
   'bsc-nursing-vs-gnm-salary-scope-eligibility-uttarakhand',
   'hnbumu-nursing-paramedical-counseling-guide-uttarakhand',
   'bsc-nursing-vs-gnm-vs-bpt-scope-salary-uttarakhand',

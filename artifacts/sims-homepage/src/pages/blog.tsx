@@ -169,7 +169,9 @@ export function BlogIndexPage() {
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-sims-text-muted mb-3">
                       <span className="inline-flex items-center gap-1.5">
                         <CalendarDays className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                        <time dateTime={post.publishedAt}>{blogDateLabel(post.publishedAt)}</time>
+                        <time dateTime={post.publishedAt}>
+                          {post.displayDateLabel ?? blogDateLabel(post.publishedAt)}
+                        </time>
                       </span>
                       <span className="inline-flex items-center gap-1.5">
                         <Clock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
