@@ -169,7 +169,7 @@ function BlogCtaStrip({
 function RichParagraph({
   parts,
   autoLink = false,
-  className = 'text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words',
+  className = 'text-sims-text-muted leading-relaxed text-sm sm:text-base break-words',
 }: {
   parts: RichPart[];
   autoLink?: boolean;
@@ -204,7 +204,7 @@ function UpgradeCompareMobile({ rows }: { rows: UpgradeCompareRow[] }) {
           key={row.criterion}
           className="rounded-2xl border border-sims-border bg-white p-4 shadow-sm"
         >
-          <h3 className="font-display text-base font-bold text-sims-primary mb-3 pb-3 border-b border-sims-border/70">
+          <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-3 pb-3 border-b border-sims-border/70 leading-snug">
             {row.criterion}
           </h3>
           <dl className="space-y-3 text-sm">
@@ -278,28 +278,11 @@ function BlogShell({
       <section className="relative pt-24 sm:pt-28 md:pt-32 lg:pt-36 pb-10 sm:pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
-          <nav aria-label="Breadcrumb" className="text-xs sm:text-sm text-white/70 mb-3 sm:mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li>
-                <Link href="/blog" className="hover:text-white transition-colors">
-                  Blog
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-amber-300 font-medium break-words min-w-0 max-w-full">
-                {post.breadcrumbLabel}
-              </li>
-            </ol>
-          </nav>
-
           <div className="max-w-3xl min-w-0">
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-white/70 mb-3 sm:mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight mb-3 break-words">
+              {post.title}
+            </h1>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-white/75 mb-3">
               <span className="inline-flex items-center gap-1.5">
                 <CalendarDays className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                 <time dateTime={post.publishedAt}>
@@ -312,9 +295,25 @@ function BlogShell({
               </span>
               <span className="min-w-0 break-words">{post.author}</span>
             </div>
-            <h1 className="font-display text-[1.35rem] leading-snug sm:text-3xl md:text-4xl lg:text-[2.6rem] font-bold text-white tracking-tight mb-5 break-words">
-              {post.title}
-            </h1>
+            <nav aria-label="Breadcrumb" className="text-xs text-white/75 mb-5">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li>
+                  <Link href="/blog" className="hover:text-white transition-colors">
+                    Blog
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li className="text-amber-300 font-medium break-words min-w-0 max-w-full">
+                  {post.breadcrumbLabel}
+                </li>
+              </ol>
+            </nav>
             {heroCta}
           </div>
         </div>
@@ -322,7 +321,7 @@ function BlogShell({
 
       <section className="py-8 sm:py-10 md:py-12 bg-amber-50 border-b border-amber-200/60">
         <div className={`${containerPad} max-w-3xl`}>
-          <p className="text-[0.95rem] sm:text-base md:text-lg text-sims-primary font-medium leading-relaxed break-words">
+          <p className="text-sm sm:text-base text-sims-primary font-medium leading-relaxed break-words">
             {post.directAnswer}
           </p>
         </div>
@@ -337,7 +336,7 @@ function BlogShell({
             <div className="rounded-2xl border border-sims-primary/20 bg-sims-surface-2/60 p-5 sm:p-6 shadow-sm">
               <h2
                 id="key-takeaways-heading"
-                className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2.5"
+                className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-2.5 leading-snug"
               >
                 {post.keyTakeaways.heading ?? 'Key Takeaways (2027–28)'}
               </h2>
@@ -402,7 +401,7 @@ function BlogShell({
       {post.relatedArticles?.length ? (
         <section className="border-t border-sims-border/60 bg-white py-8 sm:py-10">
           <div className={`${containerPad} max-w-3xl`}>
-            <h2 className="mb-4 font-display text-xl font-bold text-sims-primary sm:text-2xl">
+            <h2 className="mb-4 font-display text-2xl sm:text-3xl font-bold text-sims-primary leading-snug">
               Related reading
             </h2>
             <ul className="grid gap-3 sm:grid-cols-2">
@@ -435,7 +434,7 @@ function BlogShell({
           >
             {post.faqs.map((faq, i) => (
               <AccordionItem key={faq.question} value={`faq-${i}`}>
-                <AccordionTrigger className="text-sims-primary font-semibold text-sm sm:text-base py-4 sm:py-5 hover:no-underline gap-3 text-left items-start [&>svg]:mt-1 [&>svg]:shrink-0">
+                <AccordionTrigger className="text-sims-primary font-semibold text-lg sm:text-xl leading-snug py-4 sm:py-5 hover:no-underline gap-3 text-left items-start [&>svg]:mt-1.5 [&>svg]:shrink-0">
                   {faq.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-sims-text-muted leading-relaxed text-sm pb-4 sm:pb-5 break-words">
@@ -452,7 +451,7 @@ function BlogShell({
           <div className={`${containerPad} max-w-3xl`}>
             <div className="rounded-2xl border border-sims-primary/20 bg-sims-surface-2/60 p-6 sm:p-8 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
               <div className="min-w-0">
-                <p className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-1.5 break-words">
+                <p className="font-display text-sm sm:text-base font-bold text-sims-primary mb-1.5 break-words">
                   {post.counsellingCta.title}
                 </p>
                 <p className="text-sm sm:text-base text-sims-text-muted leading-relaxed break-words">
@@ -473,7 +472,7 @@ function BlogShell({
 
       <section className={`${sectionPad} bg-sims-primary`}>
         <div className={`${containerPad} max-w-3xl text-center`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-white mb-3 break-words leading-snug">
             {post.closingCtaTitle}
           </h2>
           <p className="text-sm sm:text-base text-white/85 leading-relaxed mb-6 sm:mb-8 break-words">
@@ -525,10 +524,10 @@ function FeeStructureBody({
     <>
       <section className={`${sectionPad} bg-sims-bg`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words leading-snug">
             {post.audienceIntroTitle}
           </h2>
-          <p className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words">
+          <p className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words">
             {post.audienceIntro}
           </p>
         </div>
@@ -572,7 +571,7 @@ function FeeStructureBody({
                   className="rounded-2xl border border-sims-border bg-white p-4 sm:p-6 shadow-sm"
                 >
                   <Icon className="w-6 h-6 text-sims-primary-2 mb-3" aria-hidden="true" />
-                  <h3 className="font-display text-base sm:text-lg font-bold text-sims-primary mb-2">
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">
                     {block.title}
                   </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-3 break-words">
@@ -590,14 +589,14 @@ function FeeStructureBody({
 
       <section className={`${sectionPad} bg-white border-y border-sims-border/60`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words leading-snug">
             {post.clinicalJustificationTitle}
           </h2>
           <div className="space-y-4">
             {post.clinicalJustification.map((para) => (
               <p
                 key={para.slice(0, 48)}
-                className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words"
+                className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words"
               >
                 {para}
               </p>
@@ -642,7 +641,7 @@ function CollegeGuideBody({ post }: { post: CollegeGuidePost }) {
                   className="rounded-2xl border border-sims-border bg-white p-4 sm:p-6 shadow-sm"
                 >
                   <Icon className="w-6 h-6 text-sims-primary-2 mb-3" aria-hidden="true" />
-                  <h3 className="font-display text-base sm:text-lg font-bold text-sims-primary mb-2 break-words">
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2 break-words leading-snug">
                     {param.title}
                   </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed break-words">
@@ -657,14 +656,14 @@ function CollegeGuideBody({ post }: { post: CollegeGuidePost }) {
 
       <section className={`${sectionPad} bg-white border-y border-sims-border/60`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words leading-snug">
             {post.caseStudyTitle}
           </h2>
           <div className="space-y-4">
             {post.caseStudyParagraphs.map((para) => (
               <p
                 key={para.slice(0, 48)}
-                className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words"
+                className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words"
               >
                 {para}
               </p>
@@ -719,7 +718,7 @@ function CollegeGuideBody({ post }: { post: CollegeGuidePost }) {
 
       <section className={`${sectionPad} bg-white border-y border-sims-border/60`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words leading-snug">
             {post.admissionTitle}
           </h2>
           <div className="space-y-4">
@@ -753,7 +752,7 @@ function SalaryMobile({ rows }: { rows: SalaryRow[] }) {
           key={row.sector}
           className="rounded-2xl border border-sims-border bg-white p-4 shadow-sm"
         >
-          <h3 className="font-display text-lg font-bold text-sims-primary mb-1">{row.sector}</h3>
+          <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-1 leading-snug">{row.sector}</h3>
           <p className="text-sm text-sims-text-muted leading-relaxed mb-3">{row.roleFocus}</p>
           <p className="text-base font-bold text-sims-primary mb-2">{row.startingPay}</p>
           <p className="text-xs text-sims-text-muted leading-relaxed border-t border-sims-border/70 pt-2">
@@ -770,10 +769,10 @@ function CareerGuideBody({ post }: { post: CareerGuidePost }) {
     <>
       <section className={`${sectionPad} bg-sims-bg`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words leading-snug">
             Why BPT demand is rising for PCB students
           </h2>
-          <p className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words">
+          <p className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words">
             {post.demandIntro}
           </p>
         </div>
@@ -794,15 +793,15 @@ function CareerGuideBody({ post }: { post: CareerGuidePost }) {
                   key={phase.title}
                   className="rounded-2xl border border-sims-border bg-sims-bg p-4 sm:p-6 shadow-sm"
                 >
-                  <div className="flex items-start justify-between gap-3 mb-3">
-                    <Icon className="w-6 h-6 text-sims-primary-2 shrink-0" aria-hidden="true" />
-                    <span className="text-xs font-bold uppercase tracking-wide text-sims-primary-2 bg-white border border-sims-border rounded-full px-2.5 py-1">
+                  <Icon className="w-6 h-6 text-sims-primary-2 mb-3" aria-hidden="true" />
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2 break-words leading-snug">
+                    {phase.title}
+                  </h3>
+                  <div className="mb-3">
+                    <span className="inline-block text-xs font-bold uppercase tracking-wide text-sims-primary-2 bg-white border border-sims-border rounded-full px-2.5 py-1">
                       {phase.duration}
                     </span>
                   </div>
-                  <h3 className="font-display text-base sm:text-lg font-bold text-sims-primary mb-2 break-words">
-                    {phase.title}
-                  </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-4 break-words">
                     {phase.summary}
                   </p>
@@ -896,14 +895,14 @@ function CareerGuideBody({ post }: { post: CareerGuidePost }) {
 
       <section className={`${sectionPad} bg-white border-y border-sims-border/60`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words leading-snug">
             {post.campusTitle}
           </h2>
           <div className="space-y-4">
             {post.campusParagraphs.map((para) => (
               <p
                 key={para.slice(0, 48)}
-                className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words"
+                className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words"
               >
                 {para}
               </p>
@@ -944,7 +943,7 @@ function CareerGuideBody({ post }: { post: CareerGuidePost }) {
                   {i + 1}
                 </span>
                 <div className="min-w-0">
-                  <h3 className="font-display text-base sm:text-lg font-bold text-sims-primary mb-1 break-words">
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-1 break-words leading-snug">
                     {item.step}
                   </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed break-words">
@@ -1007,14 +1006,14 @@ function CampusTourBody({ post }: { post: CampusTourPost }) {
     <>
       <section className={`${sectionPad} bg-sims-bg`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words leading-snug">
             {post.introTitle}
           </h2>
           <div className="space-y-4 mb-6 sm:mb-8">
             {post.intro.map((para) => (
               <p
                 key={para.slice(0, 48)}
-                className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words"
+                className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words"
               >
                 {para}
               </p>
@@ -1035,14 +1034,14 @@ function CampusTourBody({ post }: { post: CampusTourPost }) {
           )}
         >
           <div className={`${containerPad} max-w-3xl`}>
-            <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words leading-snug">
               {stop.title}
             </h2>
             <div className="space-y-4 mb-6 sm:mb-8">
               {stop.paragraphs.map((para) => (
                 <p
                   key={para.slice(0, 48)}
-                  className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words"
+                  className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words"
                 >
                   {para}
                 </p>
@@ -1059,10 +1058,10 @@ function CampusTourBody({ post }: { post: CampusTourPost }) {
 
       <section className={`${sectionPad} bg-white border-y border-sims-border/60`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words leading-snug">
             {post.locationTitle}
           </h2>
-          <p className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words mb-5 sm:mb-6">
+          <p className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words mb-5 sm:mb-6">
             {post.locationIntro}
           </p>
 
@@ -1091,7 +1090,7 @@ function CampusTourBody({ post }: { post: CampusTourPost }) {
                 key={row.from}
                 className="rounded-2xl border border-sims-border bg-sims-bg p-4 shadow-sm"
               >
-                <h3 className="font-display text-base font-bold text-sims-primary mb-2 break-words">
+                <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2 break-words leading-snug">
                   {row.from}
                 </h3>
                 <dl className="space-y-2 text-sm">
@@ -1203,11 +1202,11 @@ function CampusTourBody({ post }: { post: CampusTourPost }) {
           />
 
           <div className="rounded-2xl border border-sims-border bg-white p-4 sm:p-6 mb-6 sm:mb-8 shadow-sm">
-            <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-1">
-              Visiting hours
-            </p>
-            <p className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-4">
+            <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-1">
               {post.visitingHours}
+            </h3>
+            <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-4">
+              Visiting hours
             </p>
             <ul className="space-y-3 text-sm">
               {CONTACT_DETAILS.phones.map((phone) => (
@@ -1247,7 +1246,7 @@ function CampusTourBody({ post }: { post: CampusTourPost }) {
                   {i + 1}
                 </span>
                 <div className="min-w-0">
-                  <h3 className="font-display text-base sm:text-lg font-bold text-sims-primary mb-1 break-words">
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-1 break-words leading-snug">
                     {item.title}
                   </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed break-words">
@@ -1291,10 +1290,10 @@ function NursingUpgradeBody({
     <>
       <section className={`${sectionPad} bg-sims-bg`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words leading-snug">
             {post.audienceIntroTitle}
           </h2>
-          <p className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words">
+          <p className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words">
             {post.audienceIntro}
           </p>
         </div>
@@ -1374,10 +1373,10 @@ function NursingUpgradeBody({
 
       <section className={`${sectionPad} bg-sims-bg`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 sm:mb-4 break-words leading-snug">
             {post.registrationTitle}
           </h2>
-          <p className="text-sims-text-muted leading-relaxed text-[0.95rem] sm:text-base md:text-[1.05rem] break-words mb-5 sm:mb-6">
+          <p className="text-sims-text-muted leading-relaxed text-sm sm:text-base break-words mb-5 sm:mb-6">
             {post.registrationIntro}
           </p>
           <ul className="space-y-3">
@@ -1410,7 +1409,7 @@ function NursingUpgradeBody({
                   className="rounded-2xl border border-sims-border bg-sims-bg p-4 sm:p-6 shadow-sm"
                 >
                   <Icon className="w-6 h-6 text-sims-primary-2 mb-3" aria-hidden="true" />
-                  <h3 className="font-display text-base sm:text-lg font-bold text-sims-primary mb-2 break-words">
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2 break-words leading-snug">
                     {block.title}
                   </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed break-words">
@@ -1425,7 +1424,7 @@ function NursingUpgradeBody({
 
       <section className={`${sectionPad} bg-sims-bg`}>
         <div className={`${containerPad} max-w-3xl`}>
-          <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 break-words leading-snug">
             {post.chooseTitle}
           </h2>
           <div className="space-y-4">
@@ -1487,7 +1486,7 @@ function ResourceGuideBody({
             {post.introParagraphs.map((paragraph) => (
               <p
                 key={paragraph.slice(0, 48)}
-                className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
+                className="text-sm sm:text-base text-sims-text-muted leading-relaxed break-words"
               >
                 {autoLink ? <AutoLinkText>{paragraph}</AutoLinkText> : paragraph}
               </p>
@@ -1497,14 +1496,14 @@ function ResourceGuideBody({
 
         {post.sections.map((section, index) => (
           <div key={section.heading} className={index === 0 ? undefined : 'mt-10'}>
-            <h2 className="font-display text-xl sm:text-2xl md:text-3xl font-bold text-sims-primary mb-4 break-words">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 break-words leading-snug">
               {section.heading}
             </h2>
             <div className="space-y-4">
               {section.paragraphs.map((paragraph) => (
                 <p
                   key={paragraph.slice(0, 48)}
-                  className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
+                  className="text-sm sm:text-base text-sims-text-muted leading-relaxed break-words"
                 >
                   {autoLink ? <AutoLinkText>{paragraph}</AutoLinkText> : paragraph}
                 </p>
@@ -1514,14 +1513,14 @@ function ResourceGuideBody({
                   key={`rich-${idx}`}
                   parts={parts}
                   autoLink={autoLink}
-                  className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
+                  className="text-sm sm:text-base text-sims-text-muted leading-relaxed break-words"
                 />
               ))}
             </div>
             {section.bullets?.length ? (
               <ul className="mt-4 space-y-3">
                 {section.bullets.map((bullet) => (
-                  <li key={bullet} className="flex gap-2 text-base sm:text-lg text-sims-text leading-relaxed">
+                  <li key={bullet} className="flex gap-2 text-sm sm:text-base text-sims-text leading-relaxed">
                     <CheckCircle2 className="w-4 h-4 text-sims-primary-2 shrink-0 mt-1" aria-hidden="true" />
                     <span>{autoLink ? <AutoLinkText>{bullet}</AutoLinkText> : bullet}</span>
                   </li>
@@ -1533,7 +1532,7 @@ function ResourceGuideBody({
                 {section.afterBulletsParagraphs.map((paragraph) => (
                   <p
                     key={paragraph.slice(0, 48)}
-                    className="text-base sm:text-lg text-sims-text-muted leading-relaxed break-words"
+                    className="text-sm sm:text-base text-sims-text-muted leading-relaxed break-words"
                   >
                     {autoLink ? <AutoLinkText>{paragraph}</AutoLinkText> : paragraph}
                   </p>
@@ -1595,7 +1594,7 @@ function ResourceGuideBody({
                   {subsection.paragraphs.map((paragraph) => (
                     <p
                       key={paragraph.slice(0, 48)}
-                      className="text-base leading-relaxed text-sims-text-muted sm:text-lg"
+                      className="text-sm leading-relaxed text-sims-text-muted sm:text-base"
                     >
                       {paragraph}
                     </p>
@@ -1606,7 +1605,7 @@ function ResourceGuideBody({
                     {subsection.bullets.map((bullet) => (
                       <li
                         key={bullet}
-                        className="flex gap-2 text-base leading-relaxed text-sims-text sm:text-lg"
+                        className="flex gap-2 text-sm leading-relaxed text-sims-text sm:text-base"
                       >
                         <CheckCircle2
                           className="mt-1 h-4 w-4 shrink-0 text-sims-primary-2"
@@ -1635,7 +1634,7 @@ function ResourceGuideBody({
 
         {post.pairCompareRows?.length ? (
           <div className="mt-10">
-            <h2 className="font-display text-xl sm:text-2xl font-bold text-sims-primary mb-3 break-words">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 break-words leading-snug">
               {post.pairCompareTitle}
             </h2>
             {post.pairCompareIntro ? (
@@ -1666,7 +1665,7 @@ function ResourceGuideBody({
 
         {post.compareRows?.length ? (
           <div className="mt-10">
-            <h2 className="font-display text-xl sm:text-2xl font-bold text-sims-primary mb-3 break-words">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-3 break-words leading-snug">
               {post.compareTitle}
             </h2>
             {post.compareIntro ? (
@@ -1699,11 +1698,11 @@ function ResourceGuideBody({
 
         {post.comparisonTable ? (
           <div className="mt-10">
-            <h2 className="mb-3 font-display text-xl font-bold text-sims-primary sm:text-2xl">
+            <h2 className="mb-3 font-display text-2xl font-bold text-sims-primary sm:text-3xl leading-snug">
               {post.comparisonTable.title}
             </h2>
             {post.comparisonTable.intro ? (
-              <p className="mb-4 text-base leading-relaxed text-sims-text-muted sm:text-lg">
+              <p className="mb-4 text-sm leading-relaxed text-sims-text-muted sm:text-base">
                 {post.comparisonTable.intro}
               </p>
             ) : null}

@@ -118,7 +118,7 @@ export function FacilitiesPage() {
                         <Icon className="w-5 h-5" aria-hidden="true" />
                       </div>
                       <div>
-                        <h3 className="text-xl font-bold text-sims-primary leading-snug">{card.title}</h3>
+                        <h3 className="text-lg sm:text-xl font-bold text-sims-primary leading-snug">{card.title}</h3>
                         <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mt-1">
                           {card.stats}
                         </p>
@@ -152,7 +152,7 @@ export function FacilitiesPage() {
                 key={category.id}
                 className="rounded-2xl border border-sims-border bg-sims-bg p-6 shadow-sm h-full"
               >
-                <h3 className="text-lg font-bold text-sims-primary mb-2">{category.title}</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">{category.title}</h3>
                 <p className="text-sm text-sims-text-muted leading-relaxed mb-4">
                   {category.description}
                 </p>
@@ -195,7 +195,7 @@ export function FacilitiesPage() {
               <div key={item.title} className="rounded-2xl bg-white border border-sims-border p-6 shadow-sm">
                 <div className="flex gap-2.5 mb-2">
                   <CheckCircle2 className="w-5 h-5 text-sims-primary-2 shrink-0 mt-0.5" />
-                  <h3 className="text-lg font-bold text-sims-primary">{item.title}</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary leading-snug">{item.title}</h3>
                 </div>
                 <p className="text-sm text-sims-text-muted leading-relaxed pl-7">{item.text}</p>
               </div>

@@ -62,25 +62,24 @@ export function AdmissionsPage() {
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
-          <nav aria-label="Breadcrumb" className="text-sm text-white/70 mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-amber-300 font-medium">Admissions</li>
-            </ol>
-          </nav>
-
           <div className="max-w-3xl">
-            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
               {ADMISSIONS_PAGE.title}
             </h1>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed mb-7 max-w-2xl">
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed mb-4 max-w-2xl">
               {ADMISSIONS_PAGE.subtitle}
             </p>
+            <nav aria-label="Breadcrumb" className="text-xs text-white/75 mb-7">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li className="text-amber-300 font-medium">Admissions</li>
+              </ol>
+            </nav>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <Button
                 size="lg"
@@ -139,12 +138,12 @@ export function AdmissionsPage() {
                   <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center mb-4">
                     <Icon className="w-5 h-5" aria-hidden="true" />
                   </div>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-1">
-                    Step {String(i + 1).padStart(2, '0')}
-                  </p>
-                  <h3 className="text-lg font-bold text-sims-primary mb-2 leading-snug">
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1.5 leading-snug">
                     {step.title}
                   </h3>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-2">
+                    Step {String(i + 1).padStart(2, '0')}
+                  </p>
                   <p className="text-sm text-sims-text-muted leading-relaxed">{step.description}</p>
                 </article>
               );
@@ -168,7 +167,7 @@ export function AdmissionsPage() {
                 <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center">
                   <GraduationCap className="w-5 h-5" aria-hidden="true" />
                 </div>
-                <h3 className="text-xl font-bold text-sims-primary leading-snug">
+                <h3 className="text-lg sm:text-xl font-bold text-sims-primary leading-snug">
                   Undergraduate Courses
                 </h3>
               </div>
@@ -187,7 +186,7 @@ export function AdmissionsPage() {
                 <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center">
                   <BookOpen className="w-5 h-5" aria-hidden="true" />
                 </div>
-                <h3 className="text-xl font-bold text-sims-primary leading-snug">
+                <h3 className="text-lg sm:text-xl font-bold text-sims-primary leading-snug">
                   PG Diploma in Clinical Diagnostics
                 </h3>
               </div>
@@ -224,12 +223,12 @@ export function AdmissionsPage() {
                 key={seat.label}
                 className="rounded-2xl border border-sims-border bg-sims-bg p-5 md:p-6 shadow-sm"
               >
-                <p className="font-display text-3xl md:text-4xl font-bold text-sims-primary mb-1">
-                  {seat.value}
-                </p>
-                <h3 className="text-base font-bold text-sims-primary mb-2 leading-snug">
+                <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1.5 leading-snug">
                   {seat.label}
                 </h3>
+                <p className="text-xs font-bold uppercase tracking-wide text-sims-primary-2 mb-2">
+                  Allocation: {seat.value}
+                </p>
                 <p className="text-sm text-sims-text-muted leading-relaxed">{seat.detail}</p>
               </article>
             ))}
@@ -274,13 +273,13 @@ export function AdmissionsPage() {
       {/* Disclaimer */}
       <section className="py-10 md:py-12 bg-white">
         <div className={containerPad}>
-          <div className="rounded-2xl border border-sims-border bg-sims-surface-2/50 p-5 md:p-6 flex gap-3 max-w-4xl">
+          <aside aria-label="Important Notice" className="rounded-2xl border border-sims-border bg-sims-surface-2/50 p-5 md:p-6 flex gap-3 max-w-4xl">
             <AlertCircle className="w-5 h-5 text-sims-primary-2 shrink-0 mt-0.5" aria-hidden="true" />
             <div>
-              <h2 className="text-base font-bold text-sims-primary mb-1.5">Important Notice</h2>
+              <p className="text-base font-bold text-sims-primary mb-1.5">Important Notice</p>
               <p className="text-sm text-sims-text-muted leading-relaxed">{DISCLAIMER}</p>
             </div>
-          </div>
+          </aside>
         </div>
       </section>
 
@@ -299,7 +298,7 @@ export function AdmissionsPage() {
               className="group rounded-2xl border border-sims-border bg-blue-50 p-6 shadow-sm hover:shadow-md hover:border-sims-primary/20 hover:bg-blue-100 transition-all duration-200"
             >
               <Phone className="w-5 h-5 text-sims-primary-2 mb-3" aria-hidden="true" />
-              <h3 className="font-bold text-sims-primary mb-1">Call Admissions</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">Call Admissions</h3>
               <p className="text-sm text-sims-text-muted mb-2">{primaryPhone.display}</p>
               <p className="text-xs text-sims-text-muted">
                 Also: {CONTACT_DETAILS.phones.slice(1).map((p) => p.display).join(' · ')}
@@ -310,7 +309,7 @@ export function AdmissionsPage() {
               className="group rounded-2xl border border-sims-border bg-indigo-50 p-6 shadow-sm hover:shadow-md hover:border-sims-primary/20 hover:bg-indigo-100 transition-all duration-200"
             >
               <Mail className="w-5 h-5 text-sims-primary-2 mb-3" aria-hidden="true" />
-              <h3 className="font-bold text-sims-primary mb-1">Email Us</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">Email Us</h3>
               <p className="text-sm text-sims-text-muted break-all">{CONTACT_DETAILS.email}</p>
             </a>
             <a
@@ -320,7 +319,7 @@ export function AdmissionsPage() {
               className="group rounded-2xl border border-sims-border bg-amber-50 p-6 shadow-sm hover:shadow-md hover:border-sims-primary/20 hover:bg-amber-100 transition-all duration-200"
             >
               <MapPin className="w-5 h-5 text-sims-primary-2 mb-3" aria-hidden="true" />
-              <h3 className="font-bold text-sims-primary mb-1">Visit Campus</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">Visit Campus</h3>
               <p className="text-sm text-sims-text-muted leading-relaxed">
                 Sheeshambara, Sighniwala, Chakrata Road, Dehradun
               </p>
@@ -332,7 +331,7 @@ export function AdmissionsPage() {
               className="group rounded-2xl border border-sims-border bg-green-50 p-6 shadow-sm hover:shadow-md hover:border-sims-primary/20 hover:bg-green-100 transition-all duration-200"
             >
               <MessageCircle className="w-5 h-5 text-sims-primary-2 mb-3" aria-hidden="true" />
-              <h3 className="font-bold text-sims-primary mb-1">WhatsApp Us</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">WhatsApp Us</h3>
               <p className="text-sm text-sims-text-muted">
                 {SITE_CONTENT.social.whatsappNumber}
               </p>

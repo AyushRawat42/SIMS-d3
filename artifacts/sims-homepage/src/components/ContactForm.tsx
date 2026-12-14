@@ -86,7 +86,7 @@ export function ContactForm({
       className={`rounded-2xl border border-sims-border bg-white shadow-sm overflow-hidden ${className}`}
     >
       <div className="bg-sims-primary px-5 py-5 sm:px-6 sm:py-6 text-white">
-        <h3 className="text-xl sm:text-2xl font-display font-bold leading-snug">{title}</h3>
+        <h3 className="text-lg sm:text-xl font-display font-bold leading-snug">{title}</h3>
         <p className="text-white/75 mt-2 text-sm leading-relaxed">{description}</p>
       </div>
 

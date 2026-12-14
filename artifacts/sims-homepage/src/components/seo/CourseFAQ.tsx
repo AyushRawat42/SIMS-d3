@@ -31,7 +31,7 @@ export function CourseFAQ({
         >
           {faqs.map((faq, i) => (
             <AccordionItem key={faq.question} value={`course-faq-${i}`}>
-              <AccordionTrigger className="text-sims-primary font-semibold text-left text-sm sm:text-base py-4 sm:py-5 hover:no-underline gap-3 items-start [&>svg]:mt-1">
+              <AccordionTrigger className="text-sims-primary font-semibold text-left text-lg sm:text-xl leading-snug py-4 sm:py-5 hover:no-underline gap-3 items-start [&>svg]:mt-1.5">
                 {faq.question}
               </AccordionTrigger>
               <AccordionContent className="text-sims-text-muted leading-relaxed text-sm pb-4 sm:pb-5">

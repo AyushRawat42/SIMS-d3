@@ -23,7 +23,7 @@ export function RelatedBlogGuides({
       {subtitle ? (
         <SectionHeading title={title} subtitle={subtitle} className="mb-6 sm:mb-8" />
       ) : (
-        <h2 className="font-display text-xl sm:text-2xl font-bold text-sims-primary mb-4 sm:mb-6">
+        <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-4 sm:mb-6 leading-snug">
           {title}
         </h2>
       )}
@@ -31,7 +31,7 @@ export function RelatedBlogGuides({
         {guides.map((guide) => (
           <li key={guide.href}>
             <article className="h-full rounded-2xl border border-sims-border bg-white p-4 sm:p-5 shadow-sm flex flex-col">
-              <h3 className="font-display text-base sm:text-lg font-bold text-sims-primary mb-2 leading-snug">
+              <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">
                 <Link
                   href={guide.href}
                   className="hover:text-sims-primary-2 transition-colors"

@@ -33,7 +33,7 @@ function FeedCardShell({
           >
             {icon}
           </div>
-          <h3 className="font-bold text-sims-primary text-sm truncate">{title}</h3>
+          <p className="font-bold text-sims-primary text-sm truncate">{title}</p>
         </div>
         <a
           href={href}

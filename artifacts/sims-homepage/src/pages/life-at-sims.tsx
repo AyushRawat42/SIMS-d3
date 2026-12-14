@@ -435,32 +435,32 @@ export function LifeAtSimsPage() {
         <div className="container relative z-10 mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="flex flex-col gap-5 lg:col-span-7">
-              <div className="inline-flex max-w-full items-center gap-2 self-start rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-amber-300 backdrop-blur-md sm:text-sm">
-                <MapPin className="h-4 w-4 shrink-0 text-amber-400" />
-                <span>Selaqui, Dehradun Campus • Himalayan Foothills</span>
-              </div>
-
-              <h1 className="font-display text-2xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-5xl">
+              <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
                 Vibrant Campus Life, Dedicated Patient Care & Lifelong Friendships
               </h1>
 
-              <p className="max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
+              <div className="inline-flex max-w-full items-center gap-2 self-start rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-amber-300 backdrop-blur-md">
+                <MapPin className="h-4 w-4 shrink-0 text-amber-400" aria-hidden="true" />
+                <span>Selaqui, Dehradun Campus • Himalayan Foothills</span>
+              </div>
+
+              <p className="max-w-2xl text-sm leading-relaxed text-white/85 sm:text-base">
                 Step inside the Selaqui campus of Sushila Institute of Medical Sciences (SIMS),
                 Dehradun. Rigorous healthcare learning comes together with cultural events, health
                 camps, and a supportive campus community.
               </p>
 
               <div className="flex flex-wrap gap-2.5 pt-1">
-                <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/95 sm:text-sm">
-                  <Microscope className="h-4 w-4 shrink-0 text-cyan-300" />
+                <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/95">
+                  <Microscope className="h-4 w-4 shrink-0 text-cyan-300" aria-hidden="true" />
                   Healthcare Learning
                 </span>
-                <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/95 sm:text-sm">
-                  <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-300" />
+                <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/95">
+                  <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-300" aria-hidden="true" />
                   Student Support
                 </span>
-                <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/95 sm:text-sm">
-                  <HeartHandshake className="h-4 w-4 shrink-0 text-rose-300" />
+                <span className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/95">
+                  <HeartHandshake className="h-4 w-4 shrink-0 text-rose-300" aria-hidden="true" />
                   Community Health Camps
                 </span>
               </div>
@@ -564,12 +564,14 @@ export function LifeAtSimsPage() {
       <section id="gallery" className="overflow-x-hidden bg-white py-16 md:py-20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="mx-auto mb-8 max-w-3xl text-center md:mb-10">
-            <span className="rounded-full border border-sims-border bg-sims-surface px-3 py-1 text-xs font-bold tracking-wider text-sims-primary sm:text-sm">
-              Visual Campus Tour
-            </span>
-            <h2 className="mt-3 mb-3 font-display text-2xl font-bold text-sims-primary sm:text-3xl md:text-4xl">
+            <h2 className="mb-3 font-display text-2xl font-bold text-sims-primary leading-snug sm:text-3xl">
               Explore Life Across Our Campus
             </h2>
+            <div className="mb-3">
+              <span className="inline-block rounded-full border border-sims-border bg-sims-surface px-3 py-1 text-xs font-bold tracking-wider text-sims-primary">
+                Visual Campus Tour
+              </span>
+            </div>
             <p className="text-sm leading-relaxed text-sims-text-muted sm:text-base">
               Explore authentic moments from SIMS classrooms, student activities, campus events, and
               community health initiatives.
@@ -629,13 +631,13 @@ export function LifeAtSimsPage() {
                   />
                   <span className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/25 to-transparent opacity-90 transition-opacity group-hover:opacity-100" />
                   <span className="absolute inset-x-0 bottom-0 flex flex-col justify-end p-4 text-left text-white sm:p-5">
-                    <span className="mb-1.5 self-start rounded-full border border-white/10 bg-white/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider backdrop-blur-md">
-                      {item.category}
-                    </span>
-                    <span className="font-semibold leading-snug text-white sm:text-lg">
+                    <span className="text-base font-semibold leading-snug text-white sm:text-lg">
                       {item.title}
                     </span>
-                    <span className="mt-1 block line-clamp-2 text-xs text-white/75 sm:text-sm">
+                    <span className="mt-1.5 mb-1 self-start rounded-full border border-white/10 bg-white/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider backdrop-blur-md">
+                      {item.category}
+                    </span>
+                    <span className="mt-0.5 block line-clamp-2 text-xs text-white/80 sm:text-sm">
                       {item.caption}
                     </span>
                   </span>
@@ -649,12 +651,14 @@ export function LifeAtSimsPage() {
       <section className="overflow-x-hidden border-y border-sims-border bg-sims-surface py-16 md:py-20">
         <div className="container mx-auto max-w-5xl px-4 md:px-6">
           <div className="mx-auto mb-12 max-w-2xl text-center">
-            <span className="rounded-full border border-sims-border bg-white px-3 py-1 text-xs font-bold tracking-wider text-sims-primary sm:text-sm">
-              Student Routine
-            </span>
-            <h2 className="mt-3 mb-2 font-display text-2xl font-bold text-sims-primary sm:text-3xl md:text-4xl">
+            <h2 className="mb-3 font-display text-2xl font-bold text-sims-primary leading-snug sm:text-3xl">
               A Day in the Life at SIMS
             </h2>
+            <div className="mb-3">
+              <span className="inline-block rounded-full border border-sims-border bg-white px-3 py-1 text-xs font-bold tracking-wider text-sims-primary">
+                Student Routine
+              </span>
+            </div>
             <p className="text-sm text-sims-text-muted sm:text-base">
               From morning lectures and skills practice to clinical learning and evening recreation.
             </p>
@@ -674,16 +678,16 @@ export function LifeAtSimsPage() {
                   >
                     <div className="w-full md:w-1/2">
                       <div className="rounded-2xl border border-sims-border bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6">
-                        <div className="mb-2 flex items-center justify-between gap-3">
+                        <h3 className="mb-2 text-lg sm:text-xl font-bold text-sims-primary leading-snug">{step.title}</h3>
+                        <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
                           <span className="inline-flex items-center gap-1.5 rounded-md bg-sims-surface-2 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-sims-primary-2">
-                            <Clock className="h-3.5 w-3.5" />
+                            <Clock className="h-3.5 w-3.5" aria-hidden="true" />
                             {step.time}
                           </span>
-                          <span className="rounded-full border border-sims-border bg-sims-surface px-2.5 py-0.5 text-[11px] font-semibold text-sims-text-muted">
+                          <span className="rounded-full border border-sims-border bg-sims-surface px-2.5 py-0.5 text-xs font-semibold text-sims-text-muted">
                             {step.tag}
                           </span>
                         </div>
-                        <h3 className="mb-1.5 text-lg font-bold text-sims-primary">{step.title}</h3>
                         <p className="text-sm leading-relaxed text-sims-text-muted">
                           {step.description}
                         </p>
@@ -706,13 +710,15 @@ export function LifeAtSimsPage() {
       <section id="library" className="overflow-x-hidden border-t border-sims-border bg-white py-16 md:py-20">
         <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto mb-10 max-w-3xl text-center md:mb-12">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-sims-border bg-sims-surface px-3 py-1 text-xs font-bold tracking-wider text-sims-primary sm:text-sm">
-              <BookOpen className="h-4 w-4 text-sims-primary" />
-              Central Library & Knowledge Hub
-            </span>
-            <h2 className="mt-3 mb-2 font-display text-2xl font-bold text-sims-primary sm:text-3xl md:text-4xl">
+            <h2 className="mb-3 font-display text-2xl font-bold text-sims-primary leading-snug sm:text-3xl">
               Academic Library & Reading Resource Centre
             </h2>
+            <div className="mb-3">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-sims-border bg-sims-surface px-3 py-1 text-xs font-bold tracking-wider text-sims-primary">
+                <BookOpen className="h-4 w-4 text-sims-primary" aria-hidden="true" />
+                Central Library & Knowledge Hub
+              </span>
+            </div>
             <p className="text-sm leading-relaxed text-sims-text-muted sm:text-base">
               Quiet study zones, comprehensive medical literature, digital reference terminals, and collaborative discussion spaces supporting everyday coursework and clinical research.
             </p>
@@ -751,12 +757,14 @@ export function LifeAtSimsPage() {
       <section className="overflow-x-hidden border-t border-sims-border bg-sims-surface py-16 md:py-20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="mx-auto mb-12 max-w-3xl text-center">
-            <span className="rounded-full border border-sims-border bg-white px-3 py-1 text-xs font-bold tracking-wider text-sims-primary sm:text-sm">
-              Safe & Supportive
-            </span>
-            <h2 className="mt-3 mb-2 font-display text-2xl font-bold text-sims-primary sm:text-3xl md:text-4xl">
+            <h2 className="mb-3 font-display text-2xl font-bold text-sims-primary leading-snug sm:text-3xl">
               Residential Comfort & Campus Security
             </h2>
+            <div className="mb-3">
+              <span className="inline-block rounded-full border border-sims-border bg-white px-3 py-1 text-xs font-bold tracking-wider text-sims-primary">
+                Safe & Supportive
+              </span>
+            </div>
             <p className="text-sm text-sims-text-muted sm:text-base">
               A supportive campus environment gives students space to focus on learning and community.
             </p>
@@ -774,7 +782,7 @@ export function LifeAtSimsPage() {
                     <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-sims-surface-2 text-sims-primary">
                       <Icon className="h-6 w-6" />
                     </div>
-                    <h3 className="mb-2 text-lg font-bold text-sims-primary">{item.title}</h3>
+                    <h3 className="mb-2 text-lg sm:text-xl font-bold text-sims-primary leading-snug">{item.title}</h3>
                     <p className="text-sm leading-relaxed text-sims-text-muted">
                       {item.description}
                     </p>
@@ -796,14 +804,14 @@ export function LifeAtSimsPage() {
             <div className="pointer-events-none absolute right-0 bottom-0 h-72 w-72 translate-x-10 translate-y-10 rounded-full bg-cyan-500/10 blur-3xl" />
 
             <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center text-center">
-              <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-semibold text-amber-300 sm:text-sm">
-                <Calendar className="h-4 w-4 text-amber-300" />
-                Schedule an In-Person Walkthrough
-              </span>
-
-              <h2 className="mb-3 font-display text-2xl font-bold leading-tight sm:text-3xl md:text-4xl">
+              <h2 className="mb-3 font-display text-2xl font-bold leading-snug sm:text-3xl">
                 Experience SIMS Dehradun in Person
               </h2>
+
+              <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-semibold text-amber-300">
+                <Calendar className="h-4 w-4 text-amber-300" aria-hidden="true" />
+                Schedule an In-Person Walkthrough
+              </span>
 
               <p className="mb-8 text-sm leading-relaxed text-white/85 sm:text-base">
                 Visit campus, explore learning spaces, meet the community, and experience student life
@@ -914,13 +922,13 @@ export function LifeAtSimsPage() {
               />
             </div>
             <div className="mt-3 max-h-[24dvh] max-w-2xl overflow-y-auto px-3 text-center text-white sm:mt-4">
-              <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-amber-400">
+              <p className="text-base font-bold text-white sm:text-lg">
+                {filteredGallery[lightboxIndex].title}
+              </p>
+              <span className="mt-1.5 inline-block rounded-full bg-white/10 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-amber-400">
                 {filteredGallery[lightboxIndex].category}
               </span>
-              <h3 className="mt-1.5 text-lg font-bold text-white sm:text-xl">
-                {filteredGallery[lightboxIndex].title}
-              </h3>
-              <p className="mt-1 text-xs text-white/75 sm:text-sm">
+              <p className="mt-1.5 text-xs text-white/75 sm:text-sm">
                 {filteredGallery[lightboxIndex].caption}
               </p>
               <p className="mt-1 text-[11px] text-white/50">

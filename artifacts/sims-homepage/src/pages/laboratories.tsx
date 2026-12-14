@@ -94,7 +94,7 @@ export function LaboratoriesPage() {
                         </div>
                       )}
                       <div className="p-6 flex flex-col flex-1">
-                        <h3 className="text-lg font-bold text-sims-primary mb-2 leading-snug">
+                        <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">
                           {lab.title}
                         </h3>
                         <p className="text-sm text-sims-text-muted leading-relaxed mb-4 flex-1">

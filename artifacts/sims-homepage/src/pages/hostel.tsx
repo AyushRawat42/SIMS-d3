@@ -48,7 +48,7 @@ export function HostelPage() {
                 key={item.title}
                 className="rounded-2xl border border-sims-border bg-white p-6 md:p-7 shadow-sm h-full"
               >
-                <h3 className="text-lg font-bold text-sims-primary mb-2">{item.title}</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">{item.title}</h3>
                 <p className="text-sm text-sims-text-muted leading-relaxed">{item.text}</p>
               </article>
             ))}
@@ -58,12 +58,17 @@ export function HostelPage() {
 
       <section className={`${facilitiesSectionPad} bg-white`}>
         <div className={facilitiesContainerPad}>
+          <SectionHeading
+            title="Hostel Standards at a Glance"
+            subtitle="Furnished rooms, 24×7 security monitoring, and nutritious dining for residential students."
+            className="mb-8 md:mb-10"
+          />
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 md:gap-6">
             <article className="rounded-2xl border border-sims-border bg-sims-bg p-6 md:p-7 shadow-sm">
               <div className="w-11 h-11 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 mb-4">
                 <Home className="w-5 h-5" aria-hidden="true" />
               </div>
-              <h3 className="text-lg font-bold text-sims-primary mb-3">Hostel rooms</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-3 leading-snug">Hostel rooms</h3>
               <ul className="space-y-2.5">
                 {HOSTEL_PAGE.roomPoints.map((item) => (
                   <li key={item} className="flex gap-2.5 text-sm text-sims-text">
@@ -78,7 +83,7 @@ export function HostelPage() {
               <div className="w-11 h-11 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 mb-4">
                 <Shield className="w-5 h-5" aria-hidden="true" />
               </div>
-              <h3 className="text-lg font-bold text-sims-primary mb-3">Security & surveillance</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-3 leading-snug">Security & surveillance</h3>
               <ul className="space-y-2.5">
                 {HOSTEL_PAGE.securityPoints.map((item) => (
                   <li key={item} className="flex gap-2.5 text-sm text-sims-text">
@@ -93,7 +98,7 @@ export function HostelPage() {
               <div className="w-11 h-11 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 mb-4">
                 <UtensilsCrossed className="w-5 h-5" aria-hidden="true" />
               </div>
-              <h3 className="text-lg font-bold text-sims-primary mb-3">Canteen & meals</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-3 leading-snug">Canteen & meals</h3>
               <ul className="space-y-2.5">
                 {HOSTEL_PAGE.canteenPoints.map((item) => (
                   <li key={item} className="flex gap-2.5 text-sm text-sims-text">

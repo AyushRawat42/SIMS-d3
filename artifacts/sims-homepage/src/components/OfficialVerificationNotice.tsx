@@ -77,7 +77,7 @@ export function OfficialVerificationNotice({
         <div className="min-w-0 flex-1">
           <h3
             id="official-verification-heading"
-            className="font-display text-base sm:text-lg font-bold text-sims-primary leading-snug mb-1.5"
+            className="font-display text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-1.5"
           >
             Official Admissions Verification (2027–28)
           </h3>

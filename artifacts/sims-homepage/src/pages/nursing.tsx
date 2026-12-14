@@ -41,25 +41,24 @@ export function NursingPage() {
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
-          <nav aria-label="Breadcrumb" className="text-sm text-white/70 mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-amber-300 font-medium">Nursing</li>
-            </ol>
-          </nav>
-
           <div className="max-w-3xl">
-            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
               {NURSING_PAGE.title}
             </h1>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed mb-7 max-w-2xl">
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed mb-4 max-w-2xl">
               {NURSING_PAGE.subtitle}
             </p>
+            <nav aria-label="Breadcrumb" className="text-xs text-white/75 mb-7">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li className="text-amber-300 font-medium">Nursing</li>
+              </ol>
+            </nav>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <Button
                 size="lg"
@@ -102,13 +101,13 @@ export function NursingPage() {
                     />
                   </div>
                   <div className="p-6 flex flex-col flex-1">
-                    <div className="flex items-center gap-2 text-xs font-semibold text-sims-primary-2 mb-2">
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">
+                      {program.name}
+                    </h3>
+                    <div className="flex items-center gap-2 text-xs font-semibold text-sims-primary-2 mb-3">
                       <GraduationCap className="w-4 h-4" aria-hidden="true" />
                       {program.duration} · {program.level}
                     </div>
-                    <h2 className="font-display text-xl font-bold text-sims-primary mb-2">
-                      {program.name}
-                    </h2>
                     <p className="text-sm text-sims-text-muted leading-relaxed mb-5 flex-1">
                       {program.cardDescription}
                     </p>

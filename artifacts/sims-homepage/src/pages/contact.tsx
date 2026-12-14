@@ -121,25 +121,24 @@ export function ContactPage() {
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2 opacity-95" />
         <div className={`${containerPad} relative z-10`}>
-          <nav aria-label="Breadcrumb" className="text-sm text-white/70 mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-amber-300 font-medium">Contact Us</li>
-            </ol>
-          </nav>
-
           <div className="max-w-3xl">
-            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
               {CONTACT_PAGE.title}
             </h1>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed mb-7 max-w-2xl">
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed mb-4 max-w-2xl">
               {CONTACT_PAGE.subtitle}
             </p>
+            <nav aria-label="Breadcrumb" className="text-xs text-white/75 mb-7">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li className="text-amber-300 font-medium">Contact Us</li>
+              </ol>
+            </nav>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <Button
                 size="lg"
@@ -183,11 +182,11 @@ export function ContactPage() {
               </p>
               <div className="rounded-2xl border border-sims-border bg-sims-bg p-6 md:p-7 shadow-sm space-y-5">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-1">
-                    College
-                  </p>
-                  <p className="font-bold text-sims-primary text-lg leading-snug">
+                  <h3 className="font-bold text-sims-primary text-lg sm:text-xl leading-snug">
                     {CONTACT_DETAILS.collegeName}
+                  </h3>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mt-1">
+                    College
                   </p>
                 </div>
                 <div className="flex gap-3">
@@ -264,7 +263,7 @@ export function ContactPage() {
                   <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center mb-4 group-hover:bg-sims-primary group-hover:text-white transition-colors">
                     <Phone className="w-5 h-5" aria-hidden="true" />
                   </div>
-                  <h3 className="font-bold text-sims-primary mb-1">Call Admissions</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">Call Admissions</h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-3">
                     Speak with our team on {primaryPhone.display} or alternate lines.
                   </p>
@@ -280,7 +279,7 @@ export function ContactPage() {
                   <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center mb-4 group-hover:bg-sims-primary group-hover:text-white transition-colors">
                     <Mail className="w-5 h-5" aria-hidden="true" />
                   </div>
-                  <h3 className="font-bold text-sims-primary mb-1">Email Inquiry</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">Email Inquiry</h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-3">
                     Write to {CONTACT_DETAILS.email} for admissions and general queries.
                   </p>
@@ -298,7 +297,7 @@ export function ContactPage() {
                   <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center mb-4 group-hover:bg-sims-primary group-hover:text-white transition-colors">
                     <MapPin className="w-5 h-5" aria-hidden="true" />
                   </div>
-                  <h3 className="font-bold text-sims-primary mb-1">Visit Campus</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">Visit Campus</h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-3">
                     Find us on Chakrata Road, Sheeshambara / Sighniwala, Dehradun.
                   </p>
@@ -316,7 +315,7 @@ export function ContactPage() {
                   <div className="w-11 h-11 rounded-xl bg-sims-surface text-sims-primary-2 flex items-center justify-center mb-4 group-hover:bg-sims-primary group-hover:text-white transition-colors">
                     <MessageCircle className="w-5 h-5" aria-hidden="true" />
                   </div>
-                  <h3 className="font-bold text-sims-primary mb-1">WhatsApp Us</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1">WhatsApp Us</h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-3">
                     Message admissions on {SITE_CONTENT.social.whatsappNumber} for quick guidance.
                   </p>
@@ -353,13 +352,13 @@ export function ContactPage() {
                     <Compass className="w-5 h-5" aria-hidden="true" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-amber-800 mb-1.5">
-                      {CAREER_COUNSELLING.eyebrow}
-                    </p>
-                    <h2 className="font-display text-xl sm:text-2xl md:text-[1.75rem] font-bold text-sims-primary leading-tight mb-3">
+                    <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary leading-snug mb-1.5">
                       {CAREER_COUNSELLING.title}
                     </h2>
-                    <p className="text-sm md:text-[0.9375rem] text-sims-text-muted leading-relaxed mb-5 max-w-2xl">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-amber-800 mb-3">
+                      {CAREER_COUNSELLING.eyebrow}
+                    </p>
+                    <p className="text-sm sm:text-base text-sims-text-muted leading-relaxed mb-5 max-w-2xl">
                       {CAREER_COUNSELLING.description}
                     </p>
                     <ul className="space-y-2.5 mb-6">
@@ -457,7 +456,7 @@ export function ContactPage() {
                     <div className="w-14 h-14 bg-sims-success/10 text-sims-success rounded-full flex items-center justify-center mb-5">
                       <CheckCircle2 className="w-7 h-7" />
                     </div>
-                    <h3 className="text-xl font-bold text-sims-text mb-2">Thank you!</h3>
+                    <h3 className="text-lg sm:text-xl font-bold text-sims-text mb-2">Thank you!</h3>
                     <p className="text-sims-text-muted mb-6 max-w-sm text-sm leading-relaxed">
                       Your inquiry was submitted. Our admissions team will contact you shortly.
                     </p>
@@ -583,10 +582,10 @@ export function ContactPage() {
       {/* Final CTA */}
       <section className="py-14 md:py-16 bg-sims-primary text-white">
         <div className={`${containerPad} text-center max-w-3xl mx-auto`}>
-          <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold mb-3 leading-tight">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3 leading-snug">
             Ready to take the next step?
           </h2>
-          <p className="text-white/85 mb-7 leading-relaxed">
+          <p className="text-sm sm:text-base text-white/85 mb-7 leading-relaxed">
             Apply for the current intake, explore programmes, or talk to admissions about your goals.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -640,12 +639,12 @@ export function ContactPage() {
               </div>
               <div className="lg:col-span-4 p-6 md:p-8 flex flex-col justify-between gap-6 border-t lg:border-t-0 lg:border-l border-sims-border">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-2">
-                    Campus address
-                  </p>
-                  <h3 className="font-bold text-sims-primary text-lg mb-3 leading-snug">
+                  <h3 className="font-bold text-sims-primary text-lg sm:text-xl mb-1.5 leading-snug">
                     {CONTACT_DETAILS.collegeName}
                   </h3>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-3">
+                    Campus address
+                  </p>
                   <address className="not-italic text-sm text-sims-text-muted leading-relaxed mb-4">
                     {CONTACT_DETAILS.addressSingle}
                   </address>

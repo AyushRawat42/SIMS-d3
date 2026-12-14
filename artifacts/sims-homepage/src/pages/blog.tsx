@@ -53,27 +53,26 @@ export function BlogIndexPage() {
       <section className="relative pt-24 sm:pt-28 md:pt-32 lg:pt-36 pb-10 sm:pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
-          <nav aria-label="Breadcrumb" className="text-xs sm:text-sm text-white/70 mb-3 sm:mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-amber-300 font-medium">Blog</li>
-            </ol>
-          </nav>
-
           <div className="max-w-3xl min-w-0">
-            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight mb-3 sm:mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight mb-3 sm:mb-4">
               SIMS Blog
             </h1>
-            <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-2xl break-words mb-6">
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed max-w-2xl break-words mb-4">
               Practical guides on nursing fees, admissions, and campus life at Sushila Institute of
               Medical Sciences, Dehradun—written for students and parents who want clarity before
               they enrol.
             </p>
+            <nav aria-label="Breadcrumb" className="text-xs text-white/75 mb-5">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li className="text-amber-300 font-medium">Blog</li>
+              </ol>
+            </nav>
             <Button
               size="lg"
               className="bg-amber-500 hover:bg-amber-400 text-slate-950 h-12 px-7 font-bold rounded-lg"
@@ -166,6 +165,14 @@ export function BlogIndexPage() {
               return (
                 <li key={post.slug} className="min-w-0">
                   <article className="rounded-2xl border border-sims-border bg-white p-4 sm:p-6 md:p-8 shadow-sm hover:shadow-md hover:border-sims-primary/25 transition-all duration-200">
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-2 break-words">
+                      <Link
+                        href={blogPostPath(post.slug)}
+                        className="hover:text-sims-primary-2 transition-colors"
+                      >
+                        {post.title}
+                      </Link>
+                    </h3>
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-sims-text-muted mb-3">
                       <span className="inline-flex items-center gap-1.5">
                         <CalendarDays className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
@@ -178,15 +185,7 @@ export function BlogIndexPage() {
                         {post.readingTime}
                       </span>
                     </div>
-                    <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-sims-primary leading-snug mb-2 sm:mb-3 break-words">
-                      <Link
-                        href={blogPostPath(post.slug)}
-                        className="hover:text-sims-primary-2 transition-colors"
-                      >
-                        {post.title}
-                      </Link>
-                    </h3>
-                    <p className="text-base sm:text-lg text-sims-text-muted leading-relaxed mb-4 sm:mb-5 break-words">
+                    <p className="text-sm sm:text-base text-sims-text-muted leading-relaxed mb-4 sm:mb-5 break-words">
                       {post.excerpt}
                     </p>
                     <Button

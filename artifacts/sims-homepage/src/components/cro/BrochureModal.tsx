@@ -64,8 +64,10 @@ export function BrochureModal({
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-md bg-white">
-        <DialogTitle className="font-display text-xl text-sims-primary">
-          Brochure and fee details
+        <DialogTitle asChild>
+          <p className="font-display text-xl font-bold text-sims-primary">
+            Brochure and fee details
+          </p>
         </DialogTitle>
         <DialogDescription className="text-sims-text-muted">
           Share your name, phone, and course. We open WhatsApp with those details so admissions can send the fee structure.

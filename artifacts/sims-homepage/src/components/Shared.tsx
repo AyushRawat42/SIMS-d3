@@ -32,13 +32,13 @@ export function SectionHeading({
   return (
     <div className={cn("flex flex-col gap-3 min-w-0", centered && "items-center text-center", className)}>
       <h2 className={cn(
-        "font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold text-sims-primary tracking-tight leading-tight break-words",
+        "font-display text-2xl sm:text-3xl font-bold text-sims-primary tracking-tight leading-snug break-words",
         titleClassName
       )}>
         {title}
       </h2>
       {subtitle && (
-        <p className="text-base md:text-lg text-sims-text-muted max-w-2xl leading-relaxed break-words">
+        <p className="text-sm sm:text-base text-sims-text-muted max-w-2xl leading-relaxed break-words">
           {subtitle}
         </p>
       )}
@@ -58,15 +58,15 @@ export function CourseCard({
       href={href}
       className="group relative bg-white rounded-2xl p-6 md:p-7 border border-sims-border shadow-sm hover:shadow-lg hover:border-sims-primary/20 transition-all duration-300 flex flex-col h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sims-primary/40"
     >
+      <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-2.5 leading-snug group-hover:text-sims-primary-2 transition-colors">
+        {course.name}
+      </h3>
       <div className="mb-3">
         <span className="inline-flex items-center rounded-full bg-sims-surface-2 px-3 py-1 text-xs font-semibold tracking-wide text-sims-primary-2 ring-1 ring-inset ring-sims-primary/10">
           {course.duration}
         </span>
       </div>
-      <h3 className="text-lg md:text-xl font-bold text-sims-primary mb-2 leading-snug group-hover:text-sims-primary-2 transition-colors">
-        {course.name}
-      </h3>
-      <p className="text-sm md:text-[0.9375rem] text-sims-text-muted flex-grow leading-relaxed">
+      <p className="text-sm text-sims-text-muted flex-grow leading-relaxed">
         {course.description}
       </p>
       <div className="mt-5 pt-5 border-t border-sims-border/60">
@@ -86,7 +86,7 @@ export function FacilityCard({ facility }: { facility: typeof SITE_CONTENT.facil
         <Icon className="w-5 h-5" />
       </div>
       <div className="min-w-0 pt-0.5">
-        <h3 className="font-semibold text-sims-primary text-[0.9375rem] leading-snug mb-0.5">{facility.name}</h3>
+        <h3 className="font-semibold text-sims-primary text-lg sm:text-xl leading-snug mb-1">{facility.name}</h3>
         <p className="text-sm text-sims-text-muted leading-relaxed">{facility.desc}</p>
       </div>
     </div>

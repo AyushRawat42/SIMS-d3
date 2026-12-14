@@ -84,41 +84,30 @@ function ChairmanFeature({ leader }: { leader: LeadershipProfile }) {
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 lg:min-h-[380px]">
           <div className="lg:col-span-7 flex flex-col justify-center px-6 py-8 sm:px-8 md:px-10 lg:px-12 lg:py-12 order-2 lg:order-1">
             <div className="max-w-xl">
+              <h3 className="font-display text-lg sm:text-xl font-bold text-white leading-snug mb-2">
+                {leader.name}
+              </h3>
               {leader.title ? (
                 <>
-                  <p className="font-script text-[1.75rem] sm:text-[2.15rem] md:text-[2.35rem] leading-none text-white">
-                    {leader.title}
-                  </p>
-                  <div
-                    className="mt-2 mb-4 h-px w-40 sm:w-52 bg-gradient-to-r from-white/80 via-white/40 to-transparent"
-                    aria-hidden="true"
-                  />
-                  <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-amber-300/95 mb-5">
+                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-300/95 mb-1">
                     {leader.role}
+                  </p>
+                  <p className="text-xs font-medium text-white/85 mb-4">
+                    {leader.title}
                   </p>
                 </>
               ) : (
-                <>
-                  <p className="font-script text-[1.75rem] sm:text-[2.15rem] md:text-[2.35rem] leading-none text-white">
-                    {leader.role}
-                  </p>
-                  <div
-                    className="mt-2 mb-5 h-px w-40 sm:w-52 bg-gradient-to-r from-white/80 via-white/40 to-transparent"
-                    aria-hidden="true"
-                  />
-                </>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-300/95 mb-4">
+                  {leader.role}
+                </p>
               )}
-              <h3 className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold text-white leading-[1.15] tracking-tight mb-6">
-                {leader.name}
-              </h3>
+              <div
+                className="mb-4 h-px w-40 sm:w-52 bg-gradient-to-r from-white/80 via-white/40 to-transparent"
+                aria-hidden="true"
+              />
               <blockquote className="relative pl-1">
-                <span
-                  className="font-display text-5xl sm:text-6xl leading-none text-white/35 select-none block mb-1"
-                  aria-hidden="true"
-                >
-                  “
-                </span>
-                <p className="text-sm sm:text-[0.95rem] md:text-base text-white/90 leading-relaxed -mt-6 sm:-mt-7 pl-5 sm:pl-6">
+                <Quote className="w-5 h-5 text-white/35 mb-2" aria-hidden="true" />
+                <p className="text-sm sm:text-base text-white/90 leading-relaxed">
                   {leader.quote}
                 </p>
               </blockquote>
@@ -222,23 +211,18 @@ function LeadershipCard({
               )}
             </div>
             <div className="flex-1 min-w-0 sm:h-full p-5 md:p-6 flex flex-col justify-center bg-gradient-to-br from-sims-primary to-sims-primary-2 text-white">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-300/95 mb-1.5">
+              <h3 className="font-display text-lg sm:text-xl font-bold text-white mb-1.5 leading-snug">
+                {leader.name}
+              </h3>
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-300/95 mb-1">
                 {leader.role}
               </p>
               {leader.title ? (
-                <p className="text-sm font-medium text-white/80 mb-1">{leader.title}</p>
+                <p className="text-xs font-medium text-white/80 mb-3">{leader.title}</p>
               ) : null}
-              <h3 className="font-display text-xl md:text-2xl font-bold text-white mb-4 leading-snug">
-                {leader.name}
-              </h3>
-              <div className="relative">
-                <span
-                  className="font-display text-4xl leading-none text-white/30 select-none block"
-                  aria-hidden="true"
-                >
-                  “
-                </span>
-                <blockquote className="pl-1 -mt-5 text-sm text-white/90 leading-relaxed italic">
+              <div className="relative mt-1">
+                <Quote className="w-4 h-4 text-white/35 mb-1" aria-hidden="true" />
+                <blockquote className="text-sm text-white/90 leading-relaxed italic">
                   {leader.quote}
                 </blockquote>
               </div>
@@ -272,21 +256,21 @@ function LeadershipCard({
             )}
           </div>
           <div className="p-5 sm:p-6 md:p-7 flex flex-col flex-grow">
+            <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary mb-1.5 leading-snug">
+              {leader.name}
+            </h3>
             <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mb-1">
               {leader.role}
             </p>
             {leader.title ? (
-              <p className="text-sm font-medium text-amber-700 mb-1">{leader.title}</p>
+              <p className="text-xs font-medium text-amber-700 mb-3">{leader.title}</p>
             ) : null}
-            <h3 className="font-display text-xl sm:text-2xl font-bold text-sims-primary mb-4 leading-snug">
-              {leader.name}
-            </h3>
-            <div className="relative mb-5">
+            <div className="relative mb-5 mt-1">
               <Quote
                 className="w-5 h-5 text-sims-primary/20 absolute -top-1 -left-0.5"
                 aria-hidden="true"
               />
-              <blockquote className="pl-6 text-sm sm:text-[0.9375rem] text-sims-text font-medium leading-relaxed italic">
+              <blockquote className="pl-6 text-sm text-sims-text font-medium leading-relaxed italic">
                 “{leader.quote}”
               </blockquote>
             </div>
@@ -324,31 +308,30 @@ export function LeadershipPage() {
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
-          <nav aria-label="Breadcrumb" className="text-sm text-white/70 mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li>
-                <Link href="/about" className="hover:text-white transition-colors">
-                  About
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-amber-300 font-medium">Leadership Talk</li>
-            </ol>
-          </nav>
-
           <div className="max-w-3xl">
-            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
               {LEADERSHIP_PAGE.title}
             </h1>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed mb-6 max-w-2xl">
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed mb-4 max-w-2xl">
               {LEADERSHIP_PAGE.subtitle}
             </p>
+            <nav aria-label="Breadcrumb" className="text-xs text-white/75 mb-5">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li>
+                  <Link href="/about" className="hover:text-white transition-colors">
+                    About
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li className="text-amber-300 font-medium">Leadership Talk</li>
+              </ol>
+            </nav>
             <AboutSectionNav />
           </div>
         </div>
@@ -379,10 +362,10 @@ export function LeadershipPage() {
 
       <section className="py-14 md:py-16 bg-sims-primary text-white">
         <div className={`${containerPad} text-center max-w-3xl mx-auto`}>
-          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3 leading-tight">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3 leading-snug">
             Learn with leaders who invest in people
           </h2>
-          <p className="text-white/85 mb-7 leading-relaxed">
+          <p className="text-sm sm:text-base text-white/85 mb-7 leading-relaxed">
             Explore our vision, campus impact, or start your application for the next intake.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">

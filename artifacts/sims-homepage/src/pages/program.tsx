@@ -150,7 +150,16 @@ function ProgramContent({ program }: { program: Program }) {
         <div className={`${containerPad} relative z-10`}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 flex flex-col gap-4 md:gap-5">
-              <nav aria-label="Breadcrumb" className="text-sm text-white/70">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight">
+                {program.heroH1 ?? program.name}
+              </h1>
+              <p className="text-xs font-semibold tracking-wider uppercase text-amber-400">
+                {categoryLabel}
+              </p>
+              <p className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed">
+                {program.subtitle}
+              </p>
+              <nav aria-label="Breadcrumb" className="text-xs text-white/75">
                 <ol className="flex flex-wrap items-center gap-1.5">
                   <li>
                     <Link href="/" className="hover:text-white transition-colors">
@@ -169,16 +178,6 @@ function ProgramContent({ program }: { program: Program }) {
                   </li>
                 </ol>
               </nav>
-
-              <p className="text-xs font-semibold tracking-wider uppercase text-amber-400">
-                {categoryLabel}
-              </p>
-              <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight">
-                {program.heroH1 ?? program.name}
-              </h1>
-              <p className="text-base md:text-lg text-white/90 max-w-2xl leading-relaxed">
-                {program.subtitle}
-              </p>
 
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
                 <Button
@@ -220,7 +219,7 @@ function ProgramContent({ program }: { program: Program }) {
       <section className="py-10 md:py-12 bg-sims-surface-2/60 border-b border-sims-border/70">
         <div className={containerPad}>
           <div className="max-w-4xl">
-            <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-2">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-2 leading-snug">
               {program.shortName} Program Quick Facts (2027–28)
             </h2>
             <p className="text-sm sm:text-base text-sims-text-muted mb-5">
@@ -324,7 +323,7 @@ function ProgramContent({ program }: { program: Program }) {
             </div>
             <div className="lg:col-span-5">
               <div className="rounded-2xl border border-sims-border bg-sims-bg p-6 md:p-7 shadow-sm h-full">
-                <h2 className="font-display text-xl font-bold text-sims-primary mb-5">
+                <h2 className="font-display text-2xl sm:text-3xl font-bold text-sims-primary mb-5 leading-snug">
                   Key Highlights
                 </h2>
                 <ul className="space-y-4">
@@ -418,7 +417,7 @@ function ProgramContent({ program }: { program: Program }) {
                   <div className="w-10 h-10 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 mb-3.5">
                     <FlaskConical className="w-5 h-5" aria-hidden="true" />
                   </div>
-                  <h3 className="font-bold text-sims-primary text-lg mb-2 leading-snug group-hover:text-sims-primary-2 transition-colors">
+                  <h3 className="font-bold text-sims-primary text-lg sm:text-xl mb-2 leading-snug group-hover:text-sims-primary-2 transition-colors">
                     {lab.title}
                   </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-4 flex-1">
@@ -464,7 +463,7 @@ function ProgramContent({ program }: { program: Program }) {
                 key={item.title}
                 className="bg-white rounded-2xl border border-sims-border p-6 shadow-sm"
               >
-                <h3 className="font-bold text-sims-primary text-lg mb-2 leading-snug">
+                <h3 className="font-bold text-sims-primary text-lg sm:text-xl mb-2 leading-snug">
                   {item.title}
                 </h3>
                 <p className="text-sm md:text-[0.9375rem] text-sims-text-muted leading-relaxed">
@@ -494,10 +493,10 @@ function ProgramContent({ program }: { program: Program }) {
       {/* CTA */}
       <section className="py-14 md:py-16 bg-sims-primary text-white">
         <div className={`${containerPad} text-center max-w-3xl mx-auto`}>
-          <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold mb-3 leading-tight">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3 leading-snug">
             Ready to begin your journey in {program.shortName}?
           </h2>
-          <p className="text-white/85 mb-7 leading-relaxed">
+          <p className="text-sm sm:text-base text-white/85 mb-7 leading-relaxed">
             Talk to our admissions team about eligibility, documentation, and the next intake.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">

@@ -57,7 +57,7 @@ export function TrustSignals({
               className="rounded-2xl border border-sims-border bg-sims-bg p-5 md:p-6 shadow-sm"
             >
               <Building2 className="w-5 h-5 text-sims-primary-2 mb-3" aria-hidden="true" />
-              <h3 className="font-bold text-sims-primary leading-snug mb-2">{item.title}</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-2">{item.title}</h3>
               <p className="text-sm text-sims-text-muted leading-relaxed">{item.text}</p>
             </article>
           ))}
@@ -68,7 +68,7 @@ export function TrustSignals({
             <GraduationCap className="w-5 h-5" aria-hidden="true" />
           </div>
           <div>
-            <h3 className="font-bold text-sims-primary leading-snug mb-1">{faculty.title}</h3>
+            <h3 className="text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-1">{faculty.title}</h3>
             <p className="text-sm text-sims-text-muted leading-relaxed">{faculty.text}</p>
           </div>
         </article>
@@ -80,7 +80,7 @@ export function TrustSignals({
               className="rounded-2xl border border-sims-border bg-white p-5 md:p-6 shadow-sm"
             >
               <Microscope className="w-5 h-5 text-sims-primary-2 mb-3" aria-hidden="true" />
-              <h3 className="font-bold text-sims-primary leading-snug mb-2">{item.title}</h3>
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-2">{item.title}</h3>
               <p className="text-sm text-sims-text-muted leading-relaxed">{item.text}</p>
             </article>
           ))}

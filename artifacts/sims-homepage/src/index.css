@@ -17,19 +17,11 @@
 
 .blog-article p,
 .blog-article li {
-  font-size: 1rem;
   line-height: 1.75;
 }
 
 .blog-article .min-h-11 {
   min-height: 48px;
-}
-
-@media (min-width: 640px) {
-  .blog-article p,
-  .blog-article li {
-    font-size: 1.125rem;
-  }
 }
 
 @custom-variant dark (&:is(.dark *));

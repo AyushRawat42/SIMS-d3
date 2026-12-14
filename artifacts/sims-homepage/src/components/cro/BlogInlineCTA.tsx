@@ -23,9 +23,9 @@ export function BlogInlineCTA({
         ];
   return (
     <aside className="my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 sm:p-6">
-      <h2 className="font-display text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-2">
+      <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary leading-snug mb-2">
         {title}
-      </h2>
+      </h3>
       <p className="text-sm sm:text-base text-sims-text-muted leading-relaxed mb-4">{body}</p>
       <div className="flex flex-col sm:flex-row flex-wrap gap-3">
         {links.map((link, index) => (

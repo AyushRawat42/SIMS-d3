@@ -77,7 +77,7 @@ export function MoreFacilitiesPage() {
                       <div className="w-11 h-11 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 shrink-0">
                         <Icon className="w-5 h-5" aria-hidden="true" />
                       </div>
-                      <h3 className="font-display text-2xl md:text-[1.75rem] font-bold text-sims-primary leading-tight pt-1.5">
+                      <h3 className="font-display text-lg sm:text-xl font-bold text-sims-primary leading-snug pt-1.5">
                         {facility.title}
                       </h3>
                     </div>

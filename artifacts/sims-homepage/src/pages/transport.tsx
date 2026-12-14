@@ -51,7 +51,7 @@ export function TransportPage() {
                 <div className="w-11 h-11 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 mb-4">
                   <Bus className="w-5 h-5" aria-hidden="true" />
                 </div>
-                <h3 className="text-lg font-bold text-sims-primary mb-2">{item.title}</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">{item.title}</h3>
                 <p className="text-sm text-sims-text-muted leading-relaxed">{item.text}</p>
               </article>
             ))}

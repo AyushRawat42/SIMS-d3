@@ -86,7 +86,14 @@ export function FacilitiesPageShell({
         <div className={`${facilitiesContainerPad} relative z-10`}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 flex flex-col gap-4 md:gap-5">
-              <nav aria-label="Breadcrumb" className="text-sm text-white/70">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight">
+                {title}
+              </h1>
+              <p className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed">
+                {subtitle}
+              </p>
+
+              <nav aria-label="Breadcrumb" className="text-xs text-white/75">
                 <ol className="flex flex-wrap items-center gap-1.5">
                   {breadcrumbs.map((crumb, index) => (
                     <React.Fragment key={`${crumb.label}-${index}`}>
@@ -110,13 +117,6 @@ export function FacilitiesPageShell({
                   ))}
                 </ol>
               </nav>
-
-              <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight">
-                {title}
-              </h1>
-              <p className="text-base md:text-lg text-white/90 max-w-2xl leading-relaxed">
-                {subtitle}
-              </p>
 
               <FacilitiesSectionNav className="pt-1" />
 
@@ -169,10 +169,10 @@ export function FacilitiesPageShell({
 
       <section className="py-14 md:py-16 bg-sims-primary text-white">
         <div className={`${facilitiesContainerPad} text-center max-w-3xl mx-auto`}>
-          <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold mb-3 leading-tight">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3 leading-snug">
             {ctaTitle}
           </h2>
-          <p className="text-white/85 mb-7 leading-relaxed">{ctaText}</p>
+          <p className="text-sm sm:text-base text-white/85 mb-7 leading-relaxed">{ctaText}</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button
               size="lg"

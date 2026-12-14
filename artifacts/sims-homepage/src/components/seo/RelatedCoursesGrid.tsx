@@ -22,10 +22,10 @@ export function RelatedCoursesGrid({ currentCourseSlug }: { currentCourseSlug?: 
               href={relatedCourseHref(course.slug)}
               className="group flex min-h-[48px] flex-col rounded-2xl border border-sims-border bg-white p-5 md:p-6 hover:shadow-md hover:border-sims-primary/20 transition-all"
             >
-              <p className="text-xs font-semibold text-sims-primary-2 mb-2">{course.duration}</p>
-              <h3 className="font-bold text-sims-primary group-hover:text-sims-primary-2 transition-colors leading-snug mb-3">
+              <h3 className="text-lg sm:text-xl font-bold text-sims-primary group-hover:text-sims-primary-2 transition-colors leading-snug mb-2">
                 {course.anchor}
               </h3>
+              <p className="text-xs font-semibold text-sims-primary-2 mb-3">{course.duration}</p>
               <dl className="space-y-1.5 text-sm text-sims-text-muted">
                 <div>
                   <dt className="inline font-semibold text-sims-text">Eligibility: </dt>

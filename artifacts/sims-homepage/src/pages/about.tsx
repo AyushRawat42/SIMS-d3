@@ -53,25 +53,24 @@ export function AboutPage() {
       <section className="relative pt-28 md:pt-32 lg:pt-36 pb-14 md:pb-16 overflow-hidden bg-sims-primary">
         <div className="absolute inset-0 bg-gradient-to-br from-sims-primary via-sims-primary to-sims-primary-2" />
         <div className={`${containerPad} relative z-10`}>
-          <nav aria-label="Breadcrumb" className="text-sm text-white/70 mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-amber-300 font-medium">About SIMS</li>
-            </ol>
-          </nav>
-
           <div className="max-w-3xl">
-            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight mb-4">
               {ABOUT_PAGE.title}
             </h1>
-            <p className="text-base md:text-lg text-white/90 leading-relaxed mb-6 max-w-2xl">
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed mb-4 max-w-2xl">
               {ABOUT_PAGE.subtitle}
             </p>
+            <nav aria-label="Breadcrumb" className="text-xs text-white/75 mb-5">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                <li>
+                  <Link href="/" className="hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li className="text-amber-300 font-medium">About SIMS</li>
+              </ol>
+            </nav>
             <AboutSectionNav className="mb-7" />
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <Button
@@ -193,7 +192,7 @@ export function AboutPage() {
                     <Icon className="w-5 h-5" aria-hidden="true" />
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold text-sims-primary mb-1.5">{item.title}</h3>
+                    <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1.5">{item.title}</h3>
                     <p className="text-sm text-sims-text-muted leading-relaxed">{item.text}</p>
                   </div>
                 </div>
@@ -217,7 +216,7 @@ export function AboutPage() {
                 href={link.href}
                 className="group rounded-2xl border border-sims-border bg-white p-5 md:p-6 shadow-sm hover:shadow-md hover:border-sims-primary/25 transition-all"
               >
-                <h3 className="font-bold text-sims-primary mb-1.5 group-hover:text-sims-primary-2 transition-colors">
+                <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-1.5 group-hover:text-sims-primary-2 transition-colors">
                   {link.label}
                 </h3>
                 <p className="text-sm text-sims-text-muted leading-relaxed mb-3">{link.description}</p>
@@ -258,10 +257,10 @@ export function AboutPage() {
 
       <section className="py-14 md:py-16 bg-sims-primary text-white">
         <div className={`${containerPad} text-center max-w-3xl mx-auto`}>
-          <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold mb-3 leading-tight">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3 leading-snug">
             Begin your healthcare education at SIMS
           </h2>
-          <p className="text-white/85 mb-7 leading-relaxed">
+          <p className="text-sm sm:text-base text-white/85 mb-7 leading-relaxed">
             Explore programmes, visit campus facilities, or speak with admissions about the next intake.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">

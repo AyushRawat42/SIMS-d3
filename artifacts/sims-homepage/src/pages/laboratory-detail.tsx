@@ -43,11 +43,11 @@ function LabDetailContent({ labId }: { labId: string }) {
         <div className={facilitiesContainerPad}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             <div className="lg:col-span-8">
-              <p className="text-xs font-semibold uppercase tracking-wider text-sims-primary-2 mb-3">
+              <SectionHeading title={`About the ${lab.title}`} className="mb-2" />
+              <p className="text-xs font-semibold uppercase tracking-wider text-sims-primary-2 mb-6">
                 {categoryLabel}
               </p>
-              <SectionHeading title={`About the ${lab.title}`} className="mb-6" />
-              <div className="space-y-4 text-sims-text-muted leading-relaxed text-[0.975rem] md:text-base">
+              <div className="space-y-4 text-sims-text-muted leading-relaxed text-sm sm:text-base">
                 {lab.paragraphs.map((para) => (
                   <p key={para.slice(0, 48)}>
                     <AutoLinkText excludePath={facilitiesLabPath(lab.id)}>{para}</AutoLinkText>
@@ -61,7 +61,7 @@ function LabDetailContent({ labId }: { labId: string }) {
                 <div className="w-11 h-11 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 mb-4">
                   <FlaskConical className="w-5 h-5" aria-hidden="true" />
                 </div>
-                <h2 className="text-lg font-bold text-sims-primary mb-3">Academic uses</h2>
+                <p className="text-base font-bold text-sims-primary mb-3">Academic uses</p>
                 <ul className="space-y-2.5 mb-6">
                   {lab.academicUses.map((item) => (
                     <li key={item} className="flex gap-2.5 text-sm text-sims-text">
@@ -110,19 +110,19 @@ function LabDetailContent({ labId }: { labId: string }) {
       {galleryPhotos && galleryPhotos.length > 0 ? (
         <section className={`${facilitiesSectionPad} bg-white border-b border-sims-border/60`}>
           <div className={facilitiesContainerPad}>
-            <div className="flex items-center gap-3 mb-2">
-              <div className="w-9 h-9 rounded-lg bg-sims-surface flex items-center justify-center text-sims-primary-2 shrink-0">
-                <Images className="w-5 h-5" aria-hidden="true" />
+            <SectionHeading
+              title="Laboratory Gallery"
+              subtitle={`Demonstrations, clinical simulators, and learning spaces inside the ${lab.title}.`}
+              className="mb-3"
+            />
+            <div className="flex items-center gap-2.5 mb-8 md:mb-10">
+              <div className="w-7 h-7 rounded-lg bg-sims-surface flex items-center justify-center text-sims-primary-2 shrink-0">
+                <Images className="w-4 h-4" aria-hidden="true" />
               </div>
               <p className="text-xs font-semibold uppercase tracking-wider text-sims-primary-2">
                 Campus Photography
               </p>
             </div>
-            <SectionHeading
-              title="Laboratory Gallery"
-              subtitle={`Demonstrations, clinical simulators, and learning spaces inside the ${lab.title}.`}
-              className="mb-8 md:mb-10"
-            />
             <div
               className={`grid gap-6 ${
                 isTwoItemGallery
@@ -183,7 +183,7 @@ function LabDetailContent({ labId }: { labId: string }) {
                   href={facilitiesLabPath(item.id)}
                   className="rounded-2xl border border-sims-border bg-white p-6 shadow-sm hover:shadow-md hover:border-sims-primary/15 transition-all block h-full"
                 >
-                  <h3 className="text-lg font-bold text-sims-primary mb-2 leading-snug">
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">
                     {item.title}
                   </h3>
                   <p className="text-sm text-sims-text-muted leading-relaxed mb-4">

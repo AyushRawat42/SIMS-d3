@@ -155,13 +155,13 @@ export function Home() {
           <div className={`${containerPad} relative z-10`}>
             <div className="max-w-3xl">
               <div className="flex flex-col gap-5 md:gap-6">
-                <p className="font-display text-sm sm:text-base font-bold uppercase tracking-[0.14em] text-amber-300">
-                  {SITE_CONTENT.hero.h1}
-                </p>
-                <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-bold text-white leading-[1.1] tracking-tight">
+                <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-white leading-[1.1] tracking-tight">
                   Nursing &amp; Paramedical College in Dehradun
                 </h1>
-                <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-2xl leading-relaxed">
+                <p className="font-display text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-amber-300">
+                  {SITE_CONTENT.hero.h1}
+                </p>
+                <p className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed">
                   {SITE_CONTENT.hero.subheading}
                 </p>
 
@@ -214,10 +214,10 @@ export function Home() {
                         <Icon className="w-5 h-5" aria-hidden="true" />
                       </div>
                       <div className="min-w-0 pt-0.5">
-                        <h3 className="text-lg font-bold text-sims-text mb-1 group-hover:text-sims-primary transition-colors leading-snug">
+                        <h3 className="text-lg sm:text-xl font-bold text-sims-text mb-1 group-hover:text-sims-primary transition-colors leading-snug">
                           {feature.title}
                         </h3>
-                        <p className="text-sims-text-muted leading-relaxed text-[0.9375rem]">
+                        <p className="text-sims-text-muted leading-relaxed text-sm sm:text-base">
                           {feature.description}
                         </p>
                       </div>
@@ -247,7 +247,7 @@ export function Home() {
                   />
                 </div>
                 <div className="absolute bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:bottom-6 sm:max-w-[280px] bg-sims-primary text-white p-4 sm:p-5 rounded-xl shadow-lg">
-                  <p className="font-display italic text-base md:text-lg leading-snug">
+                  <p className="font-display italic text-sm sm:text-base leading-snug">
                     "{SITE_CONTENT.whyChooseUs.quote}"
                   </p>
                 </div>
@@ -297,10 +297,10 @@ export function Home() {
                       <div className="w-20 h-20 bg-white rounded-full border-[3px] border-sims-surface-2 flex items-center justify-center shadow-sm group-hover:shadow-md group-hover:scale-105 transition-all duration-300 relative z-10 mb-5">
                         <Icon className="w-7 h-7 text-sims-primary" aria-hidden="true" />
                       </div>
-                      <div className="text-4xl font-display font-black text-sims-primary/10 absolute top-2 -z-10 select-none">
-                        {step.number}
-                      </div>
-                      <h3 className="text-lg font-bold text-sims-text mb-2 leading-snug">{step.title}</h3>
+                      <h3 className="text-lg sm:text-xl font-bold text-sims-text mb-1.5 leading-snug">{step.title}</h3>
+                      <p className="text-xs font-semibold uppercase tracking-wider text-sims-primary-2 mb-2">
+                        Step {step.number}
+                      </p>
                       <p className="text-sm text-sims-text-muted leading-relaxed max-w-[220px]">
                         {step.description}
                       </p>
@@ -341,8 +341,8 @@ export function Home() {
                   key={i}
                   className="p-6 md:p-7 rounded-2xl bg-sims-bg border border-sims-border/70 hover:bg-white hover:shadow-md hover:border-sims-primary/15 transition-all h-full"
                 >
-                  <h3 className="text-lg font-bold text-sims-primary mb-2 leading-snug">{outcome.title}</h3>
-                  <p className="text-sm md:text-[0.9375rem] text-sims-text-muted leading-relaxed">
+                  <h3 className="text-lg sm:text-xl font-bold text-sims-primary mb-2 leading-snug">{outcome.title}</h3>
+                  <p className="text-sm text-sims-text-muted leading-relaxed">
                     {outcome.description}
                   </p>
                 </div>
