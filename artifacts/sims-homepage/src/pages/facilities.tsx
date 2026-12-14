@@ -20,7 +20,7 @@ const hubCards = [
     icon: FlaskConical,
     image: labs_collage,
     imageAlt:
-      'SIMS laboratory collage — faculty teaching with a microscope, a student examining a sample vial, and students pipetting in the skills lab',
+      'SIMS students and faculty training with microscopes and vials in the lab',
     imageAspect: 'aspect-[495/432]',
     stats: `${LABS.length} dedicated labs`,
   },
@@ -43,7 +43,7 @@ const hubCards = [
     icon: Bus,
     image: transport_bus_collage,
     imageAlt:
-      'SIMS college bus collage — nursing students posing in front of the yellow campus bus and a student boarding the Sushila Institute of Medical Sciences bus',
+      'SIMS nursing students posing beside and boarding the yellow college transport bus',
     imageAspect: 'aspect-[532/271]',
     stats: 'Wide Dehradun routes',
   },
@@ -118,7 +118,7 @@ export function FacilitiesPage() {
                         <Icon className="w-5 h-5" aria-hidden="true" />
                       </div>
                       <div>
-                        <h2 className="text-xl font-bold text-sims-primary leading-snug">{card.title}</h2>
+                        <h3 className="text-xl font-bold text-sims-primary leading-snug">{card.title}</h3>
                         <p className="text-xs font-semibold uppercase tracking-wide text-sims-primary-2 mt-1">
                           {card.stats}
                         </p>

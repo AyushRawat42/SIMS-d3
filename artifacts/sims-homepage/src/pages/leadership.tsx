@@ -108,9 +108,9 @@ function ChairmanFeature({ leader }: { leader: LeadershipProfile }) {
                   />
                 </>
               )}
-              <h2 className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold text-white leading-[1.15] tracking-tight mb-6">
+              <h3 className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold text-white leading-[1.15] tracking-tight mb-6">
                 {leader.name}
-              </h2>
+              </h3>
               <blockquote className="relative pl-1">
                 <span
                   className="font-display text-5xl sm:text-6xl leading-none text-white/35 select-none block mb-1"
@@ -228,9 +228,9 @@ function LeadershipCard({
               {leader.title ? (
                 <p className="text-sm font-medium text-white/80 mb-1">{leader.title}</p>
               ) : null}
-              <h2 className="font-display text-xl md:text-2xl font-bold text-white mb-4 leading-snug">
+              <h3 className="font-display text-xl md:text-2xl font-bold text-white mb-4 leading-snug">
                 {leader.name}
-              </h2>
+              </h3>
               <div className="relative">
                 <span
                   className="font-display text-4xl leading-none text-white/30 select-none block"
@@ -278,9 +278,9 @@ function LeadershipCard({
             {leader.title ? (
               <p className="text-sm font-medium text-amber-700 mb-1">{leader.title}</p>
             ) : null}
-            <h2 className="font-display text-xl sm:text-2xl font-bold text-sims-primary mb-4 leading-snug">
+            <h3 className="font-display text-xl sm:text-2xl font-bold text-sims-primary mb-4 leading-snug">
               {leader.name}
-            </h2>
+            </h3>
             <div className="relative mb-5">
               <Quote
                 className="w-5 h-5 text-sims-primary/20 absolute -top-1 -left-0.5"

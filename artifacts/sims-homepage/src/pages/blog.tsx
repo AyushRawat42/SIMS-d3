@@ -178,14 +178,14 @@ export function BlogIndexPage() {
                         {post.readingTime}
                       </span>
                     </div>
-                    <h2 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-sims-primary leading-snug mb-2 sm:mb-3 break-words">
+                    <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-sims-primary leading-snug mb-2 sm:mb-3 break-words">
                       <Link
                         href={blogPostPath(post.slug)}
                         className="hover:text-sims-primary-2 transition-colors"
                       >
                         {post.title}
                       </Link>
-                    </h2>
+                    </h3>
                     <p className="text-base sm:text-lg text-sims-text-muted leading-relaxed mb-4 sm:mb-5 break-words">
                       {post.excerpt}
                     </p>

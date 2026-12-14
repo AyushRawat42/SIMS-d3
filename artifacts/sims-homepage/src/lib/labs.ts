@@ -82,9 +82,9 @@ export const LABORATORIES_PAGE = {
   title: 'Laboratories at SIMS',
   subtitle:
     'Explore department labs for nursing, paramedical sciences, physiotherapy, and shared foundational learning at Sushila Institute of Medical Sciences, Dehradun.',
-  metaTitle: 'Laboratories at SIMS Dehradun | Nursing, Paramedical & Physiotherapy Labs',
+  metaTitle: 'SIMS Dehradun Laboratories | Nursing & Paramedical Labs',
   metaDescription:
-    'Browse SIMS Dehradun laboratories — nursing skills labs, microbiology, pathology, radiology, physiotherapy, anatomy, computer lab, and more campus practical facilities.',
+    'Explore 25+ labs at SIMS Dehradun — Nursing Skills, Anatomy, Pathology, Microbiology, Radiology, Physiotherapy, Biochemistry & Computer labs.',
   intro: [
     'Hands-on laboratory learning is central to healthcare education at SIMS. Across nursing, paramedical, and physiotherapy programmes, students practise procedures, instruments, and clinical workflows in supervised lab settings before and alongside hospital exposure.',
     'Each lab page below outlines typical academic purpose, standard equipment used in Indian nursing and allied health colleges, and how the space supports professional readiness.',
@@ -117,15 +117,15 @@ export const LABS: LabDetail[] = [
     ],
     metaTitle: 'Nursing Foundation Lab Facilities at SIMS Dehradun',
     metaDescription:
-      'Explore the Nursing Foundation Lab at SIMS Dehradun — mannequins, demonstration beds, and supervised skills practice for fundamental nursing procedures.',
+      'Explore the Nursing Foundation Lab at SIMS Dehradun — mannequins, demonstration beds, and supervised skills practice for nursing students.',
     thumbnail: '/images/laboratories/nursing-foundation-lab-patient-bed-demonstration.webp',
     image: '/images/laboratories/nursing-foundation-lab-patient-bed-demonstration.webp',
     imageAlt:
-      'Nursing faculty instructing students on patient comfort and tray preparation at bedside simulation unit',
+      'Nursing faculty guiding students on bedside care at the simulation unit',
     gallery: [
       {
         src: '/images/laboratories/nursing-foundation-lab-patient-bed-demonstration.webp',
-        alt: 'Nursing faculty instructing students on patient comfort and tray preparation at bedside simulation unit',
+        alt: 'Nursing faculty guiding students on bedside care at the simulation unit',
         width: 768,
         height: 1024,
       },
@@ -145,7 +145,7 @@ export const LABS: LabDetail[] = [
     photos: [
       {
         src: '/images/laboratories/nursing-foundation-lab-patient-bed-demonstration.webp',
-        alt: 'Nursing faculty instructing students on patient comfort and tray preparation at bedside simulation unit',
+        alt: 'Nursing faculty guiding students on bedside care at the simulation unit',
         width: 768,
         height: 1024,
       },
@@ -190,7 +190,7 @@ export const LABS: LabDetail[] = [
       'Adult Health Nursing Lab at SIMS Dehradun for medical-surgical skills, IV practice, wound care, and adult patient assessment training.',
     image: DSC00312,
     imageAlt:
-      'SIMS nursing students assessing an adult patient on a demonstration bed during a medical-surgical nursing practical',
+      'SIMS nursing students assessing a patient on a medical-surgical demonstration bed',
   },
   {
     id: 'community-health-nursing-lab',
@@ -219,11 +219,11 @@ export const LABS: LabDetail[] = [
       'Community Health Nursing Lab at SIMS Dehradun for bag technique, home-visit skills, family assessment, and public-health education practice.',
     image: lab_community_health_sanitation_models,
     imageAlt:
-      'SIMS nursing students arranging sanitation and water-safety teaching models in the community health lab',
+      'SIMS nursing students arranging sanitation models in the community health lab',
     gallery: [
       {
         src: '/images/laboratories/community-health-lab-subcentre-model.webp',
-        alt: 'Nursing students reviewing rural primary health centre and subcentre scale models in Community Health Lab',
+        alt: 'Nursing students reviewing rural primary health centre models in Community Lab',
         width: 1024,
         height: 768,
       },
@@ -243,7 +243,7 @@ export const LABS: LabDetail[] = [
     photos: [
       {
         src: '/images/laboratories/community-health-lab-subcentre-model.webp',
-        alt: 'Nursing students reviewing rural primary health centre and subcentre scale models in Community Health Lab',
+        alt: 'Nursing students reviewing rural primary health centre models in Community Lab',
         width: 1024,
         height: 768,
       },
@@ -289,17 +289,17 @@ export const LABS: LabDetail[] = [
     thumbnail: '/images/laboratories/advanced-nursing-skills-lab-icu-setup.webp',
     image: '/images/laboratories/advanced-nursing-skills-lab-icu-setup.webp',
     imageAlt:
-      'Nursing students practicing advanced respiratory care and multi-parameter monitoring on high-fidelity manikin',
+      'Nursing students practising respiratory care and monitoring on a manikin',
     gallery: [
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-icu-setup.webp',
-        alt: 'Nursing students practicing advanced respiratory care and multi-parameter monitoring on high-fidelity manikin',
+        alt: 'Nursing students practising respiratory care and monitoring on a manikin',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-bp-assessment.webp',
-        alt: 'Students practicing non-invasive blood pressure measurement and clinical assessment beside patient simulator',
+        alt: 'Students practising blood pressure measurement beside a patient simulator',
         width: 1024,
         height: 768,
       },
@@ -311,13 +311,13 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-vitals-monitoring.webp',
-        alt: 'Pair of students recording diagnostic vital parameters using bedside electronic monitoring console',
+        alt: 'Students recording vital parameters on a bedside electronic monitoring console',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-cardiac-monitor.webp',
-        alt: 'Student calibrating wall-mounted cardiac telemetry and telemetry monitor in ICU simulation suite',
+        alt: 'Student calibrating cardiac telemetry monitor in the ICU simulation suite',
         width: 768,
         height: 1024,
       },
@@ -325,13 +325,13 @@ export const LABS: LabDetail[] = [
     photos: [
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-icu-setup.webp',
-        alt: 'Nursing students practicing advanced respiratory care and multi-parameter monitoring on high-fidelity manikin',
+        alt: 'Nursing students practising respiratory care and monitoring on a manikin',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-bp-assessment.webp',
-        alt: 'Students practicing non-invasive blood pressure measurement and clinical assessment beside patient simulator',
+        alt: 'Students practising blood pressure measurement beside a patient simulator',
         width: 1024,
         height: 768,
       },
@@ -343,13 +343,13 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-vitals-monitoring.webp',
-        alt: 'Pair of students recording diagnostic vital parameters using bedside electronic monitoring console',
+        alt: 'Students recording vital parameters on a bedside electronic monitoring console',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/advanced-nursing-skills-lab-cardiac-monitor.webp',
-        alt: 'Student calibrating wall-mounted cardiac telemetry and telemetry monitor in ICU simulation suite',
+        alt: 'Student calibrating cardiac telemetry monitor in the ICU simulation suite',
         width: 768,
         height: 1024,
       },
@@ -393,7 +393,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/pediatrics-lab-play-therapy-area.webp',
-        alt: 'Designated pediatric play therapy and developmental assessment area with interactive educational toys',
+        alt: 'Pediatric play therapy and developmental assessment area with educational toys',
         width: 1024,
         height: 768,
       },
@@ -425,7 +425,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/pediatrics-lab-play-therapy-area.webp',
-        alt: 'Designated pediatric play therapy and developmental assessment area with interactive educational toys',
+        alt: 'Pediatric play therapy and developmental assessment area with educational toys',
         width: 1024,
         height: 768,
       },
@@ -476,11 +476,11 @@ export const LABS: LabDetail[] = [
       'Nutrition and Dietetics Lab at SIMS Dehradun for therapeutic diet planning, food models, and patient nutrition education practice.',
     image: lab_nutrition_kitchen_demonstration,
     imageAlt:
-      'SIMS students preparing a therapeutic diet at the cooking demonstration counter in the nutrition and dietetics lab',
+      'SIMS students preparing a therapeutic diet in the nutrition and dietetics lab',
     gallery: [
       {
         src: '/images/laboratories/nutrition-dietetics-lab-ingredients-storage.webp',
-        alt: 'SIMS student measuring grains, cereals, and dietary ingredients in the Nutrition and Dietetics Lab',
+        alt: 'SIMS student measuring dietary ingredients in the Nutrition and Dietetics Lab',
         width: 768,
         height: 1024,
       },
@@ -494,7 +494,7 @@ export const LABS: LabDetail[] = [
     photos: [
       {
         src: '/images/laboratories/nutrition-dietetics-lab-ingredients-storage.webp',
-        alt: 'SIMS student measuring grains, cereals, and dietary ingredients in the Nutrition and Dietetics Lab',
+        alt: 'SIMS student measuring dietary ingredients in the Nutrition and Dietetics Lab',
         width: 768,
         height: 1024,
       },
@@ -550,7 +550,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/preclinical-lab-digital-board-lecture.webp',
-        alt: 'Faculty conducting anatomy lecture using smart interactive display and full human skeleton model',
+        alt: 'Faculty teaching anatomy using a smart display and full human skeleton model',
         width: 1024,
         height: 768,
       },
@@ -576,7 +576,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/preclinical-lab-digital-board-lecture.webp',
-        alt: 'Faculty conducting anatomy lecture using smart interactive display and full human skeleton model',
+        alt: 'Faculty teaching anatomy using a smart display and full human skeleton model',
         width: 1024,
         height: 768,
       },
@@ -700,17 +700,17 @@ export const LABS: LabDetail[] = [
     thumbnail: '/images/laboratories/microbiology-lab-laminar-air-flow.webp',
     image: '/images/laboratories/microbiology-lab-laminar-air-flow.webp',
     imageAlt:
-      'Students inoculating culture plates inside laminar air flow chambers under sterile conditions',
+      'Students inoculating culture plates inside sterile laminar air flow chambers',
     gallery: [
       {
         src: '/images/laboratories/microbiology-lab-laminar-air-flow.webp',
-        alt: 'Students inoculating culture plates inside laminar air flow chambers under sterile conditions',
+        alt: 'Students inoculating culture plates inside sterile laminar air flow chambers',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/microbiology-lab-digital-microscope.webp',
-        alt: 'Student performing high-magnification microbial visualization using a digital screen compound microscope',
+        alt: 'Student examining microbial slides using a digital compound microscope',
         width: 1024,
         height: 768,
       },
@@ -722,7 +722,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/microbiology-lab-specimen-handling.webp',
-        alt: 'Students inspecting diagnostic sample vials and reagent tubes on the laboratory workstation',
+        alt: 'Students inspecting diagnostic sample vials and reagent tubes at the lab bench',
         width: 768,
         height: 1024,
       },
@@ -730,13 +730,13 @@ export const LABS: LabDetail[] = [
     photos: [
       {
         src: '/images/laboratories/microbiology-lab-laminar-air-flow.webp',
-        alt: 'Students inoculating culture plates inside laminar air flow chambers under sterile conditions',
+        alt: 'Students inoculating culture plates inside sterile laminar air flow chambers',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/microbiology-lab-digital-microscope.webp',
-        alt: 'Student performing high-magnification microbial visualization using a digital screen compound microscope',
+        alt: 'Student examining microbial slides using a digital compound microscope',
         width: 1024,
         height: 768,
       },
@@ -748,7 +748,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/microbiology-lab-specimen-handling.webp',
-        alt: 'Students inspecting diagnostic sample vials and reagent tubes on the laboratory workstation',
+        alt: 'Students inspecting diagnostic sample vials and reagent tubes at the lab bench',
         width: 768,
         height: 1024,
       },
@@ -781,7 +781,7 @@ export const LABS: LabDetail[] = [
       'Clinical Research Lab at SIMS Dehradun for research methods, data practice, and evidence-based healthcare learning.',
     image: lab_clinical_research_faculty_discussion,
     imageAlt:
-      'SIMS faculty explaining a laboratory technique to students gathered around a bench with reagent bottles and glassware',
+      'SIMS faculty explaining a lab technique to students around a glassware bench',
   },
   {
     id: 'blood-collection-phlebotomy-center',
@@ -810,7 +810,7 @@ export const LABS: LabDetail[] = [
       'Phlebotomy Center at SIMS Dehradun for venous blood collection practice, sample handling, and lab safety training.',
     image: img_12,
     imageAlt:
-      'SIMS students practising syringe handling and blood sample collection technique beside a rack of specimen tubes',
+      'SIMS students practising syringe handling and blood sample collection technique',
   },
   {
     id: 'operation-theater-technology-lab',
@@ -839,7 +839,7 @@ export const LABS: LabDetail[] = [
       'OT Technology Lab at SIMS Dehradun for scrub technique, surgical instruments, asepsis, and operation theatre workflow training.',
     image: lab_ot_instrument_set_inspection,
     imageAlt:
-      'SIMS student checking a sterile pack beside a laid-out surgical instrument set in the operation theatre technology lab',
+      'SIMS student inspecting a sterile surgical instrument pack in the OT lab',
   },
   {
     id: 'biochemistry-lab',
@@ -869,17 +869,17 @@ export const LABS: LabDetail[] = [
     thumbnail: '/images/laboratories/biochemistry-lab-hot-air-oven-sterilization.webp',
     image: '/images/laboratories/biochemistry-lab-hot-air-oven-sterilization.webp',
     imageAlt:
-      'Faculty demonstrating dry-heat sterilization and thermal calibration using the laboratory Hot Air Oven',
+      'Faculty demonstrating dry-heat sterilization using a laboratory Hot Air Oven',
     gallery: [
       {
         src: '/images/laboratories/biochemistry-lab-hot-air-oven-sterilization.webp',
-        alt: 'Faculty demonstrating dry-heat sterilization and thermal calibration using the laboratory Hot Air Oven',
+        alt: 'Faculty demonstrating dry-heat sterilization using a laboratory Hot Air Oven',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/biochemistry-lab-compound-microscope-examination.webp',
-        alt: 'Paramedical student performing diagnostic slide examination under an electrical compound microscope',
+        alt: 'Paramedical student examining a slide under an electrical compound microscope',
         width: 768,
         height: 1024,
       },
@@ -893,13 +893,13 @@ export const LABS: LabDetail[] = [
     photos: [
       {
         src: '/images/laboratories/biochemistry-lab-hot-air-oven-sterilization.webp',
-        alt: 'Faculty demonstrating dry-heat sterilization and thermal calibration using the laboratory Hot Air Oven',
+        alt: 'Faculty demonstrating dry-heat sterilization using a laboratory Hot Air Oven',
         width: 1024,
         height: 768,
       },
       {
         src: '/images/laboratories/biochemistry-lab-compound-microscope-examination.webp',
-        alt: 'Paramedical student performing diagnostic slide examination under an electrical compound microscope',
+        alt: 'Paramedical student examining a slide under an electrical compound microscope',
         width: 768,
         height: 1024,
       },
@@ -939,11 +939,11 @@ export const LABS: LabDetail[] = [
     thumbnail: '/images/laboratories/pathology-lab-workstation-overview.webp',
     image: '/images/laboratories/pathology-lab-workstation-overview.webp',
     imageAlt:
-      'Paramedical and pathology students running sample separation and diagnostic prep across the laboratory bench',
+      'Paramedical students running sample separation across the pathology lab bench',
     gallery: [
       {
         src: '/images/laboratories/pathology-lab-workstation-overview.webp',
-        alt: 'Paramedical and pathology students running sample separation and diagnostic prep across the laboratory bench',
+        alt: 'Paramedical students running sample separation across the pathology lab bench',
         width: 1024,
         height: 768,
       },
@@ -955,7 +955,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/pathology-lab-colony-counter.webp',
-        alt: 'Laboratory technician using illuminated digital colony counter and magnifying lens for microbiological culture analysis',
+        alt: 'Technician using a digital colony counter for microbiological culture analysis',
         width: 768,
         height: 1024,
       },
@@ -969,7 +969,7 @@ export const LABS: LabDetail[] = [
     photos: [
       {
         src: '/images/laboratories/pathology-lab-workstation-overview.webp',
-        alt: 'Paramedical and pathology students running sample separation and diagnostic prep across the laboratory bench',
+        alt: 'Paramedical students running sample separation across the pathology lab bench',
         width: 1024,
         height: 768,
       },
@@ -981,7 +981,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/pathology-lab-colony-counter.webp',
-        alt: 'Laboratory technician using illuminated digital colony counter and magnifying lens for microbiological culture analysis',
+        alt: 'Technician using a digital colony counter for microbiological culture analysis',
         width: 768,
         height: 1024,
       },
@@ -1020,7 +1020,7 @@ export const LABS: LabDetail[] = [
       'Radiology and Imaging Technology Lab at SIMS Dehradun for positioning practice, X-ray viewing, and radiation safety training.',
     image: lab_radiology_xray_film_review,
     imageAlt:
-      'SIMS faculty holding up an X-ray film against the light while students study the radiograph during an imaging practical',
+      'SIMS faculty and students reviewing an X-ray film during an imaging practical',
   },
   {
     id: 'medical-laboratory-technology-lab',
@@ -1049,7 +1049,7 @@ export const LABS: LabDetail[] = [
       'MLT Lab at SIMS Dehradun for integrated diagnostic workflows, haematology-biochemistry practice, and lab quality training.',
     image: labs_collage,
     imageAlt:
-      'SIMS medical laboratory technology practice — microscopy demonstration, sample vial examination, and specimen tube handling',
+      'SIMS medical lab practice with microscopy, sample vials, and specimen tubes',
   },
 
   // —— Physiotherapy ——
@@ -1080,7 +1080,7 @@ export const LABS: LabDetail[] = [
       'Physiotherapy Rehabilitation Center at SIMS Dehradun for gait training, functional recovery practice, and BPT rehab skills.',
     image: lab_physio_gait_training_walker,
     imageAlt:
-      'SIMS physiotherapy students supporting a patient during walker-assisted gait training in the rehabilitation centre',
+      'SIMS physiotherapy students assisting a patient with walker-aided gait training',
   },
   {
     id: 'pain-manual-therapy-lab',
@@ -1109,7 +1109,7 @@ export const LABS: LabDetail[] = [
       'Pain and Manual Therapy Lab at SIMS Dehradun for musculoskeletal assessment, soft-tissue techniques, and mobilisation practice.',
     image: lab_manual_therapy_spinal_technique,
     imageAlt:
-      'SIMS physiotherapy faculty applying a hands-on lumbar soft-tissue technique to a patient lying prone while a student observes',
+      'SIMS physiotherapy faculty demonstrating a lumbar soft-tissue therapy technique',
   },
   {
     id: 'orthopaedics-sports-lab',
@@ -1138,7 +1138,7 @@ export const LABS: LabDetail[] = [
       'Orthopaedics and Sports Lab at SIMS Dehradun for injury assessment, sports rehab practice, and taping skills for BPT students.',
     image: lab_manual_therapy_limb_assessment,
     imageAlt:
-      'SIMS physiotherapy faculty demonstrating a knee and ankle assessment on a treatment couch while students observe',
+      'SIMS physiotherapy faculty demonstrating knee and ankle assessment to students',
   },
   {
     id: 'exercise-therapy-lab',
@@ -1167,7 +1167,7 @@ export const LABS: LabDetail[] = [
       'Exercise Therapy Lab at SIMS Dehradun for kinesiotherapy, therapeutic exercise practice, and BPT functional training.',
     image: lab_exercise_therapy_swiss_ball_group,
     imageAlt:
-      'SIMS physiotherapy faculty correcting a student’s posture during a Swiss ball balance exercise while classmates observe',
+      'SIMS physiotherapy faculty guiding a Swiss ball balance exercise with students',
   },
   {
     id: 'electrotherapy-lab',
@@ -1196,7 +1196,7 @@ export const LABS: LabDetail[] = [
       'Electrotherapy Lab at SIMS Dehradun for ultrasound, TENS, IFT, heat-cold therapy, and safe modality practice for BPT.',
     image: DSC00646,
     imageAlt:
-      'SIMS physiotherapy lab with treatment couches, electrotherapy units, a traction chair, and exercise equipment',
+      'SIMS physiotherapy lab with treatment couches, electrotherapy, and traction units',
   },
   {
     id: 'physiology-lab',
@@ -1225,7 +1225,7 @@ export const LABS: LabDetail[] = [
       'Physiology Lab at SIMS Dehradun for exercise physiology practicals, vital measurements, and body-system learning.',
     image: DSC00338,
     imageAlt:
-      'SIMS faculty demonstrating a kidney organ model to seated students in a physiology practical room lined with body-system charts',
+      'SIMS faculty demonstrating a kidney model to students in the physiology lab',
   },
 
   // —— Common ——
@@ -1256,7 +1256,7 @@ export const LABS: LabDetail[] = [
       'Anatomy Lab Facilities at SIMS Dehradun — skeletons, organ models, and charts for nursing and allied health anatomy learning.',
     image: DSC00484,
     imageAlt:
-      'SIMS students studying bone and organ models on anatomy lab tables with anatomical system charts on the walls',
+      'SIMS students studying bone and organ models on anatomy laboratory tables',
   },
   {
     id: 'computer-lab',
@@ -1295,7 +1295,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/computer-lab-workstations-angle.webp',
-        alt: 'Side perspective of spacious, air-conditioned computer training facility and dedicated IT terminal rows',
+        alt: 'Side view of SIMS air-conditioned computer lab with rows of IT workstations',
         width: 1024,
         height: 768,
       },
@@ -1309,7 +1309,7 @@ export const LABS: LabDetail[] = [
       },
       {
         src: '/images/laboratories/computer-lab-workstations-angle.webp',
-        alt: 'Side perspective of spacious, air-conditioned computer training facility and dedicated IT terminal rows',
+        alt: 'Side view of SIMS air-conditioned computer lab with rows of IT workstations',
         width: 1024,
         height: 768,
       },
@@ -1342,7 +1342,7 @@ export const LABS: LabDetail[] = [
       'AV Aids Lab at SIMS Dehradun for projectors, teaching models, charts, and instructional media supporting healthcare education.',
     image: lab_av_aids_classroom_session,
     imageAlt:
-      'SIMS faculty running a laptop-led teaching session for seated students in a lab room lined with instructional charts',
+      'SIMS faculty leading a laptop-based session in the AV aids laboratory room',
   },
 ];
 

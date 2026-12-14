@@ -3,7 +3,7 @@ export const ADMISSIONS_PAGE = {
   subtitle:
     'A transparent, merit-based 2027–28 process with clear HNBUMU eligibility guidelines, seat allocation details, and admissions support for applicants.',
   metaDescription:
-    'Apply for 2027–28 Nursing & Paramedical admissions at SIMS Dehradun. Check HNBUMU counselling dates, 12th PCB eligibility, documents & direct enquiry steps.',
+    'Apply for 2027–28 Nursing & Paramedical admissions at SIMS Dehradun. Check HNBUMU counselling dates, 12th PCB eligibility, documents & enquiry steps.',
 };
 
 export const LEGAL_NOTE =

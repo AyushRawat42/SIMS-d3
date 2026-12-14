@@ -99,7 +99,7 @@ export function ContactModal({ isOpen, onOpenChange }: { isOpen: boolean, onOpen
               <div className="w-14 h-14 bg-sims-success/10 text-sims-success rounded-full flex items-center justify-center mb-5">
                 <CheckCircle2 className="w-7 h-7" />
               </div>
-              <h3 className="text-xl font-bold text-sims-text mb-2">Thank you!</h3>
+              <p className="text-xl font-bold text-sims-text mb-2">Thank you!</p>
               <p className="text-sims-text-muted mb-6 max-w-[280px] text-sm leading-relaxed">
                 Our admissions team will contact you within 24 hours.
               </p>

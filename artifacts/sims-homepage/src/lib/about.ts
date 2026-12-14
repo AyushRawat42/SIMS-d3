@@ -44,7 +44,7 @@ export const ABOUT_PAGE = {
     'A leading nursing and paramedical institute in Uttarakhand — nestled in Dehradun with modern labs, experienced faculty, and real-world clinical exposure.',
   metaTitle: 'Top Medical College in Dehradun | Nursing Institute Uttarakhand | SIMS',
   metaDescription:
-    'Sushila Institute of Medical Sciences (SIMS) — top medical college and nursing institute in Dehradun, Uttarakhand. Affiliated with Hemvati Nandan Bahuguna Medical Education University (HNBUMU). Explore paramedical sciences, modern labs, and clinical training at SIMS.',
+    'Sushila Institute of Medical Sciences (SIMS), Dehradun — HNBUMU-affiliated nursing & paramedical institute with modern labs. Plan a visit.',
 };
 
 export const ABOUT_INTRO = [
@@ -99,9 +99,9 @@ export const VISION_MISSION_PAGE = {
   title: 'Vision & Mission',
   subtitle:
     'The foundation of our academic philosophy — shaping every student’s journey from classroom learning to serving in clinics and communities.',
-  metaTitle: 'Vision & Mission | Medical Education Excellence | SIMS Dehradun',
+  metaTitle: 'Vision & Mission | SIMS Dehradun Medical Sciences',
   metaDescription:
-    'Explore the vision and mission of Sushila Institute of Medical Sciences (SIMS), Dehradun — premier health sciences education, ethical healthcare values, skill-based training, and institutional goals for medical education excellence.',
+    'Vision & mission of Sushila Institute of Medical Sciences (SIMS), Dehradun — ethical healthcare education, clinical skills & academic excellence.',
 };
 
 export const ABOUT_VISION = {
@@ -131,9 +131,9 @@ export const LEADERSHIP_PAGE = {
   title: 'Leadership Talk',
   subtitle:
     'Messages from the founders and academic leaders guiding SIMS’s culture of learning, service, and excellence in Uttarakhand.',
-  metaTitle: 'SIMS Leadership | Medical Institute Founders & Visionaries | Dehradun',
+  metaTitle: 'SIMS Dehradun Leadership | Founders & Faculty',
   metaDescription:
-    'Read leadership messages from SIMS founders and educational visionaries in Uttarakhand — Chairman Mr. Sanjeev Kumar Singhal, Chairperson Mrs. Kumkum Singhal, Managing Director Mr. Tushar Singhal, Principal Dr. R. Mayil Vanan, and C.O.O. Dr. Jyoti Juyal Pant.',
+    'Meet SIMS Dehradun founders and leadership — Chairman Sanjeev Kumar Singhal, Chairperson Kumkum Singhal, MD Tushar Singhal & Principal Dr. R. Mayil Vanan.',
 };
 
 export type LeadershipProfile = {
@@ -226,9 +226,9 @@ export const AWARDS_PAGE = {
   title: 'Awards & Highlights',
   subtitle:
     'AI-driven innovation on campus and community outreach that turns learning into real-world impact.',
-  metaTitle: 'Medical College Awards & AI in Education Dehradun | SIMS Highlights',
+  metaTitle: 'SIMS Dehradun Awards, AI Campus & Community Impact',
   metaDescription:
-    'Discover SIMS awards and highlights — AI-driven medical college in Dehradun, first AI-powered billboard, and community impact: World TB Day Awareness Camp, Tree Plantation, Blood Donation Camp, and Doctor’s Day with RG Medical Hospitals.',
+    'Explore SIMS Dehradun awards, AI-driven campus milestones, and community outreach including World TB Day, Blood Donation & Doctor\'s Day health camps.',
 };
 
 export const AI_HIGHLIGHT = {
@@ -331,7 +331,7 @@ export const IMPACT_ACTIVITIES = [
     ],
     image: awards_tb_day_group,
     imageAlt:
-      'SIMS College of Nursing students and faculty with a World TB Day awareness banner on campus, 24 March 2025',
+      'SIMS nursing students and faculty with a World TB Day banner on campus',
   },
   {
     id: 'tree-plantation',
@@ -375,7 +375,7 @@ export const IMPACT_ACTIVITIES = [
     ],
     image: awards_doctors_day_collage,
     imageAlt:
-      'Doctor’s Day at SIMS — speakers at the podium and felicitation of healthcare professionals with certificates',
+      'Doctor’s Day celebration at SIMS with podium speakers and certificate felicitation',
   },
 ] as const;
 

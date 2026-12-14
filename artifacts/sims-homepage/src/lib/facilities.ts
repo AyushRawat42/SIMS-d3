@@ -15,5 +15,5 @@ export const FACILITIES_PAGE = {
 
 export const FACILITIES_HERO_IMAGE = {
   src: transport_bus_collage,
-  alt: 'SIMS college bus collage — nursing students posing in front of the yellow campus bus and a student boarding the Sushila Institute of Medical Sciences bus',
+  alt: 'SIMS nursing students posing beside and boarding the yellow college transport bus',
 };

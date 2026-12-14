@@ -46,6 +46,8 @@ interface GalleryItem {
   title: string;
   category: Exclude<GalleryCategory, 'All'>;
   caption: string;
+  width: number;
+  height: number;
   featured?: boolean;
 }
 
@@ -56,6 +58,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Freshers Party Dance Performance',
     category: 'Events & Blood Donation',
     caption: 'SIMS students perform a group dance on stage during a Freshers Party cultural event.',
+    width: 1024,
+    height: 683,
     featured: true,
   },
   {
@@ -64,6 +68,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Classroom Learning Session',
     category: 'Labs & Classrooms',
     caption: 'Students take handwritten notes during a classroom learning session.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'blood-donation',
@@ -71,6 +77,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Campus Blood Donation Drive',
     category: 'Events & Blood Donation',
     caption: 'A SIMS student donates blood during a campus blood donation drive.',
+    width: 1024,
+    height: 1536,
   },
   {
     id: 'freshers-dancers',
@@ -78,6 +86,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Freshers Party Stage Dance',
     category: 'Events & Blood Donation',
     caption: 'Two SIMS students dance in red sarees on a decorated Freshers Party stage.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'students-on-steps',
@@ -85,6 +95,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Students Together on Campus',
     category: 'Campus & Hostel',
     caption: 'A cheerful group of SIMS students in uniform poses together on campus steps.',
+    width: 1024,
+    height: 1536,
   },
   {
     id: 'classroom-seminar',
@@ -92,6 +104,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Classroom Seminar Presentation',
     category: 'Labs & Classrooms',
     caption: 'A faculty member presents from a wooden lectern during a classroom seminar.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'students-campus-transport',
@@ -99,6 +113,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Students at Campus Transport',
     category: 'Campus & Hostel',
     caption: 'Two SIMS students in uniform pose at the door of a campus transport bus.',
+    width: 1024,
+    height: 1536,
   },
   {
     id: 'freshers-award-winners',
@@ -106,6 +122,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Freshers Party Award Winners',
     category: 'Awards & Certificates',
     caption: 'Freshers Party award winners and faculty pose together on a decorated stage.',
+    width: 1024,
+    height: 683,
     featured: true,
   },
   {
@@ -114,6 +132,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Festive Campus Celebration',
     category: 'Events & Blood Donation',
     caption: 'SIMS students celebrate together beneath a festive balloon arch marked 2024.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'freshers-stage-performance',
@@ -121,6 +141,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Freshers Party Stage Performance',
     category: 'Events & Blood Donation',
     caption: 'Students perform on stage at the SIMS Freshers Party with balloon decorations.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'campus-celebration',
@@ -128,6 +150,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Campus Celebration',
     category: 'Events & Blood Donation',
     caption: 'Students and guests share a moment during a festive campus celebration at SIMS.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'cultural-group-dance',
@@ -135,6 +159,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Cultural Group Dance',
     category: 'Events & Blood Donation',
     caption: 'Male SIMS students perform an energetic group dance at a cultural function.',
+    width: 1024,
+    height: 683,
     featured: true,
   },
   {
@@ -143,6 +169,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Certificates and Trophies',
     category: 'Awards & Certificates',
     caption: 'SIMS students hold certificates of recognition and trophies during a campus celebration.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'green-campus-drive',
@@ -150,6 +178,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Campus Tree-Planting Initiative',
     category: 'Campus & Hostel',
     caption: 'SIMS students plant a sapling near the campus canteen during a green initiative.',
+    width: 1024,
+    height: 1536,
   },
   {
     id: 'campus-event-group',
@@ -157,6 +187,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Students and Faculty After a Campus Event',
     category: 'Campus & Hostel',
     caption: 'SIMS students and faculty gather outdoors for a group photograph after a campus event.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'independence-day-awards',
@@ -164,6 +196,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Independence Day Recognition',
     category: 'Awards & Certificates',
     caption: 'Students receive certificates and trophies on stage during an Independence Day programme.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'health-camp',
@@ -171,6 +205,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Campus Health Camp',
     category: 'Events & Blood Donation',
     caption: 'SIMS students and staff participate in a blood donation or health camp session on campus.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'faculty-campus-gathering',
@@ -178,6 +214,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Faculty and Staff Gathering',
     category: 'Campus & Hostel',
     caption: 'SIMS faculty and staff gather for a group photograph during a campus celebration.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'faculty-classroom-teaching',
@@ -185,6 +223,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Faculty Classroom Teaching',
     category: 'Labs & Classrooms',
     caption: 'A SIMS faculty member teaches clinical concepts at a classroom whiteboard.',
+    width: 1024,
+    height: 683,
   },
   {
     id: 'health-assessment-lecture',
@@ -192,6 +232,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Health Assessment Lecture',
     category: 'Labs & Classrooms',
     caption: 'A SIMS instructor leads a health assessment lecture for nursing students.',
+    width: 1024,
+    height: 683,
   },
 ];
 
@@ -246,18 +288,26 @@ const CENTRAL_LIBRARY_PHOTOS = [
   {
     src: '/images/life-at-sims/sims-library-group-study-table.webp',
     alt: 'SIMS students engaged in collaborative peer study in the central campus library',
+    width: 1024,
+    height: 768,
   },
   {
     src: '/images/life-at-sims/sims-library-circulation-desk-issue.webp',
     alt: 'Student at the central library circulation desk for reference material issuance',
+    width: 1024,
+    height: 768,
   },
   {
     src: '/images/life-at-sims/sims-library-interactive-discussion.webp',
     alt: 'Interactive academic discussion and group review among nursing and paramedical students',
+    width: 1024,
+    height: 768,
   },
   {
     src: '/images/life-at-sims/sims-library-student-reading-hall.webp',
     alt: 'Students utilizing quiet reading hours and medical reference journals in SIMS library',
+    width: 768,
+    height: 1024,
   },
 ];
 
@@ -455,6 +505,8 @@ export function LifeAtSimsPage() {
                     src={imagePath('DSC00317', '1024')}
                     srcSet={imageSrcSet('DSC00317')}
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 40vw"
+                    width={1024}
+                    height={683}
                     alt="SIMS students performing a group dance on stage during a Freshers Party cultural event"
                     loading="eager"
                     fetchPriority="high"
@@ -476,6 +528,8 @@ export function LifeAtSimsPage() {
                     src={imagePath('DSC00259', '1024')}
                     srcSet={imageSrcSet('DSC00259')}
                     sizes="(max-width: 640px) 100vw, 20vw"
+                    width={1024}
+                    height={683}
                     alt="SIMS students taking handwritten notes during a classroom learning session"
                     loading="lazy"
                     decoding="async"
@@ -493,6 +547,8 @@ export function LifeAtSimsPage() {
                     src={imagePath('DSC00096', '1024')}
                     srcSet={imageSrcSet('DSC00096')}
                     sizes="(max-width: 640px) 100vw, 20vw"
+                    width={1024}
+                    height={1536}
                     alt="A SIMS student donating blood during a campus blood donation drive"
                     loading="lazy"
                     decoding="async"
@@ -565,6 +621,8 @@ export function LifeAtSimsPage() {
                         : '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw'
                     }
                     alt={item.title}
+                    width={item.width}
+                    height={item.height}
                     loading="lazy"
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -670,6 +728,8 @@ export function LifeAtSimsPage() {
                   <Image
                     src={item.src}
                     alt={item.alt}
+                    width={item.width}
+                    height={item.height}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     loading="lazy"
@@ -846,6 +906,8 @@ export function LifeAtSimsPage() {
               <img
                 src={imagePath(filteredGallery[lightboxIndex].name, 'full')}
                 alt={filteredGallery[lightboxIndex].title}
+                width={filteredGallery[lightboxIndex].width}
+                height={filteredGallery[lightboxIndex].height}
                 loading="lazy"
                 decoding="async"
                 className="max-h-[64dvh] max-w-[calc(100vw-5.5rem)] rounded-lg object-contain shadow-2xl sm:max-w-full"

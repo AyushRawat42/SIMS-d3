@@ -376,7 +376,7 @@ export const CLINICAL_POSTINGS_POST: ResourceGuidePost = {
   category: 'Campus & Student Life',
   title:
     'From Classroom to Hospital Ward: Why Clinical Postings & Lab Training Matter in Medical Education',
-  metaTitle: 'Clinical Postings & Medical Lab Training at SIMS | Dehradun',
+  metaTitle: 'Clinical Postings & Lab Training at SIMS | Dehradun',
   metaDescription:
     'See how nursing labs, anatomy and physiology simulation, diagnostics, and supervised hospital rotations connect classroom learning with patient care.',
   publishedAt: '2026-10-30',

@@ -23,7 +23,7 @@ export function LaboratoriesPage() {
         { label: 'Laboratories' },
       ]}
       heroImage="/images/laboratories/pathology-lab-workstation-overview.webp"
-      heroImageAlt="Students conducting clinical diagnostics and practical training across laboratory workstations at Sushila Institute of Medical Sciences"
+      heroImageAlt="Students training across clinical diagnostic workstations at SIMS Dehradun"
       heroImageClassName="w-full h-full object-cover object-center"
       ctaTitle="Train where practice comes first"
       ctaText="Ask admissions about lab-based learning across nursing, paramedical, and physiotherapy programmes at SIMS Dehradun."

@@ -447,7 +447,7 @@ export const MSC_MICRO_VS_BIOCHEM_POST: ResourceGuidePost = {
   category: 'Physiotherapy & Paramedical',
   title:
     'M.Sc Medical Microbiology vs M.Sc Medical Biochemistry (2027–28): Eligibility & Diagnostic Career Guide',
-  metaTitle: 'M.Sc Medical Microbiology vs Biochemistry (2027–28 Careers)',
+  metaTitle: 'M.Sc Medical Microbiology vs Biochemistry (2027–28)',
   metaDescription:
     'Compare M.Sc Medical Microbiology vs M.Sc Medical Biochemistry for 2027–28: eligibility, diagnostic lab & research careers, syllabus & SIMS Dehradun.',
   publishedAt: '2026-12-02',
@@ -466,11 +466,11 @@ export const MSC_MICRO_VS_BIOCHEM_POST: ResourceGuidePost = {
   excerpt:
     'Compare 2-year M.Sc Medical Microbiology vs. M.Sc Medical Biochemistry for 2027–28: bachelor eligibility, lab instrumentation, NABL diagnostic vs. research careers, and training at SIMS Dehradun.',
   directAnswer:
-    'Choose M.Sc Medical Microbiology if you want to specialize in infectious pathogens—bacteriology, virology, immunology, and infection-control diagnostics. Choose M.Sc Medical Biochemistry if you prefer clinical chemistry, enzymology, metabolism, and automated biochemical/hormonal testing. Both are 2-year postgraduate degrees at SIMS Dehradun for eligible life-science and allied-health graduates.',
+    'Choose M.Sc Medical Microbiology if you want to study infectious pathogens, virology, and immunology. Choose M.Sc Medical Biochemistry if you prefer clinical chemistry, enzymes, and metabolic lab testing. Both are 2-year postgraduate degrees at SIMS Dehradun for eligible life-science and allied-health graduates.',
   keyTakeaways: {
     heading: 'Key Takeaways (2027–28)',
     summary:
-      'Both M.Sc Medical Microbiology and M.Sc Medical Biochemistry are 2-year postgraduate degrees at SIMS Dehradun leading to diagnostic laboratory, quality control, research, and academic careers. Microbiology centers on pathogens and immunology, while Biochemistry centers on clinical chemistry, enzymes, and metabolic diagnostics. Confirm 2027–28 eligibility and official fees directly with SIMS Admissions.',
+      'Both M.Sc Medical Microbiology and M.Sc Medical Biochemistry are 2-year degrees at SIMS Dehradun. Graduates work in diagnostic labs, quality control, research, and teaching. Microbiology focuses on pathogens and immunity, while Biochemistry focuses on clinical chemistry and metabolism. Confirm 2027–28 eligibility and fees directly with SIMS Admissions.',
     links: [
       { href: '/programs/msc-microbiology', label: 'M.Sc Medical Microbiology' },
       { href: '/programs/msc-medical-biochemistry', label: 'M.Sc Medical Biochemistry' },
@@ -478,9 +478,10 @@ export const MSC_MICRO_VS_BIOCHEM_POST: ResourceGuidePost = {
   },
   sections: [
     {
-      heading: 'M.Sc Medical Microbiology vs M.Sc Medical Biochemistry: Comparison Table',
+      heading: 'M.Sc Medical Microbiology vs Biochemistry: Comparison',
       paragraphs: [
-        'BMLT graduates and B.Sc life-science students frequently weigh M.Sc Medical Microbiology against M.Sc Medical Biochemistry because both degrees lead into hospital diagnostic laboratories, pharmaceutical quality roles, and academic teaching. The comparison table below highlights how their daily science, instrumentation, and career tracks differ.',
+        'BMLT and B.Sc life-science graduates often compare these two postgraduate degrees. Both lead to hospital diagnostic labs, pharmaceutical quality teams, and teaching roles.',
+        'The table below compares their core subjects, lab tools, and career paths.',
       ],
       table: {
         caption:
@@ -519,9 +520,13 @@ export const MSC_MICRO_VS_BIOCHEM_POST: ResourceGuidePost = {
     {
       heading: 'Career Scope After M.Sc Medical Microbiology',
       paragraphs: [
-        'M.Sc Medical Microbiology focuses on microorganisms that cause human disease and how laboratories detect, culture, and track them safely. At SIMS Dehradun, the two-year programme covers general and medical microbiology foundations, microbial genetics, molecular biology, immunology, applied microbiology concepts, and laboratory project work.',
-        'In clinical diagnostic settings, medical microbiologists handle specimen processing, selective media culturing, Gram and acid-fast staining, antimicrobial susceptibility testing, serological diagnostics, and biosafety compliance. Hospitals also depend on microbiology-trained specialists to support infection-control committees, monitor hospital-acquired infection trends, and validate sterilization cycles across surgical and critical-care units.',
-        'Beyond hospital walls, graduates build careers across pharmaceutical and biotechnology quality control and quality assurance (QC/QA) labs—performing sterility testing, environmental monitoring, and microbial limit assays—alongside clinical research support and academic teaching pathways (subject to applicable regulatory and university qualification rules).',
+        'M.Sc Medical Microbiology studies the microbes that cause human disease. At SIMS Dehradun, the 2-year course covers medical microbiology, microbial genetics, molecular biology, immunology, and applied lab projects.',
+        'Graduates build careers across three main areas:',
+      ],
+      bullets: [
+        'Clinical diagnostics: Handle specimen processing, selective media culturing, Gram and acid-fast staining, antimicrobial sensitivity testing, and serology under strict biosafety rules.',
+        'Hospital infection control: Monitor hospital-acquired infections and validate sterilization cycles for surgical and critical-care units.',
+        'Pharma QC/QA & academics: Run sterility testing, microbial limit assays, and environmental monitoring in pharma or biotech labs, or pursue research and teaching roles as per university norms.',
       ],
       links: [
         { href: '/programs/msc-microbiology', label: 'M.Sc Medical Microbiology Program' },
@@ -531,9 +536,13 @@ export const MSC_MICRO_VS_BIOCHEM_POST: ResourceGuidePost = {
     {
       heading: 'Career Scope After M.Sc Medical Biochemistry',
       paragraphs: [
-        'M.Sc Medical Biochemistry examines the chemical processes inside the human body—how enzymes, metabolic pathways, proteins, electrolytes, and hormones shift in health and disease. At SIMS Dehradun, the two-year degree builds strong command over metabolism, enzymology, clinical biochemistry and interpretation of laboratory findings, molecular biology foundations, diagnostic quality practices, and dissertation-oriented research.',
-        'Because biochemical tests make up a high volume of routine hospital and preventive health panels—such as liver function, renal profile, lipid markers, blood glucose regulation, cardiac enzymes, and endocrine assays—graduates pursue roles in hospital clinical biochemistry laboratories and large NABL-aligned diagnostic chains. Day-to-day responsibilities emphasise calibration verification, internal quality control, analytical troubleshooting, and accurate reporting support under laboratory leadership.',
-        'Outside routine diagnostics, graduates also explore specialised toxicology and metabolic screening support, pharmaceutical and life-science QC/QA units, research associate roles in biomedical projects, and medical or allied-health college faculty and PhD tracks as regulatory norms permit.',
+        'M.Sc Medical Biochemistry studies how enzymes, hormones, proteins, and electrolytes shift in health and disease. At SIMS Dehradun, the 2-year course trains you in metabolism, enzymology, clinical biochemistry, molecular biology, diagnostic quality control, and research projects.',
+        'Key career tracks after graduation include:',
+      ],
+      bullets: [
+        'Hospital & NABL diagnostic labs: Run high-volume panels such as liver function, renal profile, lipid markers, blood glucose, cardiac enzymes, and hormone assays.',
+        'Lab quality & calibration: Manage daily calibration checks, internal quality control, analyser troubleshooting, and accurate test reporting.',
+        'Specialized testing & research: Work in toxicology, metabolic screening, pharma/life-science QC/QA units, biomedical research, or PhD and faculty pathways per regulatory rules.',
       ],
       links: [
         {
@@ -546,8 +555,13 @@ export const MSC_MICRO_VS_BIOCHEM_POST: ResourceGuidePost = {
     {
       heading: 'Practical Lab Training & Postgraduate Environment at SIMS Dehradun',
       paragraphs: [
-        'Postgraduate diagnostic degrees depend heavily on regular bench time, instrument familiarity, and faculty mentorship rather than textbook memorisation alone. On the SIMS Dehradun campus at Sheeshambara (Chakrata Road, Dehradun – 248197), postgraduate life-science students study under HNBUMU-aligned academic structures with access to dedicated Microbiology, Biochemistry, and Pathology laboratories, library journals, and research-oriented project guidance.',
-        'Outstation postgraduate students from across Uttarakhand and neighbouring states can also confirm separate hostel accommodation, mess arrangements, and Dehradun bus connectivity during campus visits Monday to Saturday, 9 AM to 5 PM. Before enrolling, prospective M.Sc applicants should review the exact syllabus, dissertation expectations, and laboratory hours with the academic department and confirm the official 2027–28 fee structure directly with the SIMS Admissions Office via WhatsApp or the admissions page.',
+        'Postgraduate lab degrees depend on regular bench time and hands-on instrument training. At the SIMS campus in Sheeshambara (Chakrata Road, Dehradun – 248197), students follow HNBUMU-aligned academic structures.',
+        'You train in dedicated Microbiology, Biochemistry, and Pathology labs with library journals and project guidance.',
+      ],
+      bullets: [
+        'Campus visits & schedule: Visit Monday to Saturday, 9 AM to 5 PM, to inspect labs and review syllabus and dissertation hours with faculty.',
+        'Hostel & transport: Outstation students from Uttarakhand and nearby states can check separate boys’ and girls’ hostels, mess meals, and Dehradun bus routes.',
+        'Official 2027–28 fees: Confirm exact tuition and hostel fees directly with SIMS Admissions via WhatsApp or the admissions page.',
       ],
       links: [
         { href: '/admissions', label: '2027–28 Admissions & Process' },
@@ -557,13 +571,13 @@ export const MSC_MICRO_VS_BIOCHEM_POST: ResourceGuidePost = {
     {
       heading: 'Which Specialization Matches Your Undergraduate Background?',
       paragraphs: [
-        'Your undergraduate degree and the type of laboratory workflow you enjoy most usually point clearly toward one specialization:',
+        'Your undergraduate degree and preferred lab work usually make the choice clear:',
       ],
       bullets: [
-        'For BMLT graduates: Both tracks align well with diagnostic lab experience—choose Medical Microbiology if you preferred culture plates, Gram staining, serology, and infectious-disease work, or Medical Biochemistry if you preferred clinical chemistry panels, enzymology, and automated analyser quality control.',
-        'For B.Sc Microbiology / Biotechnology graduates: M.Sc Medical Microbiology offers the most natural continuation into clinical pathogens, immunology, and molecular diagnostics.',
-        'For B.Sc Biochemistry / Chemistry / CBZ graduates: M.Sc Medical Biochemistry leverages strong organic chemistry, metabolism, and quantitative analytical skills.',
-        'For teaching and PhD goals: Verify current UGC/university/medical-council faculty eligibility rules for your target institution type before finalizing your specialization.',
+        'BMLT graduates: Choose Medical Microbiology if you liked culture plates, Gram staining, and serology. Choose Medical Biochemistry if you liked clinical chemistry panels, enzymology, and analyser QC.',
+        'B.Sc Microbiology / Biotechnology graduates: M.Sc Medical Microbiology is the most direct path into clinical pathogens, immunology, and molecular tests.',
+        'B.Sc Biochemistry / Chemistry / CBZ graduates: M.Sc Medical Biochemistry builds on your organic chemistry, metabolism, and analytical skills.',
+        'Teaching & PhD goals: Always check current UGC, university, or medical-council faculty rules for your target college before choosing.',
       ],
     },
   ],
@@ -636,9 +650,9 @@ export const NURSING_COLLEGES_DEHRADUN_POST: ResourceGuidePost = {
   category: 'Nursing',
   title:
     'Nursing Colleges in Dehradun: Complete Guide to Courses, Approvals, and Clinical Training',
-  metaTitle: 'Nursing Colleges in Dehradun (2027–28): Courses, Approvals & Selection Guide',
+  metaTitle: 'Nursing Colleges in Dehradun (2027–28) | SIMS Guide',
   metaDescription:
-    'Compare nursing colleges in Dehradun for B.Sc Nursing, GNM, Post Basic & M.Sc Nursing. Verify HNBUMU affiliation, INC approval, labs & hospital exposure.',
+    'Compare nursing colleges in Dehradun for B.Sc Nursing, GNM, Post Basic & M.Sc. Verify HNBUMU affiliation, INC approval & clinical labs.',
   publishedAt: '2026-12-02',
   updatedAt: '2026-12-02',
   displayDateLabel: '02/12/26',
@@ -661,7 +675,7 @@ export const NURSING_COLLEGES_DEHRADUN_POST: ResourceGuidePost = {
     src: '/images/laboratories/nursing-foundation-lab-bed-making-skills.webp',
     width: 1024,
     height: 768,
-    alt: 'Nursing students practicing clinical bed-making and bedside skills in the SIMS Dehradun Nursing Foundation Lab',
+    alt: 'Nursing students practising bedside skills in the SIMS Nursing Foundation Lab',
   },
   enableAutoLinks: true,
   introParagraphs: [
@@ -794,10 +808,9 @@ export const BSC_NURSING_COLLEGES_DEHRADUN_POST: ResourceGuidePost = {
   category: 'Nursing',
   title:
     'B.Sc Nursing Colleges in Dehradun: Eligibility, Admission Process, and Clinical Training Guide',
-  metaTitle:
-    'B.Sc Nursing Colleges in Dehradun: Eligibility, HNBUMU Admission & Top Institutes',
+  metaTitle: 'B.Sc Nursing Colleges in Dehradun: 2027–28 Guide | SIMS',
   metaDescription:
-    'Explore B.Sc Nursing colleges in Dehradun for 2027–28. Check 10+2 PCB eligibility, HNBUMU entrance process, 8-semester clinical training & SIMS Dehradun details.',
+    'Explore B.Sc Nursing colleges in Dehradun (2027–28): 10+2 PCB eligibility, HNBUMU entrance exam, 8-semester clinical training & SIMS Dehradun overview.',
   publishedAt: '2026-12-02',
   updatedAt: '2026-12-02',
   displayDateLabel: '02/12/26',
@@ -988,7 +1001,7 @@ export const DEHRADUN_NURSING_COLLEGES_POST: ResourceGuidePost = {
   category: 'Campus & Student Life',
   title:
     'Dehradun Nursing Colleges: How to Evaluate Campus Locations, Labs, and Clinical Exposure',
-  metaTitle: 'Dehradun Nursing Colleges: Campus Locations, Clinical Exposure & Student Guide',
+  metaTitle: 'Dehradun Nursing Colleges: Labs & Clinical Guide | SIMS',
   metaDescription:
     'Relocating to study at Dehradun nursing colleges? Compare education corridors, hospital clinical tie-ups, lab standards & campus life before choosing.',
   publishedAt: '2026-12-02',
@@ -1140,9 +1153,9 @@ export const MEDICAL_COLLEGES_DEHRADUN_POST: ResourceGuidePost = {
   category: 'HNBUMU Exams & Counseling',
   title:
     'Medical Colleges in Dehradun: Complete Guide to MBBS, Nursing, and Allied Medical Sciences',
-  metaTitle: 'Medical Colleges in Dehradun: MBBS, Nursing & Allied Health Sciences Directory',
+  metaTitle: 'Medical Colleges in Dehradun: MBBS & Nursing Guide',
   metaDescription:
-    'Explore medical colleges in Dehradun across MBBS, Nursing & Paramedical sciences. Compare government, private MBBS & HNBUMU allied medical institutes.',
+    'Explore medical colleges in Dehradun across MBBS, Nursing & Paramedical sciences. Compare government, private & HNBUMU allied institutes.',
   publishedAt: '2026-12-02',
   updatedAt: '2026-12-02',
   displayDateLabel: '02/12/26',
@@ -1189,7 +1202,7 @@ export const MEDICAL_COLLEGES_DEHRADUN_POST: ResourceGuidePost = {
       ],
     },
     {
-      heading: '2. Nursing, Physiotherapy & Allied Medical Sciences Colleges in Dehradun',
+      heading: '2. Nursing, Physiotherapy & Allied Health Colleges in Dehradun',
       paragraphs: [
         'Modern hospitals rely on far more than physicians alone. Diagnostic imaging specialists, physiotherapists, surgical theatre technologists, audiologists, laboratory scientists, and registered nurses form the clinical backbone of every hospital—and many of these degrees do not require a NEET-UG MBBS cutoff.',
         'Key institutions in Dehradun specializing in allied medical sciences and nursing include:',
@@ -1319,9 +1332,9 @@ export const DEHRADUN_MEDICAL_COLLEGE_POST: ResourceGuidePost = {
   category: 'HNBUMU Exams & Counseling',
   title:
     'Dehradun Medical College Guide: Navigating MBBS Admissions and Non-NEET Medical Science Degrees',
-  metaTitle: 'Dehradun Medical College Admissions: NEET MBBS vs. Medical Science Careers',
+  metaTitle: 'Dehradun Medical College: MBBS vs Allied Degrees | SIMS',
   metaDescription:
-    'Searching for Dehradun medical college options? Learn the difference between Doon Medical College MBBS and HNBUMU medical science degrees (BPT, BMLT, BMRIT, Nursing).',
+    'Compare Dehradun medical college paths: Doon Medical College MBBS vs HNBUMU allied degrees (B.Sc Nursing, BPT, BMLT, BMRIT) for 2027–28 admissions.',
   publishedAt: '2026-12-02',
   updatedAt: '2026-12-02',
   displayDateLabel: '02/12/26',
@@ -1344,7 +1357,7 @@ export const DEHRADUN_MEDICAL_COLLEGE_POST: ResourceGuidePost = {
     src: '/images/laboratories/pathology-lab-workstation-overview.webp',
     width: 1024,
     height: 768,
-    alt: 'Diagnostic laboratory workstations in the SIMS Dehradun Pathology Lab for allied medical science training',
+    alt: 'Diagnostic lab workstations in the SIMS Dehradun Pathology Lab',
   },
   enableAutoLinks: true,
   introParagraphs: [
@@ -1359,7 +1372,7 @@ export const DEHRADUN_MEDICAL_COLLEGE_POST: ResourceGuidePost = {
       ],
     },
     {
-      heading: 'High-Growth Medical Science Degrees in Dehradun (Without Waiting Years for MBBS)',
+      heading: 'High-Growth Medical Science Degrees Without Waiting for MBBS',
       paragraphs: [
         'If you love clinical medicine, diagnostics, patient rehabilitation, or surgical support—and want to start your healthcare career immediately after 10+2 PCB—HNBUMU-affiliated medical science colleges offer specialized clinical degrees with strong hospital placement demand:',
       ],
@@ -1374,7 +1387,7 @@ export const DEHRADUN_MEDICAL_COLLEGE_POST: ResourceGuidePost = {
       ],
     },
     {
-      heading: 'How Sushila Institute of Medical Sciences (SIMS) Bridges Clinical Education',
+      heading: 'How SIMS Dehradun Bridges Clinical Medical Education',
       paragraphs: [
         'Located in Dehradun and affiliated with HNBUMU, Sushila Institute of Medical Sciences (SIMS) delivers all of the specialized allied medical science degrees above alongside its full Nursing school. Students train inside purpose-built Anatomy, Pathology, Biochemistry, Microbiology, Radiology, and Nursing laboratories before stepping into live hospital internships across partnered healthcare centers.',
       ],

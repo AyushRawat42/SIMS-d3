@@ -112,7 +112,7 @@ export function VisionMissionPage() {
                 <div className="mx-auto max-w-[380px] lg:max-w-none lg:mr-auto lg:ml-0 overflow-hidden rounded-2xl border border-white/15 bg-white/5 shadow-sm aspect-[395/486]">
                   <OptimizedImage
                     image={mission_skills_lab}
-                    alt="SIMS instructor demonstrating clinical skills training with a medical mannequin in the nursing skills lab"
+                    alt="SIMS instructor demonstrating clinical skills on a mannequin in the skills lab"
                     sizes={portraitSizes}
                     className="w-full h-full object-cover object-[center_20%]"
                   />

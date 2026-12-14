@@ -916,7 +916,7 @@ export const CAMPUS_TOUR_POST: CampusTourPost = {
   ],
   title:
     'Inside SIMS Dehradun: Campus Tour, Nursing & Paramedical Labs & Hostel Facilities',
-  metaTitle: 'SIMS Dehradun Campus, Labs & Hostel Tour | HNBUMU Approved',
+  metaTitle: 'SIMS Dehradun Campus, Labs & Hostel Tour (2027–28)',
   metaDescription:
     "Explore SIMS Dehradun's Selaqui campus: 25+ nursing & paramedical labs, clinical simulation rooms, library, hostels & transport for 2027–28 applicants.",
   publishedAt: '2026-09-09',
@@ -1207,9 +1207,9 @@ export const NURSING_UPGRADE_POST: NursingUpgradePost = {
   ],
   title:
     'Post Basic B.Sc Nursing vs M.Sc Nursing (2027–28): Eligibility, Duration & Career Growth',
-  metaTitle: 'Post Basic B.Sc Nursing vs M.Sc Nursing (2027 Career Guide)',
+  metaTitle: 'Post Basic B.Sc vs M.Sc Nursing (2027–28 Career Guide)',
   metaDescription:
-    'GNM or B.Sc Nursing graduate? Compare Post Basic B.Sc Nursing vs M.Sc Nursing for 2027–28: eligibility, duration, HNBUMU admission, salary & hospital roles.',
+    'Compare Post Basic B.Sc Nursing vs M.Sc Nursing (2027–28): eligibility for GNM/B.Sc grads, duration, HNBUMU admission & clinical career roles.',
   publishedAt: '2026-09-09',
   updatedAt: '2026-09-09',
   author: 'SIMS Academic Guidance',

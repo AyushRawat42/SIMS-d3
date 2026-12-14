@@ -1,6 +1,8 @@
 import { lazy, Suspense, useState } from 'react';
 import { Link, useParams } from 'wouter';
-import { CheckCircle2, Clock, GraduationCap, BookOpen, Briefcase, Target } from 'lucide-react';
+import { getLabById, type LabDetail } from '@/lib/labs';
+import { facilitiesLabPath } from '@/lib/facilities-nav';
+import { CheckCircle2, Clock, GraduationCap, BookOpen, Briefcase, Target, FlaskConical, ArrowRight } from 'lucide-react';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { ContactModal } from '@/components/ContactModal';
@@ -35,6 +37,56 @@ const BrochureModal = lazy(() =>
 const sectionPad = 'py-14 md:py-16 lg:py-20';
 const containerPad = 'container mx-auto px-4 md:px-6';
 
+const PROGRAM_LAB_IDS: Partial<Record<string, string[]>> = {
+  'bsc-nursing': [
+    'nursing-foundation-lab',
+    'pre-clinical-sciences-lab',
+    'physiology-lab',
+    'biochemistry-lab',
+    'obstetrics-gynaecology-nursing-lab',
+    'paediatrics-child-health-nursing-lab',
+    'nutrition-dietetics-lab',
+  ],
+  gnm: [
+    'nursing-foundation-lab',
+    'pre-clinical-sciences-lab',
+    'obstetrics-gynaecology-nursing-lab',
+    'paediatrics-child-health-nursing-lab',
+    'nutrition-dietetics-lab',
+  ],
+  'post-basic-bsc-nursing': [
+    'advanced-nursing-skills-lab',
+    'obstetrics-gynaecology-nursing-lab',
+    'community-health-nursing-lab',
+  ],
+  'msc-nursing': [
+    'advanced-nursing-skills-lab',
+    'obstetrics-gynaecology-nursing-lab',
+    'paediatrics-child-health-nursing-lab',
+    'clinical-research-lab',
+  ],
+  bpt: [
+    'physiotherapy-rehabilitation-center',
+    'pre-clinical-sciences-lab',
+    'physiology-lab',
+    'exercise-therapy-lab',
+  ],
+  bmlt: [
+    'medical-laboratory-technology-lab',
+    'biochemistry-lab',
+    'physiology-lab',
+    'pathology-lab',
+  ],
+  'msc-medical-biochemistry': [
+    'biochemistry-lab',
+    'pathology-lab',
+    'clinical-research-lab',
+  ],
+  bmrit: ['radiology-imaging-technology-lab', 'anatomy-lab'],
+  bott: ['operation-theater-technology-lab', 'anatomy-lab'],
+  'msc-microbiology': ['microbiology-lab', 'clinical-research-lab'],
+};
+
 function HighlightIcon({ label }: { label: string }) {
   if (label === 'Duration') return <Clock className="w-5 h-5" />;
   if (label === 'Level') return <GraduationCap className="w-5 h-5" />;
@@ -51,6 +103,9 @@ function ProgramContent({ program }: { program: Program }) {
     PROGRAM_CATEGORIES.find((c) => c.id === program.category)?.label ?? 'Programs';
   const faqs = getCourseFaqs(program.slug);
   const currentPath = programPath(program.slug);
+  const practicalLabs = (PROGRAM_LAB_IDS[program.slug] ?? [])
+    .map((id) => getLabById(id))
+    .filter((lab): lab is LabDetail => Boolean(lab));
 
   useSeoEntry(getSeoEntry(`/programs/${program.slug}`) ?? programSeo(program));
   usePreloadHeroImage(program.image);
@@ -344,6 +399,41 @@ function ProgramContent({ program }: { program: Program }) {
           </div>
         </div>
       </section>
+
+      {practicalLabs.length > 0 ? (
+        <section className={`${sectionPad} bg-sims-bg border-t border-sims-border/60`}>
+          <div className={containerPad}>
+            <SectionHeading
+              title="Dedicated Practical Labs"
+              subtitle={`Hands-on campus laboratories supporting ${program.shortName} students before and alongside hospital postings.`}
+              className="mb-8 md:mb-10"
+            />
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+              {practicalLabs.map((lab) => (
+                <Link
+                  key={lab.id}
+                  href={facilitiesLabPath(lab.id)}
+                  className="group rounded-2xl border border-sims-border bg-white p-5 md:p-6 shadow-sm hover:shadow-md hover:border-sims-primary/25 transition-all flex flex-col h-full"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-sims-surface flex items-center justify-center text-sims-primary-2 mb-3.5">
+                    <FlaskConical className="w-5 h-5" aria-hidden="true" />
+                  </div>
+                  <h3 className="font-bold text-sims-primary text-lg mb-2 leading-snug group-hover:text-sims-primary-2 transition-colors">
+                    {lab.title}
+                  </h3>
+                  <p className="text-sm text-sims-text-muted leading-relaxed mb-4 flex-1">
+                    {lab.shortDescription}
+                  </p>
+                  <span className="inline-flex items-center text-sm font-semibold text-sims-primary-2 group-hover:text-sims-primary transition-colors">
+                    Explore lab details
+                    <ArrowRight className="w-4 h-4 ml-1.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <TrustSignals courseSlug={program.slug} variant="proof" />
 

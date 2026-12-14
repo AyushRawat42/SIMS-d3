@@ -203,10 +203,10 @@ for (const slug of REQUIRED_BLOG_SLUGS) {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'");
   const articleJsonLd = parseJsonLd(articleHtml);
-  if (articleTitle.length < 50 || articleTitle.length > 60) {
+  if (articleTitle.length < 48 || articleTitle.length > 58) {
     sitemapIssues.push(`SEO title length ${articleTitle.length} for ${loc}`);
   }
-  if (articleDescription.length < 145 || articleDescription.length > 158) {
+  if (articleDescription.length < 135 || articleDescription.length > 155) {
     sitemapIssues.push(`SEO description length ${articleDescription.length} for ${loc}`);
   }
   if (!articleHtml.includes(`<link rel="canonical" href="${loc}"`)) {

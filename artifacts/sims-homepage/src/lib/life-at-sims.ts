@@ -27,7 +27,7 @@ export const LIFE_PAGE = {
   subtitle:
     'Classroom focus, cultural energy, community service, and campus friendships — student life built around healthcare learning.',
   metaDescription:
-    'Explore life at Sushila Institute of Medical Sciences (SIMS), Dehradun — cultural events, community outreach, workshops, campus activities, and student experience.',
+    'Experience student life at SIMS Dehradun — cultural fests, clinical workshops, community health camps, and vibrant campus activities in Uttarakhand.',
   intro: [
     'At SIMS, student life is shaped by more than lectures and labs. Official campus programmes encourage leadership, creativity, cultural awareness, community service, and personal wellness alongside nursing and allied health studies.',
     'From health camps and blood donation drives to workshops, cultural gatherings, and milestone celebrations like fresher’s and farewell functions, activities are woven into the academic year so students can participate, collaborate, and grow.',

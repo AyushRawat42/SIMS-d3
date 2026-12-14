@@ -20,7 +20,7 @@ export function TransportPage() {
         { label: 'Transport' },
       ]}
       heroImage={transport_bus_students}
-      heroImageAlt="Four SIMS students in uniform posing in front of a yellow Sushila Institute of Medical Sciences transport bus"
+      heroImageAlt="Four SIMS students in uniform posing beside a yellow campus transport bus"
       ctaTitle="Ask about SIMS bus routes"
       ctaText="Contact admissions for Medical College Transport Facility details, route coverage in Dehradun, and current schedule guidance."
     >
@@ -70,7 +70,7 @@ export function TransportPage() {
           <div className="mx-auto mb-8 md:mb-10 w-full max-w-5xl overflow-hidden rounded-2xl border border-sims-border bg-white shadow-sm aspect-[880/388]">
             <OptimizedImage
               image={transport_route_coverage_map}
-              alt="SIMS route coverage map across Dehradun — including Sahastradhara, Vikas Nagar, Prem Nagar, Clock Tower, Raipur, and Patelnagar ISBT"
+              alt="SIMS Dehradun bus route map covering Sahastradhara, Vikas Nagar, Prem Nagar, ISBT"
               sizes="(max-width: 1023px) 100vw, 1024px"
               className="w-full h-full object-contain object-center"
             />

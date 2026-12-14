@@ -84,9 +84,9 @@ export function Footer() {
 
           {/* Column 2: Important Links */}
           <div>
-            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <p className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Important Links
-            </h2>
+            </p>
             <ul className="flex flex-col gap-1">
               {SITE_CONTENT.footer.links.map((link) => {
                 const href =
@@ -109,9 +109,9 @@ export function Footer() {
 
           {/* Column 3: Blog / Articles */}
           <div>
-            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <p className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Blog / Articles
-            </h2>
+            </p>
             <ul className="flex flex-col gap-1">
               {SITE_CONTENT.footer.blogLinks
                 .filter((item) => isPublicSiteHref(item.href))
@@ -123,9 +123,9 @@ export function Footer() {
 
           {/* Column 4: Courses */}
           <div>
-            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <p className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Our Courses
-            </h2>
+            </p>
             <ul className="flex flex-col gap-1">
               {SITE_CONTENT.footer.courses.map((course) => (
                 <FooterLink
@@ -139,9 +139,9 @@ export function Footer() {
 
           {/* Column 5: Contact */}
           <div>
-            <h2 className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
+            <p className="text-base font-bold font-display mb-4 text-white border-b border-white/10 pb-3">
               Contact Us
-            </h2>
+            </p>
             <div className="flex flex-col gap-2 text-sm text-sims-border">
               <div className="flex items-start gap-3">
                 <Phone className="w-5 h-5 flex-shrink-0 text-amber-400 mt-2.5" aria-hidden="true" />

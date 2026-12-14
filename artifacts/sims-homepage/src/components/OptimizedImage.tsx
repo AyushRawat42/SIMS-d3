@@ -64,8 +64,8 @@ export function OptimizedImage({
           src={targetImage}
           alt={alt}
           sizes={sizes}
-          width={fill ? undefined : (width ?? 1024)}
-          height={fill ? undefined : (height ?? 768)}
+          width={width ?? 1024}
+          height={height ?? 768}
           className={className}
           style={{ ...fillStyle, ...style }}
           loading={loading ?? (priority ? 'eager' : 'lazy')}
@@ -84,8 +84,8 @@ export function OptimizedImage({
       src={src}
       srcSet={useFull ? undefined : targetImage.srcSet}
       sizes={useFull ? undefined : sizes}
-      width={fill ? undefined : (width ?? targetImage.width)}
-      height={fill ? undefined : (height ?? targetImage.height)}
+      width={width ?? targetImage.width}
+      height={height ?? targetImage.height}
       alt={alt}
       className={className}
       style={{ ...fillStyle, ...style }}

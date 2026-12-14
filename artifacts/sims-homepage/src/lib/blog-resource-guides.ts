@@ -8,7 +8,7 @@ export const HNBUMU_COUNSELING_POST: ResourceGuidePost = {
   title: 'HNBUMU Nursing & Paramedical Counselling 2027–28: Complete Uttarakhand Portal Guide',
   metaTitle: 'HNBUMU Nursing & Paramedical Counselling 2027–28 Guide',
   metaDescription:
-    'Step-by-step HNBUMU 2027–28 counselling guide for Uttarakhand B.Sc Nursing, GNM, BPT & BMLT: portal registration, choice filling, seat allotment & documents.',
+    'Step-by-step HNBUMU 2027–28 counselling guide for B.Sc Nursing, GNM, BPT & BMLT: portal registration, choice filling, seat allotment & documents.',
   publishedAt: '2026-10-09',
   updatedAt: '2026-10-09',
   author: 'SIMS Admissions',
@@ -163,7 +163,7 @@ export const COURSE_COMPARE_POST: ResourceGuidePost = {
     'B.Sc Nursing vs GNM vs BPT: Scope, Duration, and Salary After 12th PCB in Uttarakhand',
   metaTitle: 'B.Sc Nursing vs GNM vs BPT Scope & Salary | SIMS Dehradun',
   metaDescription:
-    'Compare B.Sc Nursing, GNM, and BPT after 12th PCB: duration, eligibility, hospital scope, higher studies, and what SIMS Dehradun actually publishes on pay.',
+    'Compare B.Sc Nursing, GNM, and BPT after 12th PCB: duration, eligibility, hospital scope & higher studies in Uttarakhand by SIMS Dehradun.',
   publishedAt: '2026-10-09',
   updatedAt: '2026-10-09',
   author: 'SIMS Admissions',
@@ -305,7 +305,7 @@ export const BSC_VS_GNM_POST: ResourceGuidePost = {
   title: 'B.Sc Nursing vs GNM: Salary, Scope & Eligibility in Uttarakhand',
   metaTitle: 'B.Sc Nursing vs GNM: Salary, Scope & Eligibility | SIMS',
   metaDescription:
-    'Compare B.Sc Nursing and GNM in Uttarakhand: 4 years vs 3 years, 10+2 PCB eligibility, INC approval, and hospital jobs. SIMS does not publish a starting salary.',
+    'Compare B.Sc Nursing vs GNM in Uttarakhand: 4 vs 3 years, 10+2 PCB eligibility, INC approval & hospital roles. Clear 2027–28 guide by SIMS Dehradun.',
   publishedAt: '2026-10-09',
   updatedAt: '2026-10-09',
   author: 'SIMS Admissions',
@@ -478,7 +478,7 @@ export const PARAMEDICAL_CAREER_POST: ResourceGuidePost = {
     'Best Private BMLT & Radiology (BMRIT) Colleges & Career Scope in Uttarakhand (2027–28)',
   metaTitle: 'Best BMLT & Radiology Colleges in Uttarakhand (2027 Scope)',
   metaDescription:
-    'Looking for private BMLT or Radiology (BMRIT) colleges in Uttarakhand? Compare 2027–28 eligibility, lab training, hospital jobs & career scope after 12th PCB.',
+    'Compare private BMLT & Radiology (BMRIT) colleges in Uttarakhand (2027–28): 12th PCB eligibility, lab training, hospital roles & career growth.',
   publishedAt: '2026-10-20',
   updatedAt: '2026-10-20',
   author: 'SIMS Admissions',

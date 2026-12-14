@@ -19,9 +19,9 @@ export const HOSTEL_PAGE = {
   title: 'Hostel Facilities at SIMS',
   subtitle:
     'Safe, secure, and centrally located student accommodation for boys and girls at Sushila Institute of Medical Sciences, Dehradun.',
-  metaTitle: 'Medical College Hostel Dehradun | SIMS Student Accommodation',
+  metaTitle: 'SIMS Dehradun Hostel | Boys & Girls Accommodation',
   metaDescription:
-    'SIMS student accommodation in Dehradun — safe boys and girls hostels, hygienic canteen meals, 24x7 CCTV surveillance, and trained security for medical college students.',
+    'Safe boys & girls hostels at SIMS Dehradun with hygienic canteen meals, 24x7 CCTV surveillance, and trained security for nursing & paramedical students.',
   intro: [
     'Choosing a medical or nursing college also means choosing a place to live and study. SIMS provides separate, comfortable hostel facilities for boys and girls within a secure campus environment in Dehradun — designed to support focused academic routines and everyday student wellbeing.',
     'From furnished rooms and hygienic dining to round-the-clock surveillance and trained security staff, residential life at SIMS is planned so students can concentrate on clinical learning with peace of mind for families.',
@@ -87,9 +87,9 @@ export const TRANSPORT_PAGE = {
   title: 'Transport Facility at SIMS',
   subtitle:
     'College bus services across Dehradun with safety-first operations, fixed schedules, and affordable student options.',
-  metaTitle: 'Medical College Transport Facility Dehradun | SIMS Bus Routes',
+  metaTitle: 'SIMS Dehradun Bus Routes & College Transport',
   metaDescription:
-    'SIMS bus routes in Dehradun — Sahastradhara, Vikas Nagar, Prem Nagar, Clock Tower, ISBT and more. GPS-enabled college transport with trained drivers and safety systems.',
+    'SIMS Dehradun GPS-enabled bus routes covering Sahastradhara, Vikas Nagar, Prem Nagar, Clock Tower, ISBT & more with trained drivers and safety systems.',
   intro: [
     'Reliable transport keeps academic life predictable. SIMS operates student and staff transport across Dehradun so day scholars can reach campus on time for lectures, labs, and clinical schedules without depending on irregular local options.',
     'The institute prioritises a modern, spacious bus fleet with GPS tracking, trained drivers, speed governors, fire extinguishers, and first-aid readiness — safety systems families expect from a medical college transport facility in Dehradun.',
@@ -137,7 +137,7 @@ export const TRANSPORT_PAGE = {
 export const TRANSPORT_GALLERY: { src: ResponsiveImage; alt: string }[] = [
   {
     src: transport_bus_students,
-    alt: 'Four SIMS students in uniform posing in front of a yellow Sushila Institute of Medical Sciences transport bus',
+    alt: 'Four SIMS students in uniform posing beside a yellow campus transport bus',
   },
   {
     src: transport_bus_boarding_queue,
@@ -145,7 +145,7 @@ export const TRANSPORT_GALLERY: { src: ResponsiveImage; alt: string }[] = [
   },
   {
     src: transport_bus_student_boarding,
-    alt: 'A SIMS student in uniform smiling while boarding a yellow Sushila Institute of Medical Sciences bus',
+    alt: 'SIMS student in uniform smiling while boarding a yellow campus bus',
   },
 ];
 
@@ -153,9 +153,9 @@ export const MORE_FACILITIES_PAGE = {
   title: 'More Campus Facilities',
   subtitle:
     'Library, conference rooms, common rooms, medical room, AV auditorium, and multipurpose hall supporting academic and campus life at SIMS.',
-  metaTitle: 'Campus Facilities at SIMS Dehradun | Library, Auditorium & Student Spaces',
+  metaTitle: 'Campus Facilities at SIMS Dehradun | Library & Halls',
   metaDescription:
-    'Explore more facilities at SIMS Dehradun — library and resource centre, conference rooms, common rooms, medical room, AV auditorium, and multipurpose hall.',
+    'Explore SIMS Dehradun campus facilities — library and resource centre, conference rooms, common rooms, medical room, AV auditorium & hall.',
   intro: [
     'Beyond laboratories and hostels, a healthcare campus needs shared academic and student-life spaces. SIMS maintains facilities that support quiet study, group learning, events, first-aid readiness, and everyday student interaction.',
     'These spaces complement classroom teaching and clinical preparation — helping students revise, present, collaborate, and participate in institutional activities throughout the year.',
@@ -215,7 +215,7 @@ export const MORE_FACILITIES: MoreFacilityItem[] = [
     ],
     image: sims_campus_lobby,
     imageAlt:
-      'SIMS campus lobby and common area with seating space, reception counter, and open indoor gathering room',
+      'SIMS campus lobby and common area with seating and reception counter',
   },
   {
     id: 'medical-room',
@@ -230,7 +230,7 @@ export const MORE_FACILITIES: MoreFacilityItem[] = [
     ],
     image: lab_nursing_bedside_assessment,
     imageAlt:
-      'SIMS students practising bedside assessment in the campus medical room, with a hospital bed, trolley, and CPR guide',
+      'SIMS students practising bedside assessment in the campus medical room',
   },
   {
     id: 'av-auditorium',
@@ -245,7 +245,7 @@ export const MORE_FACILITIES: MoreFacilityItem[] = [
     ],
     image: facility_av_auditorium_lecture,
     imageAlt:
-      'A speaker presenting on epidemiology at the SIMS AV auditorium podium with a projection screen behind her',
+      'Speaker presenting at the SIMS AV auditorium podium with a projection screen',
   },
   {
     id: 'multipurpose-hall',

@@ -92,7 +92,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals, community, higher studies' },
     ],
     metaDescription:
-      'Study 4-year B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). Check 2027–28 eligibility, clinical hospital postings, syllabus & apply via WhatsApp.',
+      'Study 4-year B.Sc Nursing at SIMS Dehradun (HNBUMU & INC approved). Check 2027–28 eligibility, hospital postings, syllabus & apply online.',
     image: DSC00007,
     imageAlt:
       'Instructor in a white lab coat guiding SIMS students during a classroom session for B.Sc Nursing.',
@@ -182,7 +182,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals & community care' },
     ],
     metaDescription:
-      '3-year GNM diploma at SIMS Dehradun with hospital training & midwifery labs. INC & HNBUMU aligned program after 10+2. Enquire for 2027–28 admissions.',
+      '3-year GNM diploma at SIMS Dehradun with hospital training & midwifery labs. INC & HNBUMU aligned program after 10+2. Apply for 2027–28.',
     image: DSC00066,
     imageAlt:
       'GNM nursing students in white uniforms attending a theory class at SIMS.',
@@ -274,7 +274,7 @@ export const PROGRAMS: Program[] = [
       '4.5-year BPT + 6-month internship at SIMS Dehradun. HNBUMU-affiliated physiotherapy college with rehab labs for 12th PCB students. Apply 2027–28.',
     image: DSC00365,
     imageAlt:
-      'SIMS students examining anatomical bone and organ models during physiotherapy-related practical learning.',
+      'SIMS students studying anatomical bone and organ models in physiotherapy lab',
   },
   {
     slug: 'bmlt',
@@ -316,7 +316,7 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals, labs, research' },
     ],
     metaDescription:
-      'Pursue 3-year BMLT at SIMS Dehradun with pathology, microbiology & phlebotomy labs. HNBUMU-affiliated program for 12th PCB students. Apply for 2027–28.',
+      'Pursue 3-year BMLT at SIMS Dehradun with pathology, microbiology & phlebotomy labs. HNBUMU-affiliated degree for 12th PCB students.',
     image: DSC00503,
     imageAlt:
       'SIMS students in lab coats measuring and mixing liquids during a medical laboratory practical.',
@@ -360,10 +360,10 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals & imaging centres' },
     ],
     metaDescription:
-      'Enroll in B.Sc Medical Radiology & Imaging Technology (BMRIT) at SIMS Dehradun. Hands-on X-ray, CT & imaging lab training under HNBUMU. Apply for 2027–28.',
+      'Enroll in BMRIT (Radiology & Imaging) at SIMS Dehradun. Hands-on X-ray, CT & imaging lab training under HNBUMU. Apply for 2027–28.',
     image: DSC00050,
     imageAlt:
-      'SIMS instructor teaching medical theory at a whiteboard during an imaging and healthcare sciences class.',
+      'SIMS instructor teaching medical imaging theory at a classroom whiteboard',
   },
   {
     slug: 'b-optometry',
@@ -450,10 +450,10 @@ export const PROGRAMS: Program[] = [
       { label: 'Career Pathways', value: 'Hospitals & trauma centres' },
     ],
     metaDescription:
-      'Study BOTT (Bachelor of Operation Theatre Technology) at SIMS Dehradun. Surgical suite, anesthesia & OT clinical training under HNBUMU. Apply 2027–28.',
+      'Study BOTT (Operation Theatre Technology) at SIMS Dehradun. Surgical suite, anesthesia & OT clinical training under HNBUMU. Apply 2027–28.',
     image: DSC00287,
     imageAlt:
-      'SIMS students in white lab coats practicing a clinical procedure during hands-on OT-related training.',
+      'SIMS students in lab coats practising clinical procedures in OT training',
   },
   {
     slug: 'msc-microbiology',
@@ -549,7 +549,7 @@ export const PROGRAMS: Program[] = [
       '2-year M.Sc Medical Biochemistry at SIMS Dehradun, Uttarakhand. Clinical biochemistry, enzymology & lab diagnostics training. Apply for 2027–28.',
     image: DSC00447,
     imageAlt:
-      'SIMS students studying anatomical models and medical charts in a bright life sciences laboratory classroom.',
+      'SIMS students examining anatomical models and charts in life sciences lab',
   },
   {
     slug: 'baslp',
@@ -594,7 +594,7 @@ export const PROGRAMS: Program[] = [
       '4-year BASLP at SIMS Dehradun, Uttarakhand. Audiology & speech-language pathology training with clinical rehab exposure. Enquire for 2027–28 intake.',
     image: DSC00051,
     imageAlt:
-      'SIMS students in formal uniforms collaborating around a study table in a classroom with audio-aids teaching materials.',
+      'SIMS students in uniform collaborating in a classroom with audio-aids materials',
   },
 ];
 
