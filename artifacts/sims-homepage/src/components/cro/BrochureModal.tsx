@@ -7,7 +7,7 @@ import {
 } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { PROGRAMS } from '@/lib/programs';
-import { trackAdmissionFormSubmit } from '@/lib/analytics/trackLead';
+import { trackAdmissionLead } from '@/lib/gtm';
 import { brochureWhatsAppHref } from '@/lib/lead-tracking';
 
 const fieldClassName =
@@ -26,13 +26,19 @@ export function BrochureModal({
   const [phone, setPhone] = React.useState('');
   const [course, setCourse] = React.useState(defaultCourse);
   const [error, setError] = React.useState<string | null>(null);
+  const submittedRef = React.useRef(false);
 
   React.useEffect(() => {
-    if (isOpen) setCourse(defaultCourse);
+    if (isOpen) {
+      setCourse(defaultCourse);
+      submittedRef.current = false;
+    }
   }, [isOpen, defaultCourse]);
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (submittedRef.current) return;
+
     const trimmedName = name.trim();
     const digits = phone.replace(/\D/g, '');
     const local = digits.length > 10 ? digits.slice(-10) : digits;
@@ -50,8 +56,9 @@ export function BrochureModal({
       return;
     }
 
+    submittedRef.current = true;
     setError(null);
-    trackAdmissionFormSubmit({ formType: 'brochure_download', selectedCourse: course });
+    trackAdmissionLead({ course, phone: local });
     const href = brochureWhatsAppHref({
       name: trimmedName,
       phone: local,

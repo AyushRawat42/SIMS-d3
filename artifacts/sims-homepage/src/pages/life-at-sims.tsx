@@ -28,6 +28,7 @@ import { Image } from '@/components/OptimizedImage';
 import { usePreloadHeroImage } from '@/hooks/usePreloadHeroImage';
 import { usePageSeo } from '@/lib/seo';
 import { LIFE_HERO } from '@/lib/life-at-sims';
+import { WHATSAPP_CONTACT } from '@/lib/site-content';
 
 const WHATSAPP_TOUR_URL =
   'https://wa.me/919759761244?text=Hello%20SIMS%20Admissions%2C%20I%20would%20like%20to%20book%20a%20campus%20tour%20at%20Selaqui%2C%20Dehradun.';
@@ -846,7 +847,10 @@ export function LifeAtSimsPage() {
               </div>
 
               <p className="mt-6 text-xs text-white/60">
-                Chakrata Road, Selaqui, Dehradun, Uttarakhand • Admissions Helpline: +91 9759761244
+                Chakrata Road, Selaqui, Dehradun, Uttarakhand • Admissions Helpline:{' '}
+                <a href={WHATSAPP_CONTACT.tel} className="underline hover:text-white transition-colors">
+                  {WHATSAPP_CONTACT.display}
+                </a>
               </p>
               <Link
                 href="/facilities"

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'wouter';
 import {
   Phone,
@@ -19,7 +19,7 @@ import { SectionHeading } from '@/components/Shared';
 import { SocialFeedGrid } from '@/components/SocialFeedGrid';
 import { OfficialVerificationNotice } from '@/components/OfficialVerificationNotice';
 import { Button } from '@/components/ui/button';
-import { trackAdmissionFormSubmit } from '@/lib/analytics/trackLead';
+import { trackAdmissionLead } from '@/lib/gtm';
 import { usePageSeo } from '@/lib/seo';
 import { SITE_CONTENT } from '@/lib/site-content';
 import {
@@ -41,6 +41,7 @@ export function ContactPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const submittingRef = useRef(false);
 
   usePageSeo('/contact-us');
 
@@ -54,8 +55,7 @@ export function ContactPage() {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    setSubmitError(null);
+    if (submittingRef.current) return;
 
     const form = e.currentTarget;
     const formData = new FormData(form);
@@ -67,9 +67,12 @@ export function ContactPage() {
 
     if (!fullName || !phone || !course) {
       setSubmitError('Please fill in all required fields.');
-      setIsSubmitting(false);
       return;
     }
+
+    submittingRef.current = true;
+    setIsSubmitting(true);
+    setSubmitError(null);
 
     // Existing admissions API accepts courseInterested (max 200). Append message when present.
     const courseInterested = message
@@ -100,12 +103,13 @@ export function ContactPage() {
         throw new Error(errMessage);
       }
 
+      trackAdmissionLead({ course, email, phone });
       setIsSuccess(true);
-      trackAdmissionFormSubmit({ formType: 'contact_inquiry', selectedCourse: course });
       form.reset();
     } catch (err) {
       setSubmitError(err instanceof Error ? err.message : 'Submission failed. Please try again.');
     } finally {
+      submittingRef.current = false;
       setIsSubmitting(false);
     }
   };

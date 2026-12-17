@@ -6,7 +6,7 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 import { Button } from '@/components/ui/button';
-import { trackAdmissionFormSubmit } from '@/lib/analytics/trackLead';
+import { trackAdmissionLead } from '@/lib/gtm';
 import { SITE_CONTENT } from '@/lib/site-content';
 import { CheckCircle2, Loader2 } from 'lucide-react';
 
@@ -17,11 +17,11 @@ export function ContactModal({ isOpen, onOpenChange }: { isOpen: boolean, onOpen
   const [isSubmitting, setIsSubmitting] = React.useState(false);
   const [isSuccess, setIsSuccess] = React.useState(false);
   const [submitError, setSubmitError] = React.useState<string | null>(null);
+  const submittingRef = React.useRef(false);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    setSubmitError(null);
+    if (submittingRef.current) return;
 
     const form = e.currentTarget;
     const formData = new FormData(form);
@@ -34,9 +34,12 @@ export function ContactModal({ isOpen, onOpenChange }: { isOpen: boolean, onOpen
 
     if (!payload.fullName || !payload.email || !payload.phone || !payload.courseInterested) {
       setSubmitError("Please fill in all required fields.");
-      setIsSubmitting(false);
       return;
     }
+
+    submittingRef.current = true;
+    setIsSubmitting(true);
+    setSubmitError(null);
 
     try {
       const apiBase = import.meta.env.VITE_API_BASE_URL;
@@ -62,15 +65,17 @@ export function ContactModal({ isOpen, onOpenChange }: { isOpen: boolean, onOpen
         throw new Error(message);
       }
 
-      setIsSuccess(true);
-      trackAdmissionFormSubmit({
-        formType: 'apply_now',
-        selectedCourse: payload.courseInterested,
+      trackAdmissionLead({
+        course: payload.courseInterested,
+        email: payload.email,
+        phone: payload.phone,
       });
+      setIsSuccess(true);
       form.reset();
     } catch (err) {
       setSubmitError(err instanceof Error ? err.message : "Submission failed. Please try again.");
     } finally {
+      submittingRef.current = false;
       setIsSubmitting(false);
     }
   };
